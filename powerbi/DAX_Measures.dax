@@ -1,0 +1,378 @@
+// ============================================================
+// FIFA WORLD CUP 2026 PLAYER PERFORMANCE ANALYTICS
+// Phase 6 — Power BI Dashboard
+// File: powerbi/DAX_Measures.dax
+// Purpose: All DAX measures for the Power BI Dashboard
+// ============================================================
+// HOW TO USE:
+//   1. Open Power BI Desktop
+//   2. Go to Modeling → New Measure
+//   3. Copy and paste each measure below
+//   4. Organize measures into the table they belong to
+// ============================================================
+
+
+// ============================================================
+// ████  TABLE: _Measures  (create an empty table for measures)
+// ============================================================
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 1: CORE COUNT MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Total Players =
+DISTINCTCOUNT('06_agg_player_summary'[player_id])
+
+Total Teams =
+DISTINCTCOUNT('07_agg_team_summary'[team])
+
+Total Matches =
+DISTINCTCOUNT('01_fact_player_match'[match_id])
+
+Total Goals =
+SUM('01_fact_player_match'[goals])
+
+Total Assists =
+SUM('01_fact_player_match'[assists])
+
+Total Goal Contributions =
+[Total Goals] + [Total Assists]
+
+Total Yellow Cards =
+SUM('01_fact_player_match'[yellow_cards])
+
+Total Red Cards =
+SUM('01_fact_player_match'[red_cards])
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 2: AVERAGE MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Avg Player Rating =
+AVERAGEX(
+    FILTER('01_fact_player_match', '01_fact_player_match'[player_rating] > 0),
+    '01_fact_player_match'[player_rating]
+)
+
+Avg Performance Score =
+AVERAGE('01_fact_player_match'[performance_score])
+
+Avg Pass Accuracy =
+AVERAGE('01_fact_player_match'[pass_accuracy])
+
+Avg Distance Covered (km) =
+AVERAGE('01_fact_player_match'[distance_covered_km])
+
+Avg Goals Per Match =
+DIVIDE([Total Goals], [Total Matches], 0)
+
+Avg Assists Per Match =
+DIVIDE([Total Assists], [Total Matches], 0)
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 3: SHOOTING & EFFICIENCY
+// ──────────────────────────────────────────────────────────────
+
+Total Shots =
+SUM('01_fact_player_match'[shots])
+
+Total Shots on Target =
+SUM('01_fact_player_match'[shots_on_target])
+
+Shot Conversion Rate % =
+DIVIDE([Total Goals], [Total Shots], 0) * 100
+
+Shot on Target Rate % =
+DIVIDE([Total Shots on Target], [Total Shots], 0) * 100
+
+Total xG =
+SUM('01_fact_player_match'[expected_goals_xg])
+
+xG Overperformance =
+[Total Goals] - [Total xG]
+
+Total xA =
+SUM('01_fact_player_match'[expected_assists_xa])
+
+xA Overperformance =
+[Total Assists] - [Total xA]
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 4: DEFENSIVE MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Total Tackles =
+SUM('01_fact_player_match'[tackles])
+
+Total Interceptions =
+SUM('01_fact_player_match'[interceptions])
+
+Total Clearances =
+SUM('01_fact_player_match'[clearances])
+
+Total Blocks =
+SUM('01_fact_player_match'[blocks])
+
+Total Aerial Duels Won =
+SUM('01_fact_player_match'[aerial_duels_won])
+
+Total Defensive Actions =
+[Total Tackles] + [Total Interceptions] + [Total Clearances] + [Total Blocks]
+
+Avg Defensive Contribution =
+AVERAGE('01_fact_player_match'[defensive_contribution])
+
+Avg Offensive Contribution =
+AVERAGE('01_fact_player_match'[offensive_contribution])
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 5: GOALKEEPER MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Total Saves =
+SUM('01_fact_player_match'[saves])
+
+Total Clean Sheets =
+SUM('01_fact_player_match'[clean_sheet])
+
+Total Goals Conceded =
+SUM('01_fact_player_match'[goals_conceded])
+
+Total Penalty Saves =
+SUM('01_fact_player_match'[penalty_saves])
+
+Save Percentage =
+DIVIDE([Total Saves], [Total Saves] + [Total Goals Conceded], 0) * 100
+
+Goals Conceded Per Match =
+DIVIDE([Total Goals Conceded], [Total Matches], 0)
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 6: PHYSICAL PERFORMANCE
+// ──────────────────────────────────────────────────────────────
+
+Total Distance Covered (km) =
+SUM('01_fact_player_match'[distance_covered_km])
+
+Total Sprint Distance (km) =
+SUM('01_fact_player_match'[sprint_distance_km])
+
+Max Top Speed (km/h) =
+MAX('01_fact_player_match'[top_speed_kmh])
+
+Avg Stamina Score =
+AVERAGE('01_fact_player_match'[stamina_score])
+
+Avg Top Speed (km/h) =
+AVERAGE('01_fact_player_match'[top_speed_kmh])
+
+Avg Sprint Distance (km) =
+AVERAGE('01_fact_player_match'[sprint_distance_km])
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 7: TEAM PERFORMANCE MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Total Wins =
+CALCULATE(
+    COUNTROWS('01_fact_player_match'),
+    '01_fact_player_match'[match_result] = "W"
+)
+
+Total Draws =
+CALCULATE(
+    COUNTROWS('01_fact_player_match'),
+    '01_fact_player_match'[match_result] = "D"
+)
+
+Total Losses =
+CALCULATE(
+    COUNTROWS('01_fact_player_match'),
+    '01_fact_player_match'[match_result] = "L"
+)
+
+Win Rate % =
+DIVIDE(
+    CALCULATE(DISTINCTCOUNT('01_fact_player_match'[match_id]),
+              '01_fact_player_match'[match_result] = "W"),
+    DISTINCTCOUNT('01_fact_player_match'[match_id]),
+    0
+) * 100
+
+Points =
+[Total Wins] * 3 + [Total Draws]
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 8: MVP COMPOSITE SCORE
+// ──────────────────────────────────────────────────────────────
+
+MVP Composite Score =
+AVERAGEX(
+    VALUES('06_agg_player_summary'[player_id]),
+    CALCULATE(
+        [Avg Player Rating] * 30
+        + SUM('01_fact_player_match'[goals]) * 5
+        + SUM('01_fact_player_match'[assists]) * 3
+        + [Avg Performance Score] * 20
+        + AVERAGE('01_fact_player_match'[consistency_score]) * 10
+        + AVERAGE('01_fact_player_match'[clutch_performance_score]) * 15
+        - SUM('01_fact_player_match'[yellow_cards]) * 2
+        - SUM('01_fact_player_match'[red_cards]) * 10
+    )
+)
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 9: RANKING MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Player Goal Rank =
+RANKX(
+    ALL('06_agg_player_summary'[player_name]),
+    CALCULATE(SUM('01_fact_player_match'[goals])),
+    ,
+    DESC,
+    Dense
+)
+
+Player Rating Rank =
+RANKX(
+    ALL('06_agg_player_summary'[player_name]),
+    CALCULATE(AVERAGE('01_fact_player_match'[player_rating])),
+    ,
+    DESC,
+    Dense
+)
+
+Team Points Rank =
+RANKX(
+    ALL('07_agg_team_summary'[team]),
+    CALCULATE([Points]),
+    ,
+    DESC,
+    Dense
+)
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 10: CONDITIONAL / DYNAMIC MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Goals in Knockout Stage =
+CALCULATE(
+    [Total Goals],
+    '01_fact_player_match'[is_knockout] = 1
+)
+
+Goals in Group Stage =
+CALCULATE(
+    [Total Goals],
+    '01_fact_player_match'[tournament_stage] = "Group Stage"
+)
+
+Avg Rating in Final =
+CALCULATE(
+    [Avg Player Rating],
+    '01_fact_player_match'[tournament_stage] = "Final"
+)
+
+// Discipline: Cards per match
+Cards Per Match =
+DIVIDE(
+    [Total Yellow Cards] + [Total Red Cards] * 2,
+    [Total Matches],
+    0
+)
+
+// Player form label (based on avg rating)
+Performance Tier =
+SWITCH(
+    TRUE(),
+    [Avg Player Rating] >= 8.0, "Elite",
+    [Avg Player Rating] >= 6.5, "Good",
+    [Avg Player Rating] >= 5.0, "Average",
+    [Avg Player Rating] > 0,    "Below Average",
+    "No Data"
+)
+
+// Pass accuracy % label
+Pass Accuracy Label =
+SWITCH(
+    TRUE(),
+    [Avg Pass Accuracy] >= 0.85, "Excellent",
+    [Avg Pass Accuracy] >= 0.75, "Good",
+    [Avg Pass Accuracy] >= 0.65, "Average",
+    "Below Average"
+)
+
+// Market value in millions
+Avg Market Value (M EUR) =
+DIVIDE(
+    AVERAGEX(VALUES('02_dim_players'[player_id]),
+             RELATED('02_dim_players'[market_value_eur])),
+    1000000,
+    0
+)
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 11: KPI CARD MEASURES (formatted)
+// ──────────────────────────────────────────────────────────────
+
+KPI Total Goals =
+VAR G = [Total Goals]
+RETURN
+    FORMAT(G, "#,##0")
+
+KPI Avg Rating =
+FORMAT([Avg Player Rating], "0.00")
+
+KPI Win Rate =
+FORMAT([Win Rate %], "0.0") & "%"
+
+KPI Shot Conversion =
+FORMAT([Shot Conversion Rate %], "0.0") & "%"
+
+KPI xG Overperformance =
+FORMAT([xG Overperformance], "+0.00;-0.00;0")
+
+KPI Clean Sheets =
+FORMAT([Total Clean Sheets], "0")
+
+KPI Total Distance =
+FORMAT([Total Distance Covered (km)], "#,##0") & " km"
+
+KPI Total Players =
+FORMAT([Total Players], "#,##0")
+
+
+// ──────────────────────────────────────────────────────────────
+// SECTION 12: TOOLTIP MEASURES
+// ──────────────────────────────────────────────────────────────
+
+Tooltip Goals + Assists =
+"Goals: " & FORMAT([Total Goals], "0") &
+" | Assists: " & FORMAT([Total Assists], "0") &
+" | Contributions: " & FORMAT([Total Goal Contributions], "0")
+
+Tooltip Rating Summary =
+"Avg Rating: " & FORMAT([Avg Player Rating], "0.00") &
+" | Matches: " & FORMAT([Total Matches], "0")
+
+Tooltip Discipline =
+"Yellow: " & FORMAT([Total Yellow Cards], "0") &
+" | Red: " & FORMAT([Total Red Cards], "0") &
+" | Fouls: " & FORMAT(SUM('01_fact_player_match'[fouls_committed]), "0")
+
+// ============================================================
+// END OF DAX MEASURES FILE
+// Total Measures: 60+
+// ============================================================

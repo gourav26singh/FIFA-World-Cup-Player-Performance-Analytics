@@ -1,0 +1,1051 @@
+match_id,match_date,stadium,city,team,opponent_team,tournament_stage,stage_order,is_knockout,goals_team,goals_opponent,match_result,total_goals_in_match
+M00001,2026-07-10,Hard Rock Stadium,Miami,Spain,South Africa,Group Stage,1,0,1,0,W,1
+M00002,2026-07-16,Arrowhead Stadium,Kansas City,Peru,Netherlands,Group Stage,1,0,2,1,W,3
+M00003,2026-07-04,Gillette Stadium,Boston,Morocco,Senegal,Group Stage,1,0,0,1,L,1
+M00004,2026-06-13,Lincoln Financial Field,Philadelphia,Algeria,Italy,Group Stage,1,0,2,0,W,2
+M00005,2026-06-25,Hard Rock Stadium,Miami,Brazil,Netherlands,Group Stage,1,0,0,0,D,0
+M00006,2026-07-10,Estadio Azteca,Mexico City,Peru,Scotland,Group Stage,1,0,0,1,L,1
+M00007,2026-07-03,Gillette Stadium,Boston,Denmark,Peru,Group Stage,1,0,1,2,L,3
+M00008,2026-07-25,AT&T Stadium,Dallas,Ghana,Scotland,Group Stage,1,0,1,0,W,1
+M00009,2026-06-21,Lincoln Financial Field,Philadelphia,Iraq,Nigeria,Group Stage,1,0,3,4,L,7
+M00010,2026-07-05,NRG Stadium,Houston,Denmark,Panama,Group Stage,1,0,0,1,L,1
+M00011,2026-07-16,Lincoln Financial Field,Philadelphia,Morocco,Algeria,Group Stage,1,0,0,1,L,1
+M00012,2026-07-30,SoFi Stadium,Los Angeles,Cameroon,Colombia,Group Stage,1,0,1,2,L,3
+M00013,2026-07-01,Estadio BBVA,Monterrey,Sweden,Spain,Group Stage,1,0,2,0,W,2
+M00014,2026-06-24,Levi's Stadium,San Francisco,Scotland,Italy,Group Stage,1,0,1,1,D,2
+M00015,2026-07-12,Estadio BBVA,Monterrey,Poland,Ghana,Group Stage,1,0,1,1,D,2
+M00016,2026-06-20,NRG Stadium,Houston,Nigeria,Jamaica,Group Stage,1,0,3,1,W,4
+M00017,2026-07-28,NRG Stadium,Houston,Croatia,Ukraine,Group Stage,1,0,2,2,D,4
+M00018,2026-07-08,Estadio BBVA,Monterrey,South Africa,Uzbekistan,Group Stage,1,0,1,4,L,5
+M00019,2026-06-19,BC Place,Vancouver,Ecuador,Sweden,Group Stage,1,0,3,0,W,3
+M00020,2026-06-18,Mercedes-Benz Stadium,Atlanta,Netherlands,England,Group Stage,1,0,0,2,L,2
+M00021,2026-07-31,Estadio Akron,Guadalajara,Morocco,Denmark,Group Stage,1,0,3,1,W,4
+M00022,2026-07-05,Estadio BBVA,Monterrey,Iraq,Italy,Group Stage,1,0,1,2,L,3
+M00023,2026-07-14,NRG Stadium,Houston,Iraq,Jamaica,Group Stage,1,0,0,2,L,2
+M00024,2026-07-24,Hard Rock Stadium,Miami,Australia,France,Group Stage,1,0,1,1,D,2
+M00025,2026-07-29,NRG Stadium,Houston,Cameroon,Saudi Arabia,Group Stage,1,0,1,1,D,2
+M00026,2026-06-18,Arrowhead Stadium,Kansas City,Nigeria,Chile,Group Stage,1,0,0,2,L,2
+M00027,2026-07-10,MetLife Stadium,East Rutherford,Canada,Denmark,Group Stage,1,0,0,0,D,0
+M00028,2026-06-27,Lumen Field,Seattle,Egypt,South Africa,Group Stage,1,0,2,3,L,5
+M00029,2026-07-21,Arrowhead Stadium,Kansas City,South Korea,Belgium,Group Stage,1,0,1,0,W,1
+M00030,2026-07-19,Gillette Stadium,Boston,Morocco,South Korea,Group Stage,1,0,3,1,W,4
+M00031,2026-07-29,Lumen Field,Seattle,Switzerland,Peru,Group Stage,1,0,1,0,W,1
+M00032,2026-06-11,Levi's Stadium,San Francisco,Saudi Arabia,Iran,Group Stage,1,0,1,0,W,1
+M00033,2026-06-18,Estadio Azteca,Mexico City,Japan,Germany,Group Stage,1,0,0,0,D,0
+M00034,2026-06-14,Lincoln Financial Field,Philadelphia,Argentina,Turkey,Group Stage,1,0,2,1,W,3
+M00035,2026-06-16,BC Place,Vancouver,Qatar,Netherlands,Group Stage,1,0,3,4,L,7
+M00036,2026-07-30,Mercedes-Benz Stadium,Atlanta,Italy,Australia,Group Stage,1,0,1,0,W,1
+M00037,2026-07-11,Lumen Field,Seattle,Croatia,Cameroon,Group Stage,1,0,3,0,W,3
+M00038,2026-07-19,Estadio Akron,Guadalajara,Ukraine,Saudi Arabia,Group Stage,1,0,2,3,L,5
+M00039,2026-07-29,Gillette Stadium,Boston,Poland,Australia,Group Stage,1,0,3,1,W,4
+M00040,2026-07-06,Estadio Azteca,Mexico City,Algeria,Argentina,Group Stage,1,0,0,3,L,3
+M00041,2026-07-09,Hard Rock Stadium,Miami,Costa Rica,Saudi Arabia,Group Stage,1,0,3,0,W,3
+M00042,2026-06-15,Levi's Stadium,San Francisco,Turkey,Sweden,Group Stage,1,0,1,3,L,4
+M00043,2026-07-16,Lincoln Financial Field,Philadelphia,Germany,Iraq,Group Stage,1,0,1,0,W,1
+M00044,2026-06-11,AT&T Stadium,Dallas,Uzbekistan,Sweden,Group Stage,1,0,1,0,W,1
+M00045,2026-06-14,Lincoln Financial Field,Philadelphia,Algeria,Morocco,Group Stage,1,0,2,0,W,2
+M00046,2026-07-02,AT&T Stadium,Dallas,Italy,Spain,Group Stage,1,0,1,3,L,4
+M00047,2026-06-28,BC Place,Vancouver,South Korea,Turkey,Group Stage,1,0,2,1,W,3
+M00048,2026-06-19,BC Place,Vancouver,Poland,Australia,Group Stage,1,0,1,1,D,2
+M00049,2026-07-07,Gillette Stadium,Boston,Turkey,Japan,Group Stage,1,0,0,5,L,5
+M00050,2026-07-23,Estadio Akron,Guadalajara,Belgium,Portugal,Group Stage,1,0,0,2,L,2
+M00051,2026-07-07,BMO Field,Toronto,Uruguay,Costa Rica,Group Stage,1,0,1,3,L,4
+M00052,2026-07-24,Hard Rock Stadium,Miami,Egypt,England,Group Stage,1,0,2,0,W,2
+M00053,2026-07-27,Levi's Stadium,San Francisco,England,Mexico,Group Stage,1,0,0,2,L,2
+M00054,2026-06-23,Gillette Stadium,Boston,Belgium,Ukraine,Group Stage,1,0,2,1,W,3
+M00055,2026-06-19,Estadio Akron,Guadalajara,Saudi Arabia,Costa Rica,Group Stage,1,0,1,2,L,3
+M00056,2026-07-10,Lincoln Financial Field,Philadelphia,Serbia,Brazil,Group Stage,1,0,3,1,W,4
+M00057,2026-07-16,Hard Rock Stadium,Miami,Italy,Jamaica,Group Stage,1,0,5,0,W,5
+M00058,2026-07-15,MetLife Stadium,East Rutherford,England,Ghana,Group Stage,1,0,2,0,W,2
+M00059,2026-06-21,Estadio Akron,Guadalajara,Netherlands,Ukraine,Group Stage,1,0,1,0,W,1
+M00060,2026-06-24,Estadio BBVA,Monterrey,Japan,Panama,Group Stage,1,0,1,2,L,3
+M00061,2026-07-05,MetLife Stadium,East Rutherford,England,Serbia,Group Stage,1,0,2,2,D,4
+M00062,2026-07-31,BMO Field,Toronto,Peru,Ukraine,Group Stage,1,0,6,0,W,6
+M00063,2026-07-25,BC Place,Vancouver,Brazil,Costa Rica,Group Stage,1,0,2,0,W,2
+M00064,2026-06-29,Gillette Stadium,Boston,Switzerland,Poland,Group Stage,1,0,1,4,L,5
+M00065,2026-07-28,SoFi Stadium,Los Angeles,England,Iraq,Group Stage,1,0,1,1,D,2
+M00066,2026-06-14,SoFi Stadium,Los Angeles,South Africa,Colombia,Group Stage,1,0,0,2,L,2
+M00067,2026-07-13,Lumen Field,Seattle,Uzbekistan,Panama,Group Stage,1,0,2,2,D,4
+M00068,2026-06-16,Lumen Field,Seattle,England,Iran,Group Stage,1,0,0,2,L,2
+M00069,2026-06-15,Lincoln Financial Field,Philadelphia,Italy,Senegal,Group Stage,1,0,2,2,D,4
+M00070,2026-07-17,Lincoln Financial Field,Philadelphia,United States,Portugal,Group Stage,1,0,2,3,L,5
+M00071,2026-06-13,AT&T Stadium,Dallas,Uzbekistan,Senegal,Group Stage,1,0,2,3,L,5
+M00072,2026-07-18,Levi's Stadium,San Francisco,Mexico,Cameroon,Group Stage,1,0,0,1,L,1
+M00073,2026-07-23,Levi's Stadium,San Francisco,Ukraine,Poland,Group Stage,1,0,1,4,L,5
+M00074,2026-07-06,Mercedes-Benz Stadium,Atlanta,Turkey,Scotland,Group Stage,1,0,0,0,D,0
+M00075,2026-06-30,BMO Field,Toronto,Ghana,Nigeria,Group Stage,1,0,1,1,D,2
+M00076,2026-06-11,BMO Field,Toronto,Colombia,Italy,Group Stage,1,0,1,4,L,5
+M00077,2026-06-17,AT&T Stadium,Dallas,Senegal,Qatar,Group Stage,1,0,1,3,L,4
+M00078,2026-07-13,NRG Stadium,Houston,Saudi Arabia,Poland,Group Stage,1,0,1,1,D,2
+M00079,2026-06-15,Lincoln Financial Field,Philadelphia,Croatia,Ecuador,Group Stage,1,0,1,4,L,5
+M00080,2026-06-21,BMO Field,Toronto,Ecuador,Brazil,Group Stage,1,0,1,1,D,2
+M00081,2026-06-30,MetLife Stadium,East Rutherford,Saudi Arabia,Egypt,Group Stage,1,0,4,2,W,6
+M00082,2026-06-30,Hard Rock Stadium,Miami,Ghana,Australia,Group Stage,1,0,0,5,L,5
+M00083,2026-06-18,Hard Rock Stadium,Miami,Croatia,Scotland,Group Stage,1,0,0,1,L,1
+M00084,2026-06-20,NRG Stadium,Houston,South Africa,Australia,Group Stage,1,0,2,0,W,2
+M00085,2026-06-24,Levi's Stadium,San Francisco,Brazil,Senegal,Group Stage,1,0,1,1,D,2
+M00086,2026-07-21,NRG Stadium,Houston,Poland,Tunisia,Group Stage,1,0,2,1,W,3
+M00087,2026-06-27,SoFi Stadium,Los Angeles,South Korea,Japan,Group Stage,1,0,0,1,L,1
+M00088,2026-07-08,NRG Stadium,Houston,Netherlands,Nigeria,Group Stage,1,0,1,3,L,4
+M00089,2026-07-02,Mercedes-Benz Stadium,Atlanta,Spain,France,Group Stage,1,0,1,2,L,3
+M00090,2026-06-21,BMO Field,Toronto,Morocco,Ukraine,Group Stage,1,0,1,1,D,2
+M00091,2026-07-08,MetLife Stadium,East Rutherford,Australia,Egypt,Group Stage,1,0,2,1,W,3
+M00092,2026-07-25,Mercedes-Benz Stadium,Atlanta,Portugal,Italy,Group Stage,1,0,1,1,D,2
+M00093,2026-07-04,Mercedes-Benz Stadium,Atlanta,Saudi Arabia,Spain,Group Stage,1,0,4,3,W,7
+M00094,2026-06-13,Arrowhead Stadium,Kansas City,Canada,Croatia,Group Stage,1,0,1,1,D,2
+M00095,2026-07-03,Gillette Stadium,Boston,Ecuador,Spain,Group Stage,1,0,2,0,W,2
+M00096,2026-07-23,Hard Rock Stadium,Miami,Cameroon,Turkey,Group Stage,1,0,1,2,L,3
+M00097,2026-07-07,Mercedes-Benz Stadium,Atlanta,Uruguay,Qatar,Group Stage,1,0,1,1,D,2
+M00098,2026-06-22,Estadio Akron,Guadalajara,Turkey,Denmark,Group Stage,1,0,3,4,L,7
+M00099,2026-07-28,Levi's Stadium,San Francisco,Germany,Austria,Group Stage,1,0,0,1,L,1
+M00100,2026-07-28,Lincoln Financial Field,Philadelphia,Mexico,Cameroon,Group Stage,1,0,2,1,W,3
+M00101,2026-07-31,Hard Rock Stadium,Miami,Scotland,Denmark,Group Stage,1,0,0,3,L,3
+M00102,2026-07-11,Lincoln Financial Field,Philadelphia,Peru,Spain,Group Stage,1,0,1,1,D,2
+M00103,2026-07-03,Arrowhead Stadium,Kansas City,Austria,Panama,Group Stage,1,0,2,0,W,2
+M00104,2026-06-12,Gillette Stadium,Boston,Sweden,Turkey,Group Stage,1,0,0,1,L,1
+M00105,2026-06-28,AT&T Stadium,Dallas,United States,Chile,Group Stage,1,0,3,1,W,4
+M00106,2026-07-22,Estadio BBVA,Monterrey,Scotland,Ecuador,Group Stage,1,0,1,0,W,1
+M00107,2026-07-02,MetLife Stadium,East Rutherford,Cameroon,Saudi Arabia,Group Stage,1,0,2,0,W,2
+M00108,2026-06-22,NRG Stadium,Houston,Portugal,Scotland,Group Stage,1,0,0,1,L,1
+M00109,2026-07-19,Estadio Akron,Guadalajara,Spain,Portugal,Group Stage,1,0,0,2,L,2
+M00110,2026-07-31,Levi's Stadium,San Francisco,Uruguay,South Africa,Group Stage,1,0,3,0,W,3
+M00111,2026-07-13,Hard Rock Stadium,Miami,Canada,Senegal,Group Stage,1,0,2,3,L,5
+M00112,2026-06-23,NRG Stadium,Houston,Peru,Uzbekistan,Group Stage,1,0,2,2,D,4
+M00113,2026-07-08,MetLife Stadium,East Rutherford,Spain,Egypt,Group Stage,1,0,5,1,W,6
+M00114,2026-07-24,Gillette Stadium,Boston,Iran,Australia,Group Stage,1,0,1,3,L,4
+M00115,2026-06-15,Levi's Stadium,San Francisco,Ecuador,Costa Rica,Group Stage,1,0,2,1,W,3
+M00116,2026-07-23,Hard Rock Stadium,Miami,Senegal,Colombia,Group Stage,1,0,2,1,W,3
+M00117,2026-07-13,Arrowhead Stadium,Kansas City,Egypt,Argentina,Group Stage,1,0,1,0,W,1
+M00118,2026-07-01,Estadio BBVA,Monterrey,Ghana,Mexico,Group Stage,1,0,1,1,D,2
+M00119,2026-07-16,Mercedes-Benz Stadium,Atlanta,Tunisia,Brazil,Group Stage,1,0,2,1,W,3
+M00120,2026-07-23,Estadio BBVA,Monterrey,Austria,Canada,Group Stage,1,0,3,3,D,6
+M00121,2026-07-20,Arrowhead Stadium,Kansas City,Cameroon,Serbia,Group Stage,1,0,1,0,W,1
+M00122,2026-06-11,Arrowhead Stadium,Kansas City,United States,Qatar,Group Stage,1,0,1,3,L,4
+M00123,2026-07-08,Levi's Stadium,San Francisco,Brazil,Poland,Group Stage,1,0,2,1,W,3
+M00124,2026-07-09,Gillette Stadium,Boston,Jamaica,Costa Rica,Group Stage,1,0,3,0,W,3
+M00125,2026-07-31,Lumen Field,Seattle,South Korea,Panama,Group Stage,1,0,1,2,L,3
+M00126,2026-06-29,Levi's Stadium,San Francisco,Ghana,Netherlands,Group Stage,1,0,3,2,W,5
+M00127,2026-07-24,Arrowhead Stadium,Kansas City,Netherlands,Ukraine,Group Stage,1,0,2,3,L,5
+M00128,2026-06-20,MetLife Stadium,East Rutherford,Sweden,Austria,Group Stage,1,0,3,0,W,3
+M00129,2026-07-11,AT&T Stadium,Dallas,Spain,Ukraine,Group Stage,1,0,2,1,W,3
+M00130,2026-07-21,Gillette Stadium,Boston,Jamaica,Mexico,Group Stage,1,0,1,0,W,1
+M00131,2026-07-05,BC Place,Vancouver,Algeria,Tunisia,Group Stage,1,0,0,1,L,1
+M00132,2026-06-20,MetLife Stadium,East Rutherford,United States,Turkey,Group Stage,1,0,2,2,D,4
+M00133,2026-06-25,Lumen Field,Seattle,Belgium,Costa Rica,Group Stage,1,0,1,2,L,3
+M00134,2026-07-10,SoFi Stadium,Los Angeles,Tunisia,Iran,Group Stage,1,0,1,2,L,3
+M00135,2026-06-18,BMO Field,Toronto,Australia,Turkey,Group Stage,1,0,1,1,D,2
+M00136,2026-07-23,Levi's Stadium,San Francisco,Croatia,Panama,Group Stage,1,0,1,1,D,2
+M00137,2026-07-27,Estadio Akron,Guadalajara,Costa Rica,Morocco,Group Stage,1,0,0,3,L,3
+M00138,2026-06-21,BC Place,Vancouver,Australia,Costa Rica,Group Stage,1,0,3,3,D,6
+M00139,2026-07-29,Lincoln Financial Field,Philadelphia,Costa Rica,Ukraine,Group Stage,1,0,0,1,L,1
+M00140,2026-07-30,BC Place,Vancouver,Morocco,Scotland,Group Stage,1,0,0,0,D,0
+M00141,2026-06-28,BMO Field,Toronto,Morocco,Turkey,Group Stage,1,0,2,3,L,5
+M00142,2026-06-29,Lincoln Financial Field,Philadelphia,Italy,Egypt,Group Stage,1,0,2,1,W,3
+M00143,2026-07-01,AT&T Stadium,Dallas,Scotland,Uruguay,Group Stage,1,0,1,1,D,2
+M00144,2026-06-25,Estadio BBVA,Monterrey,Croatia,Denmark,Group Stage,1,0,1,2,L,3
+M00145,2026-07-26,Gillette Stadium,Boston,Tunisia,Switzerland,Group Stage,1,0,0,2,L,2
+M00146,2026-07-07,Levi's Stadium,San Francisco,Italy,Canada,Group Stage,1,0,0,1,L,1
+M00147,2026-07-07,SoFi Stadium,Los Angeles,Saudi Arabia,Jamaica,Group Stage,1,0,2,1,W,3
+M00148,2026-07-05,MetLife Stadium,East Rutherford,Poland,Canada,Group Stage,1,0,1,1,D,2
+M00149,2026-07-11,MetLife Stadium,East Rutherford,Qatar,Peru,Group Stage,1,0,0,2,L,2
+M00150,2026-07-29,Estadio BBVA,Monterrey,Uruguay,Argentina,Group Stage,1,0,3,1,W,4
+M00151,2026-07-28,Lincoln Financial Field,Philadelphia,Mexico,Australia,Group Stage,1,0,2,1,W,3
+M00152,2026-06-28,Estadio Akron,Guadalajara,Japan,Sweden,Group Stage,1,0,2,0,W,2
+M00153,2026-07-05,Levi's Stadium,San Francisco,Japan,Germany,Group Stage,1,0,0,3,L,3
+M00154,2026-07-06,Lumen Field,Seattle,Ghana,Tunisia,Group Stage,1,0,1,1,D,2
+M00155,2026-07-20,MetLife Stadium,East Rutherford,Jamaica,Croatia,Group Stage,1,0,0,2,L,2
+M00156,2026-07-17,MetLife Stadium,East Rutherford,United States,Iraq,Group Stage,1,0,2,0,W,2
+M00157,2026-07-08,Mercedes-Benz Stadium,Atlanta,Netherlands,Ghana,Group Stage,1,0,2,1,W,3
+M00158,2026-06-14,NRG Stadium,Houston,Jamaica,Serbia,Group Stage,1,0,6,1,W,7
+M00159,2026-06-24,BMO Field,Toronto,Peru,Colombia,Group Stage,1,0,3,0,W,3
+M00160,2026-07-29,Estadio BBVA,Monterrey,Colombia,Uruguay,Group Stage,1,0,1,2,L,3
+M00161,2026-06-27,AT&T Stadium,Dallas,Scotland,Canada,Group Stage,1,0,0,1,L,1
+M00162,2026-07-28,SoFi Stadium,Los Angeles,Panama,Germany,Group Stage,1,0,2,0,W,2
+M00163,2026-07-22,AT&T Stadium,Dallas,Uruguay,Sweden,Group Stage,1,0,0,1,L,1
+M00164,2026-07-29,MetLife Stadium,East Rutherford,Nigeria,Spain,Group Stage,1,0,1,0,W,1
+M00165,2026-06-12,Mercedes-Benz Stadium,Atlanta,Turkey,Austria,Group Stage,1,0,0,3,L,3
+M00166,2026-07-11,Hard Rock Stadium,Miami,Turkey,Croatia,Group Stage,1,0,0,0,D,0
+M00167,2026-07-10,NRG Stadium,Houston,Qatar,Poland,Group Stage,1,0,2,1,W,3
+M00168,2026-07-19,Hard Rock Stadium,Miami,Ecuador,Denmark,Group Stage,1,0,2,3,L,5
+M00169,2026-06-17,MetLife Stadium,East Rutherford,Denmark,Colombia,Group Stage,1,0,1,0,W,1
+M00170,2026-07-24,Estadio BBVA,Monterrey,Argentina,Uzbekistan,Group Stage,1,0,1,3,L,4
+M00171,2026-06-23,AT&T Stadium,Dallas,United States,Egypt,Group Stage,1,0,0,3,L,3
+M00172,2026-07-21,Lincoln Financial Field,Philadelphia,Uzbekistan,Algeria,Group Stage,1,0,2,2,D,4
+M00173,2026-07-30,Arrowhead Stadium,Kansas City,Belgium,Algeria,Group Stage,1,0,0,1,L,1
+M00174,2026-06-18,SoFi Stadium,Los Angeles,Cameroon,Iraq,Group Stage,1,0,4,0,W,4
+M00175,2026-07-08,Estadio Azteca,Mexico City,Uruguay,Australia,Group Stage,1,0,1,2,L,3
+M00176,2026-07-22,Levi's Stadium,San Francisco,Italy,Iran,Group Stage,1,0,1,1,D,2
+M00177,2026-07-12,Hard Rock Stadium,Miami,France,Canada,Group Stage,1,0,3,0,W,3
+M00178,2026-07-21,BMO Field,Toronto,Canada,Ecuador,Group Stage,1,0,3,1,W,4
+M00179,2026-07-08,Lumen Field,Seattle,Algeria,Switzerland,Group Stage,1,0,2,1,W,3
+M00180,2026-07-22,NRG Stadium,Houston,Egypt,Iran,Group Stage,1,0,1,4,L,5
+M00181,2026-07-30,BC Place,Vancouver,Senegal,Saudi Arabia,Group Stage,1,0,0,1,L,1
+M00182,2026-07-27,NRG Stadium,Houston,Jamaica,Canada,Group Stage,1,0,2,0,W,2
+M00183,2026-06-16,NRG Stadium,Houston,Colombia,Turkey,Group Stage,1,0,1,1,D,2
+M00184,2026-07-29,BMO Field,Toronto,Costa Rica,Turkey,Group Stage,1,0,1,1,D,2
+M00185,2026-07-23,Estadio BBVA,Monterrey,Qatar,Morocco,Group Stage,1,0,0,1,L,1
+M00186,2026-07-12,Levi's Stadium,San Francisco,Chile,Germany,Group Stage,1,0,0,0,D,0
+M00187,2026-06-24,Estadio Azteca,Mexico City,Serbia,South Korea,Group Stage,1,0,4,1,W,5
+M00188,2026-06-28,NRG Stadium,Houston,Ukraine,Uruguay,Group Stage,1,0,1,1,D,2
+M00189,2026-07-14,Gillette Stadium,Boston,Australia,France,Group Stage,1,0,0,0,D,0
+M00190,2026-07-27,Estadio Akron,Guadalajara,Netherlands,Ukraine,Group Stage,1,0,3,0,W,3
+M00191,2026-07-29,Lincoln Financial Field,Philadelphia,Japan,Qatar,Group Stage,1,0,2,2,D,4
+M00192,2026-07-22,BC Place,Vancouver,Tunisia,Panama,Group Stage,1,0,1,2,L,3
+M00193,2026-06-16,Arrowhead Stadium,Kansas City,Costa Rica,Germany,Group Stage,1,0,2,0,W,2
+M00194,2026-07-25,Lincoln Financial Field,Philadelphia,Sweden,Mexico,Group Stage,1,0,1,1,D,2
+M00195,2026-07-18,Estadio Azteca,Mexico City,Argentina,Cameroon,Group Stage,1,0,1,2,L,3
+M00196,2026-07-14,Estadio Azteca,Mexico City,Panama,Qatar,Group Stage,1,0,3,1,W,4
+M00197,2026-07-02,Estadio Azteca,Mexico City,Canada,Qatar,Group Stage,1,0,1,3,L,4
+M00198,2026-06-28,Arrowhead Stadium,Kansas City,Tunisia,Jamaica,Group Stage,1,0,0,3,L,3
+M00199,2026-06-18,Gillette Stadium,Boston,Ukraine,Sweden,Group Stage,1,0,0,1,L,1
+M00200,2026-07-28,Lumen Field,Seattle,Colombia,Portugal,Group Stage,1,0,1,1,D,2
+M00201,2026-07-28,BC Place,Vancouver,Austria,Sweden,Group Stage,1,0,2,1,W,3
+M00202,2026-07-18,Arrowhead Stadium,Kansas City,Scotland,South Africa,Group Stage,1,0,5,0,W,5
+M00203,2026-06-29,Lincoln Financial Field,Philadelphia,Belgium,Poland,Group Stage,1,0,1,0,W,1
+M00204,2026-06-30,MetLife Stadium,East Rutherford,Ecuador,Serbia,Group Stage,1,0,1,2,L,3
+M00205,2026-06-19,NRG Stadium,Houston,Algeria,Saudi Arabia,Group Stage,1,0,2,1,W,3
+M00206,2026-07-16,Arrowhead Stadium,Kansas City,Spain,Italy,Group Stage,1,0,2,1,W,3
+M00207,2026-07-21,BC Place,Vancouver,Tunisia,Croatia,Group Stage,1,0,4,1,W,5
+M00208,2026-07-17,Arrowhead Stadium,Kansas City,Belgium,France,Group Stage,1,0,1,0,W,1
+M00209,2026-07-09,Levi's Stadium,San Francisco,Panama,Japan,Group Stage,1,0,1,0,W,1
+M00210,2026-06-27,BC Place,Vancouver,Serbia,England,Group Stage,1,0,1,0,W,1
+M00211,2026-07-06,BC Place,Vancouver,Portugal,Italy,Group Stage,1,0,2,3,L,5
+M00212,2026-07-21,SoFi Stadium,Los Angeles,Italy,Uzbekistan,Group Stage,1,0,1,1,D,2
+M00213,2026-07-17,Arrowhead Stadium,Kansas City,Switzerland,Denmark,Group Stage,1,0,1,1,D,2
+M00214,2026-06-18,Estadio Akron,Guadalajara,Netherlands,Ukraine,Group Stage,1,0,1,0,W,1
+M00215,2026-07-31,Lincoln Financial Field,Philadelphia,Iraq,Senegal,Group Stage,1,0,0,2,L,2
+M00216,2026-07-09,BMO Field,Toronto,Iran,Peru,Group Stage,1,0,0,1,L,1
+M00217,2026-07-08,Arrowhead Stadium,Kansas City,Argentina,Iraq,Group Stage,1,0,0,0,D,0
+M00218,2026-06-14,Hard Rock Stadium,Miami,Qatar,Morocco,Group Stage,1,0,0,0,D,0
+M00219,2026-06-24,NRG Stadium,Houston,Poland,Nigeria,Group Stage,1,0,0,2,L,2
+M00220,2026-06-21,Lincoln Financial Field,Philadelphia,Ghana,Netherlands,Group Stage,1,0,1,1,D,2
+M00221,2026-06-15,Lumen Field,Seattle,Serbia,Qatar,Group Stage,1,0,1,1,D,2
+M00222,2026-07-09,BC Place,Vancouver,France,Canada,Group Stage,1,0,2,2,D,4
+M00223,2026-06-25,Arrowhead Stadium,Kansas City,Brazil,Spain,Group Stage,1,0,0,1,L,1
+M00224,2026-07-25,BMO Field,Toronto,Algeria,Brazil,Group Stage,1,0,1,3,L,4
+M00225,2026-06-25,NRG Stadium,Houston,Italy,Tunisia,Group Stage,1,0,0,1,L,1
+M00226,2026-07-23,Gillette Stadium,Boston,Morocco,Uzbekistan,Group Stage,1,0,4,1,W,5
+M00227,2026-07-15,Lincoln Financial Field,Philadelphia,Canada,Portugal,Group Stage,1,0,1,1,D,2
+M00228,2026-06-28,Mercedes-Benz Stadium,Atlanta,Nigeria,Switzerland,Group Stage,1,0,1,1,D,2
+M00229,2026-06-21,Arrowhead Stadium,Kansas City,Italy,England,Group Stage,1,0,1,1,D,2
+M00230,2026-06-29,BMO Field,Toronto,Iraq,Qatar,Group Stage,1,0,1,1,D,2
+M00231,2026-07-25,Arrowhead Stadium,Kansas City,Portugal,Panama,Group Stage,1,0,1,0,W,1
+M00232,2026-06-28,BC Place,Vancouver,Tunisia,United States,Group Stage,1,0,0,3,L,3
+M00233,2026-07-19,SoFi Stadium,Los Angeles,Costa Rica,Netherlands,Group Stage,1,0,1,0,W,1
+M00234,2026-07-19,NRG Stadium,Houston,Canada,Colombia,Group Stage,1,0,1,3,L,4
+M00235,2026-06-25,MetLife Stadium,East Rutherford,Germany,Belgium,Group Stage,1,0,1,2,L,3
+M00236,2026-07-17,SoFi Stadium,Los Angeles,Cameroon,Scotland,Group Stage,1,0,1,1,D,2
+M00237,2026-07-14,BMO Field,Toronto,Serbia,Japan,Group Stage,1,0,1,2,L,3
+M00238,2026-07-18,Estadio Akron,Guadalajara,Scotland,Serbia,Group Stage,1,0,3,1,W,4
+M00239,2026-06-16,BC Place,Vancouver,Morocco,Japan,Group Stage,1,0,1,1,D,2
+M00240,2026-07-02,Levi's Stadium,San Francisco,Uruguay,Canada,Group Stage,1,0,0,2,L,2
+M00241,2026-06-21,Levi's Stadium,San Francisco,Ghana,Belgium,Group Stage,1,0,3,0,W,3
+M00242,2026-07-12,Arrowhead Stadium,Kansas City,Mexico,Algeria,Group Stage,1,0,0,0,D,0
+M00243,2026-07-29,SoFi Stadium,Los Angeles,Ghana,United States,Group Stage,1,0,2,1,W,3
+M00244,2026-07-01,NRG Stadium,Houston,Jamaica,Netherlands,Group Stage,1,0,1,1,D,2
+M00245,2026-07-30,Estadio BBVA,Monterrey,Colombia,Portugal,Group Stage,1,0,3,1,W,4
+M00246,2026-07-23,BMO Field,Toronto,South Korea,France,Group Stage,1,0,3,0,W,3
+M00247,2026-06-23,Estadio Azteca,Mexico City,Mexico,England,Group Stage,1,0,0,1,L,1
+M00248,2026-07-21,BMO Field,Toronto,Senegal,Japan,Group Stage,1,0,0,3,L,3
+M00249,2026-06-28,Mercedes-Benz Stadium,Atlanta,England,Sweden,Group Stage,1,0,1,1,D,2
+M00250,2026-07-25,BC Place,Vancouver,Brazil,Jamaica,Group Stage,1,0,2,1,W,3
+M00251,2026-07-21,Lincoln Financial Field,Philadelphia,Portugal,Germany,Group Stage,1,0,0,4,L,4
+M00252,2026-06-30,MetLife Stadium,East Rutherford,Algeria,Denmark,Group Stage,1,0,1,1,D,2
+M00253,2026-06-16,Lincoln Financial Field,Philadelphia,Australia,Mexico,Group Stage,1,0,0,2,L,2
+M00254,2026-06-18,Mercedes-Benz Stadium,Atlanta,Portugal,Panama,Group Stage,1,0,1,0,W,1
+M00255,2026-06-29,NRG Stadium,Houston,Japan,Egypt,Group Stage,1,0,2,0,W,2
+M00256,2026-07-11,Lincoln Financial Field,Philadelphia,Mexico,Japan,Group Stage,1,0,0,2,L,2
+M00257,2026-06-20,Estadio BBVA,Monterrey,Jamaica,Qatar,Group Stage,1,0,5,3,W,8
+M00258,2026-07-13,Mercedes-Benz Stadium,Atlanta,Austria,Senegal,Group Stage,1,0,1,1,D,2
+M00259,2026-07-30,Estadio Akron,Guadalajara,Italy,Brazil,Group Stage,1,0,3,1,W,4
+M00260,2026-06-28,MetLife Stadium,East Rutherford,Chile,Iran,Group Stage,1,0,0,2,L,2
+M00261,2026-06-30,BC Place,Vancouver,Brazil,South Africa,Group Stage,1,0,1,1,D,2
+M00262,2026-07-15,BC Place,Vancouver,Switzerland,Jamaica,Group Stage,1,0,4,1,W,5
+M00263,2026-07-16,Estadio BBVA,Monterrey,Uruguay,Chile,Group Stage,1,0,0,2,L,2
+M00264,2026-06-23,Lincoln Financial Field,Philadelphia,Jamaica,Colombia,Group Stage,1,0,0,2,L,2
+M00265,2026-06-25,Estadio Akron,Guadalajara,Qatar,Peru,Group Stage,1,0,1,1,D,2
+M00266,2026-07-28,BC Place,Vancouver,Spain,Chile,Group Stage,1,0,0,1,L,1
+M00267,2026-07-05,Mercedes-Benz Stadium,Atlanta,Algeria,Peru,Group Stage,1,0,2,1,W,3
+M00268,2026-06-19,Levi's Stadium,San Francisco,Japan,Spain,Group Stage,1,0,0,2,L,2
+M00269,2026-06-17,BMO Field,Toronto,Belgium,Jamaica,Group Stage,1,0,1,0,W,1
+M00270,2026-06-20,Estadio Akron,Guadalajara,France,South Africa,Group Stage,1,0,1,1,D,2
+M00271,2026-06-15,BC Place,Vancouver,Nigeria,Switzerland,Group Stage,1,0,2,0,W,2
+M00272,2026-07-20,Estadio BBVA,Monterrey,Ukraine,Uruguay,Group Stage,1,0,0,2,L,2
+M00273,2026-07-02,Estadio BBVA,Monterrey,Nigeria,Netherlands,Group Stage,1,0,4,1,W,5
+M00274,2026-07-26,BC Place,Vancouver,Colombia,Nigeria,Group Stage,1,0,1,0,W,1
+M00275,2026-07-20,AT&T Stadium,Dallas,Saudi Arabia,Spain,Group Stage,1,0,2,2,D,4
+M00276,2026-07-24,Arrowhead Stadium,Kansas City,Turkey,Nigeria,Group Stage,1,0,3,1,W,4
+M00277,2026-07-08,Hard Rock Stadium,Miami,Sweden,Netherlands,Group Stage,1,0,1,1,D,2
+M00278,2026-06-17,BMO Field,Toronto,Morocco,Egypt,Group Stage,1,0,1,0,W,1
+M00279,2026-06-30,MetLife Stadium,East Rutherford,Denmark,Algeria,Group Stage,1,0,1,2,L,3
+M00280,2026-07-31,SoFi Stadium,Los Angeles,Spain,Chile,Group Stage,1,0,1,2,L,3
+M00281,2026-07-04,Estadio Akron,Guadalajara,Brazil,Ecuador,Group Stage,1,0,3,1,W,4
+M00282,2026-07-14,Estadio Akron,Guadalajara,Switzerland,Ukraine,Group Stage,1,0,1,1,D,2
+M00283,2026-07-31,Lumen Field,Seattle,Qatar,Tunisia,Group Stage,1,0,4,3,W,7
+M00284,2026-06-16,Estadio BBVA,Monterrey,Denmark,Austria,Group Stage,1,0,1,1,D,2
+M00285,2026-06-26,BC Place,Vancouver,Senegal,Tunisia,Group Stage,1,0,3,0,W,3
+M00286,2026-06-25,BMO Field,Toronto,Uzbekistan,Switzerland,Group Stage,1,0,2,2,D,4
+M00287,2026-07-10,NRG Stadium,Houston,Morocco,Ukraine,Group Stage,1,0,1,1,D,2
+M00288,2026-07-10,Arrowhead Stadium,Kansas City,Ghana,France,Group Stage,1,0,1,1,D,2
+M00289,2026-06-21,AT&T Stadium,Dallas,Cameroon,Saudi Arabia,Group Stage,1,0,2,2,D,4
+M00290,2026-07-18,Arrowhead Stadium,Kansas City,Costa Rica,Uruguay,Group Stage,1,0,0,1,L,1
+M00291,2026-07-25,NRG Stadium,Houston,Morocco,Canada,Group Stage,1,0,0,0,D,0
+M00292,2026-06-23,Estadio BBVA,Monterrey,Jamaica,Argentina,Group Stage,1,0,2,2,D,4
+M00293,2026-06-26,Estadio BBVA,Monterrey,Panama,Belgium,Group Stage,1,0,0,2,L,2
+M00294,2026-07-17,Arrowhead Stadium,Kansas City,Qatar,Uruguay,Group Stage,1,0,2,3,L,5
+M00295,2026-06-12,Estadio BBVA,Monterrey,Tunisia,Brazil,Group Stage,1,0,0,1,L,1
+M00296,2026-07-17,SoFi Stadium,Los Angeles,Scotland,France,Group Stage,1,0,1,1,D,2
+M00297,2026-06-29,Lincoln Financial Field,Philadelphia,Iraq,Japan,Group Stage,1,0,1,1,D,2
+M00298,2026-06-25,Gillette Stadium,Boston,Iraq,Uruguay,Group Stage,1,0,1,0,W,1
+M00299,2026-07-24,Mercedes-Benz Stadium,Atlanta,Senegal,Ukraine,Group Stage,1,0,1,1,D,2
+M00300,2026-07-21,SoFi Stadium,Los Angeles,Morocco,Belgium,Group Stage,1,0,4,2,W,6
+M00301,2026-06-13,Estadio Azteca,Mexico City,Argentina,Jamaica,Group Stage,1,0,0,0,D,0
+M00302,2026-06-16,Arrowhead Stadium,Kansas City,Egypt,Croatia,Group Stage,1,0,1,1,D,2
+M00303,2026-06-22,Gillette Stadium,Boston,Colombia,Canada,Group Stage,1,0,2,3,L,5
+M00304,2026-07-04,NRG Stadium,Houston,Croatia,Australia,Group Stage,1,0,1,3,L,4
+M00305,2026-07-11,Arrowhead Stadium,Kansas City,Denmark,Scotland,Group Stage,1,0,0,1,L,1
+M00306,2026-06-18,BMO Field,Toronto,South Africa,Chile,Group Stage,1,0,0,2,L,2
+M00307,2026-07-29,Lincoln Financial Field,Philadelphia,Italy,Denmark,Group Stage,1,0,2,2,D,4
+M00308,2026-07-24,Estadio BBVA,Monterrey,Cameroon,South Africa,Group Stage,1,0,3,3,D,6
+M00309,2026-06-16,Estadio BBVA,Monterrey,Australia,Ecuador,Group Stage,1,0,0,2,L,2
+M00310,2026-07-15,Hard Rock Stadium,Miami,France,Scotland,Group Stage,1,0,0,4,L,4
+M00311,2026-07-24,NRG Stadium,Houston,Jamaica,Ecuador,Group Stage,1,0,4,1,W,5
+M00312,2026-07-21,Estadio Azteca,Mexico City,Uzbekistan,Peru,Group Stage,1,0,1,1,D,2
+M00313,2026-06-25,BC Place,Vancouver,Belgium,Tunisia,Group Stage,1,0,0,0,D,0
+M00314,2026-07-16,Levi's Stadium,San Francisco,Germany,Morocco,Group Stage,1,0,0,0,D,0
+M00315,2026-07-22,AT&T Stadium,Dallas,Senegal,Sweden,Group Stage,1,0,1,0,W,1
+M00316,2026-07-25,Arrowhead Stadium,Kansas City,Morocco,Jamaica,Group Stage,1,0,0,2,L,2
+M00317,2026-06-18,Mercedes-Benz Stadium,Atlanta,Nigeria,Mexico,Group Stage,1,0,2,1,W,3
+M00318,2026-06-30,BC Place,Vancouver,Spain,England,Group Stage,1,0,1,1,D,2
+M00319,2026-06-26,Mercedes-Benz Stadium,Atlanta,Portugal,Belgium,Group Stage,1,0,2,1,W,3
+M00320,2026-07-04,Estadio Akron,Guadalajara,Peru,Panama,Group Stage,1,0,1,0,W,1
+M00321,2026-06-20,Estadio Akron,Guadalajara,Uzbekistan,South Africa,Group Stage,1,0,2,0,W,2
+M00322,2026-07-12,Estadio Akron,Guadalajara,Nigeria,Belgium,Group Stage,1,0,1,1,D,2
+M00323,2026-07-25,Estadio Azteca,Mexico City,Scotland,Spain,Group Stage,1,0,1,0,W,1
+M00324,2026-07-09,Lincoln Financial Field,Philadelphia,Poland,Jamaica,Group Stage,1,0,1,2,L,3
+M00325,2026-07-24,Estadio Azteca,Mexico City,Ecuador,Belgium,Group Stage,1,0,1,3,L,4
+M00326,2026-07-03,SoFi Stadium,Los Angeles,Saudi Arabia,Ghana,Group Stage,1,0,2,1,W,3
+M00327,2026-06-23,Hard Rock Stadium,Miami,United States,Scotland,Group Stage,1,0,3,2,W,5
+M00328,2026-07-23,Gillette Stadium,Boston,Jamaica,Netherlands,Group Stage,1,0,2,1,W,3
+M00329,2026-07-19,MetLife Stadium,East Rutherford,Nigeria,Morocco,Group Stage,1,0,0,2,L,2
+M00330,2026-06-26,Mercedes-Benz Stadium,Atlanta,England,Uruguay,Group Stage,1,0,0,0,D,0
+M00331,2026-06-15,Gillette Stadium,Boston,Qatar,Poland,Group Stage,1,0,1,0,W,1
+M00332,2026-06-25,Levi's Stadium,San Francisco,Uzbekistan,Poland,Group Stage,1,0,0,2,L,2
+M00333,2026-06-11,NRG Stadium,Houston,Switzerland,Senegal,Group Stage,1,0,1,2,L,3
+M00334,2026-07-15,NRG Stadium,Houston,Switzerland,Croatia,Group Stage,1,0,2,1,W,3
+M00335,2026-07-23,MetLife Stadium,East Rutherford,Serbia,Portugal,Group Stage,1,0,1,2,L,3
+M00336,2026-07-03,Lincoln Financial Field,Philadelphia,Croatia,France,Group Stage,1,0,1,2,L,3
+M00337,2026-06-12,Lumen Field,Seattle,Uzbekistan,Colombia,Group Stage,1,0,2,1,W,3
+M00338,2026-06-19,Estadio Akron,Guadalajara,Ukraine,England,Group Stage,1,0,2,1,W,3
+M00339,2026-07-28,AT&T Stadium,Dallas,Iran,Portugal,Group Stage,1,0,3,2,W,5
+M00340,2026-07-30,Estadio Azteca,Mexico City,Panama,Costa Rica,Group Stage,1,0,2,2,D,4
+M00341,2026-06-17,BMO Field,Toronto,South Korea,Iraq,Group Stage,1,0,1,0,W,1
+M00342,2026-07-20,SoFi Stadium,Los Angeles,South Korea,Sweden,Group Stage,1,0,1,3,L,4
+M00343,2026-07-14,Arrowhead Stadium,Kansas City,Egypt,Ghana,Group Stage,1,0,1,2,L,3
+M00344,2026-06-12,SoFi Stadium,Los Angeles,Jamaica,Ghana,Group Stage,1,0,0,1,L,1
+M00345,2026-07-08,Hard Rock Stadium,Miami,Panama,United States,Group Stage,1,0,0,3,L,3
+M00346,2026-07-09,AT&T Stadium,Dallas,Japan,Egypt,Group Stage,1,0,0,1,L,1
+M00347,2026-07-19,Mercedes-Benz Stadium,Atlanta,Netherlands,Chile,Group Stage,1,0,1,2,L,3
+M00348,2026-06-28,Levi's Stadium,San Francisco,Italy,Switzerland,Group Stage,1,0,1,1,D,2
+M00349,2026-07-14,Arrowhead Stadium,Kansas City,Peru,Senegal,Group Stage,1,0,1,1,D,2
+M00350,2026-07-19,Estadio Akron,Guadalajara,Jamaica,Iran,Group Stage,1,0,0,2,L,2
+M00351,2026-06-18,Gillette Stadium,Boston,Belgium,Algeria,Group Stage,1,0,3,2,W,5
+M00352,2026-06-25,Estadio Akron,Guadalajara,Canada,Jamaica,Group Stage,1,0,0,0,D,0
+M00353,2026-07-06,Estadio Akron,Guadalajara,Chile,Panama,Group Stage,1,0,3,3,D,6
+M00354,2026-07-01,Estadio Akron,Guadalajara,Egypt,Belgium,Group Stage,1,0,1,2,L,3
+M00355,2026-06-27,Estadio Azteca,Mexico City,Colombia,Cameroon,Group Stage,1,0,1,1,D,2
+M00356,2026-07-11,AT&T Stadium,Dallas,Switzerland,Tunisia,Group Stage,1,0,2,1,W,3
+M00357,2026-06-16,Estadio Akron,Guadalajara,Netherlands,Belgium,Group Stage,1,0,0,4,L,4
+M00358,2026-06-19,SoFi Stadium,Los Angeles,Belgium,Peru,Group Stage,1,0,3,2,W,5
+M00359,2026-07-16,Levi's Stadium,San Francisco,Uzbekistan,Australia,Group Stage,1,0,1,2,L,3
+M00360,2026-07-07,Estadio Azteca,Mexico City,Ghana,Portugal,Group Stage,1,0,0,0,D,0
+M00361,2026-07-27,SoFi Stadium,Los Angeles,Ghana,Canada,Group Stage,1,0,2,0,W,2
+M00362,2026-06-30,Estadio Azteca,Mexico City,Brazil,Senegal,Group Stage,1,0,1,0,W,1
+M00363,2026-07-13,Gillette Stadium,Boston,Belgium,Uzbekistan,Group Stage,1,0,2,1,W,3
+M00364,2026-07-11,Lincoln Financial Field,Philadelphia,Switzerland,Cameroon,Group Stage,1,0,0,0,D,0
+M00365,2026-07-16,Estadio Azteca,Mexico City,Belgium,Ecuador,Group Stage,1,0,1,1,D,2
+M00366,2026-07-17,Lincoln Financial Field,Philadelphia,Portugal,Brazil,Group Stage,1,0,1,3,L,4
+M00367,2026-07-30,MetLife Stadium,East Rutherford,Canada,Qatar,Group Stage,1,0,1,0,W,1
+M00368,2026-07-25,NRG Stadium,Houston,Iraq,Cameroon,Group Stage,1,0,2,1,W,3
+M00369,2026-06-28,Arrowhead Stadium,Kansas City,Germany,Austria,Group Stage,1,0,2,2,D,4
+M00370,2026-06-11,Lumen Field,Seattle,Chile,Ecuador,Group Stage,1,0,1,1,D,2
+M00371,2026-07-23,Estadio BBVA,Monterrey,Switzerland,Uzbekistan,Group Stage,1,0,3,1,W,4
+M00372,2026-07-28,MetLife Stadium,East Rutherford,Italy,Denmark,Group Stage,1,0,3,1,W,4
+M00373,2026-06-24,Estadio BBVA,Monterrey,Netherlands,Saudi Arabia,Group Stage,1,0,1,2,L,3
+M00374,2026-07-02,Lumen Field,Seattle,Mexico,Panama,Group Stage,1,0,2,0,W,2
+M00375,2026-07-27,Levi's Stadium,San Francisco,Ecuador,Argentina,Group Stage,1,0,1,0,W,1
+M00376,2026-06-16,SoFi Stadium,Los Angeles,Qatar,Senegal,Group Stage,1,0,2,2,D,4
+M00377,2026-07-29,SoFi Stadium,Los Angeles,Switzerland,Serbia,Group Stage,1,0,1,1,D,2
+M00378,2026-06-28,BMO Field,Toronto,Cameroon,Netherlands,Group Stage,1,0,0,3,L,3
+M00379,2026-07-12,BMO Field,Toronto,Ghana,Canada,Group Stage,1,0,2,0,W,2
+M00380,2026-06-24,Hard Rock Stadium,Miami,Mexico,Scotland,Group Stage,1,0,2,2,D,4
+M00381,2026-06-18,Arrowhead Stadium,Kansas City,Uruguay,Costa Rica,Group Stage,1,0,2,0,W,2
+M00382,2026-07-18,BC Place,Vancouver,Cameroon,Tunisia,Group Stage,1,0,1,1,D,2
+M00383,2026-06-30,SoFi Stadium,Los Angeles,Iran,Cameroon,Group Stage,1,0,1,1,D,2
+M00384,2026-07-19,SoFi Stadium,Los Angeles,Sweden,Mexico,Group Stage,1,0,0,1,L,1
+M00385,2026-06-30,Gillette Stadium,Boston,France,Sweden,Group Stage,1,0,1,2,L,3
+M00386,2026-06-29,Levi's Stadium,San Francisco,Croatia,Scotland,Group Stage,1,0,2,1,W,3
+M00387,2026-07-12,Estadio Akron,Guadalajara,Portugal,France,Group Stage,1,0,2,3,L,5
+M00388,2026-07-05,Lincoln Financial Field,Philadelphia,Serbia,Croatia,Group Stage,1,0,0,1,L,1
+M00389,2026-07-23,Estadio Azteca,Mexico City,South Korea,Qatar,Group Stage,1,0,0,3,L,3
+M00390,2026-07-28,SoFi Stadium,Los Angeles,Italy,Mexico,Group Stage,1,0,5,0,W,5
+M00391,2026-07-10,AT&T Stadium,Dallas,Canada,Germany,Group Stage,1,0,2,0,W,2
+M00392,2026-07-08,Estadio BBVA,Monterrey,Colombia,Uzbekistan,Group Stage,1,0,3,2,W,5
+M00393,2026-07-07,Arrowhead Stadium,Kansas City,Algeria,Morocco,Group Stage,1,0,0,2,L,2
+M00394,2026-06-12,Levi's Stadium,San Francisco,Portugal,Mexico,Group Stage,1,0,1,2,L,3
+M00395,2026-07-10,Estadio Azteca,Mexico City,Denmark,Morocco,Group Stage,1,0,0,2,L,2
+M00396,2026-06-17,Lincoln Financial Field,Philadelphia,Netherlands,Costa Rica,Group Stage,1,0,3,2,W,5
+M00397,2026-07-06,AT&T Stadium,Dallas,Canada,Iraq,Group Stage,1,0,1,2,L,3
+M00398,2026-07-28,Levi's Stadium,San Francisco,United States,Argentina,Group Stage,1,0,0,0,D,0
+M00399,2026-07-30,Lumen Field,Seattle,Sweden,Uruguay,Group Stage,1,0,2,1,W,3
+M00400,2026-07-21,Hard Rock Stadium,Miami,Italy,Iran,Group Stage,1,0,2,1,W,3
+M00401,2026-06-23,Estadio Azteca,Mexico City,Iran,South Korea,Group Stage,1,0,0,1,L,1
+M00402,2026-07-22,Mercedes-Benz Stadium,Atlanta,Uruguay,South Africa,Group Stage,1,0,1,0,W,1
+M00403,2026-06-20,NRG Stadium,Houston,Turkey,Belgium,Group Stage,1,0,4,2,W,6
+M00404,2026-07-19,Mercedes-Benz Stadium,Atlanta,Austria,Serbia,Group Stage,1,0,1,1,D,2
+M00405,2026-06-22,BC Place,Vancouver,Nigeria,Italy,Group Stage,1,0,1,0,W,1
+M00406,2026-07-29,BMO Field,Toronto,Jamaica,Uzbekistan,Group Stage,1,0,0,0,D,0
+M00407,2026-07-22,Levi's Stadium,San Francisco,Cameroon,Qatar,Group Stage,1,0,1,0,W,1
+M00408,2026-06-20,BMO Field,Toronto,Morocco,Colombia,Group Stage,1,0,4,0,W,4
+M00409,2026-07-09,Arrowhead Stadium,Kansas City,Italy,Japan,Group Stage,1,0,1,2,L,3
+M00410,2026-06-14,Estadio Azteca,Mexico City,Scotland,Iraq,Group Stage,1,0,2,1,W,3
+M00411,2026-06-30,BMO Field,Toronto,South Korea,Italy,Group Stage,1,0,1,1,D,2
+M00412,2026-06-14,Estadio Azteca,Mexico City,Costa Rica,Spain,Group Stage,1,0,3,2,W,5
+M00413,2026-07-22,AT&T Stadium,Dallas,Brazil,Italy,Group Stage,1,0,1,1,D,2
+M00414,2026-07-13,Estadio BBVA,Monterrey,Senegal,Iraq,Group Stage,1,0,1,1,D,2
+M00415,2026-07-16,SoFi Stadium,Los Angeles,Jamaica,Iraq,Group Stage,1,0,4,0,W,4
+M00416,2026-07-22,Gillette Stadium,Boston,Costa Rica,Uzbekistan,Group Stage,1,0,4,0,W,4
+M00417,2026-07-11,Mercedes-Benz Stadium,Atlanta,Colombia,Senegal,Group Stage,1,0,2,1,W,3
+M00418,2026-06-17,Levi's Stadium,San Francisco,England,Jamaica,Group Stage,1,0,1,2,L,3
+M00419,2026-07-13,Lumen Field,Seattle,Algeria,Netherlands,Group Stage,1,0,1,1,D,2
+M00420,2026-07-26,BMO Field,Toronto,Spain,Ukraine,Group Stage,1,0,1,0,W,1
+M00421,2026-07-14,Lumen Field,Seattle,Costa Rica,Saudi Arabia,Group Stage,1,0,0,1,L,1
+M00422,2026-06-29,Estadio BBVA,Monterrey,Ecuador,Peru,Group Stage,1,0,4,4,D,8
+M00423,2026-07-24,SoFi Stadium,Los Angeles,Mexico,Chile,Group Stage,1,0,1,1,D,2
+M00424,2026-07-02,AT&T Stadium,Dallas,Morocco,Ghana,Group Stage,1,0,1,3,L,4
+M00425,2026-07-16,Estadio BBVA,Monterrey,Chile,Belgium,Group Stage,1,0,0,0,D,0
+M00426,2026-07-27,Mercedes-Benz Stadium,Atlanta,Brazil,Ukraine,Group Stage,1,0,2,3,L,5
+M00427,2026-07-18,Mercedes-Benz Stadium,Atlanta,Chile,Netherlands,Group Stage,1,0,0,1,L,1
+M00428,2026-07-22,Estadio BBVA,Monterrey,Uruguay,Argentina,Group Stage,1,0,1,0,W,1
+M00429,2026-07-26,AT&T Stadium,Dallas,Croatia,Senegal,Group Stage,1,0,4,0,W,4
+M00430,2026-07-05,Levi's Stadium,San Francisco,Argentina,Qatar,Group Stage,1,0,0,1,L,1
+M00431,2026-07-25,AT&T Stadium,Dallas,Croatia,Cameroon,Group Stage,1,0,0,1,L,1
+M00432,2026-07-08,Estadio Azteca,Mexico City,Nigeria,Cameroon,Group Stage,1,0,1,1,D,2
+M00433,2026-06-30,Lumen Field,Seattle,Germany,Peru,Group Stage,1,0,1,2,L,3
+M00434,2026-07-30,BC Place,Vancouver,Poland,Uruguay,Group Stage,1,0,2,0,W,2
+M00435,2026-06-19,Mercedes-Benz Stadium,Atlanta,Austria,Turkey,Group Stage,1,0,0,0,D,0
+M00436,2026-07-31,Hard Rock Stadium,Miami,Italy,Argentina,Group Stage,1,0,0,2,L,2
+M00437,2026-07-28,SoFi Stadium,Los Angeles,South Korea,Australia,Group Stage,1,0,3,1,W,4
+M00438,2026-07-30,Mercedes-Benz Stadium,Atlanta,Ghana,Chile,Group Stage,1,0,0,0,D,0
+M00439,2026-06-20,Lumen Field,Seattle,Iraq,Peru,Group Stage,1,0,0,0,D,0
+M00440,2026-07-30,Lumen Field,Seattle,Serbia,Algeria,Group Stage,1,0,2,0,W,2
+M00441,2026-06-13,Estadio Akron,Guadalajara,Egypt,Costa Rica,Group Stage,1,0,1,2,L,3
+M00442,2026-07-27,Lincoln Financial Field,Philadelphia,Ecuador,Tunisia,Group Stage,1,0,2,0,W,2
+M00443,2026-06-29,BMO Field,Toronto,Costa Rica,Morocco,Group Stage,1,0,1,2,L,3
+M00444,2026-06-26,Arrowhead Stadium,Kansas City,Sweden,Australia,Group Stage,1,0,0,1,L,1
+M00445,2026-07-04,BMO Field,Toronto,Panama,Austria,Group Stage,1,0,3,4,L,7
+M00446,2026-07-30,Estadio BBVA,Monterrey,Jamaica,Brazil,Group Stage,1,0,1,1,D,2
+M00447,2026-07-07,Lumen Field,Seattle,South Korea,Saudi Arabia,Group Stage,1,0,0,1,L,1
+M00448,2026-06-19,NRG Stadium,Houston,Austria,Senegal,Group Stage,1,0,2,2,D,4
+M00449,2026-07-11,Estadio Azteca,Mexico City,England,Ghana,Group Stage,1,0,3,2,W,5
+M00450,2026-07-26,Hard Rock Stadium,Miami,Australia,Belgium,Group Stage,1,0,3,4,L,7
+M00451,2026-07-29,Lumen Field,Seattle,Brazil,Netherlands,Group Stage,1,0,2,0,W,2
+M00452,2026-07-13,Mercedes-Benz Stadium,Atlanta,Scotland,Jamaica,Group Stage,1,0,1,0,W,1
+M00453,2026-06-25,BMO Field,Toronto,Canada,Netherlands,Group Stage,1,0,0,1,L,1
+M00454,2026-07-07,SoFi Stadium,Los Angeles,Uruguay,Germany,Group Stage,1,0,2,1,W,3
+M00455,2026-07-04,Lincoln Financial Field,Philadelphia,United States,Iran,Group Stage,1,0,3,2,W,5
+M00456,2026-07-04,Lincoln Financial Field,Philadelphia,Peru,Netherlands,Group Stage,1,0,2,1,W,3
+M00457,2026-06-17,Levi's Stadium,San Francisco,Germany,Chile,Group Stage,1,0,3,0,W,3
+M00458,2026-06-13,Arrowhead Stadium,Kansas City,Switzerland,Croatia,Group Stage,1,0,3,0,W,3
+M00459,2026-06-19,BC Place,Vancouver,Panama,Algeria,Group Stage,1,0,3,2,W,5
+M00460,2026-06-11,AT&T Stadium,Dallas,Costa Rica,Morocco,Group Stage,1,0,1,1,D,2
+M00461,2026-06-24,Mercedes-Benz Stadium,Atlanta,Germany,Scotland,Group Stage,1,0,1,1,D,2
+M00462,2026-07-19,Estadio Akron,Guadalajara,Australia,South Africa,Group Stage,1,0,1,1,D,2
+M00463,2026-06-26,Arrowhead Stadium,Kansas City,Portugal,Argentina,Group Stage,1,0,0,0,D,0
+M00464,2026-06-26,Estadio Akron,Guadalajara,Portugal,England,Group Stage,1,0,1,4,L,5
+M00465,2026-07-10,AT&T Stadium,Dallas,Morocco,Senegal,Group Stage,1,0,3,0,W,3
+M00466,2026-07-19,MetLife Stadium,East Rutherford,Portugal,South Korea,Group Stage,1,0,2,1,W,3
+M00467,2026-07-17,Lincoln Financial Field,Philadelphia,Morocco,South Korea,Group Stage,1,0,1,4,L,5
+M00468,2026-06-29,Estadio Akron,Guadalajara,Algeria,Switzerland,Group Stage,1,0,4,1,W,5
+M00469,2026-07-03,Lincoln Financial Field,Philadelphia,France,Morocco,Group Stage,1,0,3,3,D,6
+M00470,2026-06-22,AT&T Stadium,Dallas,Qatar,Mexico,Group Stage,1,0,3,1,W,4
+M00471,2026-06-15,MetLife Stadium,East Rutherford,Iran,Ecuador,Group Stage,1,0,0,0,D,0
+M00472,2026-06-13,Estadio BBVA,Monterrey,Peru,Japan,Group Stage,1,0,0,1,L,1
+M00473,2026-07-28,MetLife Stadium,East Rutherford,Ecuador,Ukraine,Group Stage,1,0,0,0,D,0
+M00474,2026-07-03,Lincoln Financial Field,Philadelphia,Uruguay,Italy,Group Stage,1,0,1,1,D,2
+M00475,2026-07-21,Hard Rock Stadium,Miami,Egypt,Ghana,Group Stage,1,0,4,1,W,5
+M00476,2026-06-19,SoFi Stadium,Los Angeles,Uzbekistan,Chile,Group Stage,1,0,1,1,D,2
+M00477,2026-07-02,Lumen Field,Seattle,Uruguay,Australia,Group Stage,1,0,1,3,L,4
+M00478,2026-07-25,BC Place,Vancouver,Cameroon,Jamaica,Group Stage,1,0,1,3,L,4
+M00479,2026-06-19,AT&T Stadium,Dallas,Morocco,Serbia,Group Stage,1,0,0,0,D,0
+M00480,2026-06-13,Arrowhead Stadium,Kansas City,Algeria,Jamaica,Group Stage,1,0,3,1,W,4
+M00481,2026-07-31,Gillette Stadium,Boston,Austria,Spain,Group Stage,1,0,0,0,D,0
+M00482,2026-06-30,Estadio BBVA,Monterrey,Spain,Chile,Group Stage,1,0,1,2,L,3
+M00483,2026-06-27,SoFi Stadium,Los Angeles,Saudi Arabia,Panama,Group Stage,1,0,0,0,D,0
+M00484,2026-06-29,Estadio Azteca,Mexico City,Nigeria,Austria,Group Stage,1,0,2,2,D,4
+M00485,2026-07-02,NRG Stadium,Houston,England,Ghana,Group Stage,1,0,3,1,W,4
+M00486,2026-07-08,Estadio BBVA,Monterrey,Portugal,Peru,Group Stage,1,0,4,0,W,4
+M00487,2026-07-05,Levi's Stadium,San Francisco,South Africa,Costa Rica,Group Stage,1,0,1,1,D,2
+M00488,2026-07-25,BC Place,Vancouver,Serbia,South Korea,Group Stage,1,0,0,1,L,1
+M00489,2026-06-28,AT&T Stadium,Dallas,Ecuador,Saudi Arabia,Group Stage,1,0,0,1,L,1
+M00490,2026-06-16,Estadio Akron,Guadalajara,Egypt,Canada,Group Stage,1,0,0,2,L,2
+M00491,2026-07-15,Arrowhead Stadium,Kansas City,Iraq,Serbia,Group Stage,1,0,0,1,L,1
+M00492,2026-06-16,Levi's Stadium,San Francisco,Colombia,Belgium,Group Stage,1,0,0,0,D,0
+M00493,2026-06-30,BMO Field,Toronto,Ghana,Brazil,Group Stage,1,0,0,3,L,3
+M00494,2026-07-08,Lumen Field,Seattle,Iraq,Egypt,Group Stage,1,0,2,0,W,2
+M00495,2026-07-03,BMO Field,Toronto,Tunisia,Costa Rica,Group Stage,1,0,2,2,D,4
+M00496,2026-07-03,Estadio Akron,Guadalajara,Spain,South Africa,Group Stage,1,0,0,3,L,3
+M00497,2026-07-31,SoFi Stadium,Los Angeles,Scotland,Nigeria,Group Stage,1,0,0,1,L,1
+M00498,2026-07-21,Estadio BBVA,Monterrey,Italy,Cameroon,Group Stage,1,0,3,0,W,3
+M00499,2026-07-28,Lumen Field,Seattle,Ecuador,Iran,Group Stage,1,0,0,3,L,3
+M00500,2026-07-19,BMO Field,Toronto,Germany,Denmark,Group Stage,1,0,0,3,L,3
+M00501,2026-06-15,Lincoln Financial Field,Philadelphia,Spain,Switzerland,Group Stage,1,0,3,0,W,3
+M00502,2026-07-04,Estadio BBVA,Monterrey,Nigeria,Ecuador,Group Stage,1,0,0,0,D,0
+M00503,2026-07-19,Mercedes-Benz Stadium,Atlanta,Qatar,Spain,Group Stage,1,0,3,2,W,5
+M00504,2026-07-04,Estadio Azteca,Mexico City,Cameroon,Costa Rica,Group Stage,1,0,1,0,W,1
+M00505,2026-07-17,Mercedes-Benz Stadium,Atlanta,Costa Rica,Italy,Group Stage,1,0,1,2,L,3
+M00506,2026-07-06,Levi's Stadium,San Francisco,Iran,Ecuador,Group Stage,1,0,2,2,D,4
+M00507,2026-06-26,Hard Rock Stadium,Miami,Nigeria,Scotland,Group Stage,1,0,2,1,W,3
+M00508,2026-07-12,Estadio BBVA,Monterrey,Germany,Austria,Group Stage,1,0,1,0,W,1
+M00509,2026-06-27,NRG Stadium,Houston,Australia,Portugal,Group Stage,1,0,1,1,D,2
+M00510,2026-06-24,Arrowhead Stadium,Kansas City,Algeria,Costa Rica,Group Stage,1,0,0,1,L,1
+M00511,2026-06-23,Hard Rock Stadium,Miami,Tunisia,Japan,Group Stage,1,0,1,3,L,4
+M00512,2026-07-09,Lumen Field,Seattle,Croatia,Italy,Group Stage,1,0,0,0,D,0
+M00513,2026-06-16,Levi's Stadium,San Francisco,Algeria,Costa Rica,Group Stage,1,0,3,1,W,4
+M00514,2026-07-26,AT&T Stadium,Dallas,Ghana,Uruguay,Group Stage,1,0,1,0,W,1
+M00515,2026-06-29,Arrowhead Stadium,Kansas City,Australia,Saudi Arabia,Group Stage,1,0,1,0,W,1
+M00516,2026-07-26,Lumen Field,Seattle,Denmark,Egypt,Group Stage,1,0,0,0,D,0
+M00517,2026-06-25,Hard Rock Stadium,Miami,Ecuador,Iran,Group Stage,1,0,0,1,L,1
+M00518,2026-06-26,BC Place,Vancouver,Austria,Croatia,Group Stage,1,0,3,1,W,4
+M00519,2026-07-16,Estadio Azteca,Mexico City,Germany,Peru,Group Stage,1,0,3,1,W,4
+M00520,2026-06-19,AT&T Stadium,Dallas,Jamaica,Qatar,Group Stage,1,0,0,2,L,2
+M00521,2026-07-06,BC Place,Vancouver,Italy,Colombia,Group Stage,1,0,0,1,L,1
+M00522,2026-07-30,Estadio Akron,Guadalajara,Iran,Mexico,Group Stage,1,0,0,1,L,1
+M00523,2026-06-19,Levi's Stadium,San Francisco,Qatar,Italy,Group Stage,1,0,3,2,W,5
+M00524,2026-07-09,BMO Field,Toronto,Nigeria,Italy,Group Stage,1,0,2,1,W,3
+M00525,2026-07-03,Mercedes-Benz Stadium,Atlanta,Cameroon,Iran,Group Stage,1,0,0,0,D,0
+M00526,2026-07-18,Lumen Field,Seattle,Australia,Nigeria,Group Stage,1,0,2,4,L,6
+M00527,2026-07-13,SoFi Stadium,Los Angeles,Croatia,Costa Rica,Group Stage,1,0,3,1,W,4
+M00528,2026-06-20,Arrowhead Stadium,Kansas City,Portugal,Saudi Arabia,Group Stage,1,0,3,1,W,4
+M00529,2026-07-01,Lincoln Financial Field,Philadelphia,Denmark,Serbia,Group Stage,1,0,1,0,W,1
+M00530,2026-06-29,AT&T Stadium,Dallas,Uruguay,Saudi Arabia,Group Stage,1,0,2,2,D,4
+M00531,2026-07-21,NRG Stadium,Houston,Ukraine,Austria,Group Stage,1,0,0,2,L,2
+M00532,2026-06-30,AT&T Stadium,Dallas,Croatia,Nigeria,Group Stage,1,0,0,2,L,2
+M00533,2026-06-21,Mercedes-Benz Stadium,Atlanta,South Korea,Ghana,Group Stage,1,0,2,0,W,2
+M00534,2026-07-20,Levi's Stadium,San Francisco,Denmark,Cameroon,Group Stage,1,0,1,4,L,5
+M00535,2026-06-12,AT&T Stadium,Dallas,Qatar,Spain,Group Stage,1,0,1,1,D,2
+M00536,2026-07-30,NRG Stadium,Houston,Spain,Ghana,Group Stage,1,0,1,3,L,4
+M00537,2026-07-30,Estadio Akron,Guadalajara,Nigeria,Poland,Group Stage,1,0,1,2,L,3
+M00538,2026-06-12,BC Place,Vancouver,Senegal,Nigeria,Group Stage,1,0,0,1,L,1
+M00539,2026-06-29,Arrowhead Stadium,Kansas City,Morocco,Saudi Arabia,Group Stage,1,0,0,0,D,0
+M00540,2026-07-24,Estadio BBVA,Monterrey,Panama,Turkey,Group Stage,1,0,1,1,D,2
+M00541,2026-06-15,SoFi Stadium,Los Angeles,Argentina,Panama,Group Stage,1,0,1,2,L,3
+M00542,2026-07-07,BC Place,Vancouver,Denmark,Jamaica,Group Stage,1,0,3,4,L,7
+M00543,2026-07-02,Mercedes-Benz Stadium,Atlanta,Jamaica,Poland,Group Stage,1,0,1,0,W,1
+M00544,2026-07-01,Estadio Azteca,Mexico City,Colombia,Egypt,Group Stage,1,0,0,5,L,5
+M00545,2026-07-29,Estadio Azteca,Mexico City,United States,Croatia,Group Stage,1,0,2,7,L,9
+M00546,2026-06-17,Levi's Stadium,San Francisco,South Korea,Qatar,Group Stage,1,0,1,2,L,3
+M00547,2026-06-18,NRG Stadium,Houston,Turkey,Panama,Group Stage,1,0,0,0,D,0
+M00548,2026-06-20,Hard Rock Stadium,Miami,Costa Rica,Turkey,Group Stage,1,0,2,0,W,2
+M00549,2026-07-05,Estadio Akron,Guadalajara,England,Argentina,Group Stage,1,0,1,1,D,2
+M00550,2026-07-01,Levi's Stadium,San Francisco,Turkey,Denmark,Group Stage,1,0,1,0,W,1
+M00551,2026-07-12,BMO Field,Toronto,Austria,Denmark,Group Stage,1,0,2,0,W,2
+M00552,2026-07-12,MetLife Stadium,East Rutherford,Japan,Argentina,Group Stage,1,0,1,0,W,1
+M00553,2026-07-13,BMO Field,Toronto,Netherlands,Mexico,Group Stage,1,0,2,1,W,3
+M00554,2026-07-18,Estadio Azteca,Mexico City,Turkey,Poland,Group Stage,1,0,1,1,D,2
+M00555,2026-06-29,BC Place,Vancouver,England,Italy,Group Stage,1,0,2,1,W,3
+M00556,2026-07-24,BC Place,Vancouver,Iraq,Ghana,Group Stage,1,0,2,1,W,3
+M00557,2026-06-11,Hard Rock Stadium,Miami,Brazil,Australia,Group Stage,1,0,1,2,L,3
+M00558,2026-06-27,Estadio Azteca,Mexico City,Canada,Croatia,Group Stage,1,0,2,2,D,4
+M00559,2026-06-13,Estadio BBVA,Monterrey,United States,Ecuador,Group Stage,1,0,0,0,D,0
+M00560,2026-07-16,Gillette Stadium,Boston,England,Uzbekistan,Group Stage,1,0,3,2,W,5
+M00561,2026-06-29,AT&T Stadium,Dallas,Ecuador,Qatar,Group Stage,1,0,0,4,L,4
+M00562,2026-07-09,NRG Stadium,Houston,Peru,Iran,Group Stage,1,0,0,3,L,3
+M00563,2026-07-20,Hard Rock Stadium,Miami,Senegal,Tunisia,Group Stage,1,0,2,2,D,4
+M00564,2026-07-06,Estadio Azteca,Mexico City,Croatia,Belgium,Group Stage,1,0,2,3,L,5
+M00565,2026-07-04,Mercedes-Benz Stadium,Atlanta,Chile,Qatar,Group Stage,1,0,1,1,D,2
+M00566,2026-07-13,Estadio BBVA,Monterrey,Austria,Senegal,Group Stage,1,0,1,2,L,3
+M00567,2026-06-13,SoFi Stadium,Los Angeles,South Korea,Spain,Group Stage,1,0,2,3,L,5
+M00568,2026-07-02,BC Place,Vancouver,Croatia,Egypt,Group Stage,1,0,1,1,D,2
+M00569,2026-06-20,Mercedes-Benz Stadium,Atlanta,Iran,Jamaica,Group Stage,1,0,4,1,W,5
+M00570,2026-07-01,Lumen Field,Seattle,Colombia,Morocco,Group Stage,1,0,1,2,L,3
+M00571,2026-07-28,Arrowhead Stadium,Kansas City,United States,Morocco,Group Stage,1,0,0,0,D,0
+M00572,2026-07-13,BC Place,Vancouver,Uzbekistan,Chile,Group Stage,1,0,0,0,D,0
+M00573,2026-06-30,BC Place,Vancouver,Algeria,Qatar,Group Stage,1,0,2,1,W,3
+M00574,2026-07-02,Hard Rock Stadium,Miami,Germany,Peru,Group Stage,1,0,4,0,W,4
+M00575,2026-06-30,MetLife Stadium,East Rutherford,Mexico,Iraq,Group Stage,1,0,1,0,W,1
+M00576,2026-06-27,Lincoln Financial Field,Philadelphia,Iraq,Panama,Group Stage,1,0,0,2,L,2
+M00577,2026-07-18,BC Place,Vancouver,Egypt,England,Group Stage,1,0,3,2,W,5
+M00578,2026-07-21,Estadio BBVA,Monterrey,Denmark,Saudi Arabia,Group Stage,1,0,2,1,W,3
+M00579,2026-06-26,SoFi Stadium,Los Angeles,Switzerland,Tunisia,Round of 32,2,1,1,2,L,3
+M00580,2026-06-18,Gillette Stadium,Boston,Qatar,Algeria,Round of 32,2,1,4,5,L,9
+M00581,2026-07-01,Estadio Akron,Guadalajara,Germany,Jamaica,Round of 32,2,1,1,0,W,1
+M00582,2026-07-25,Gillette Stadium,Boston,Switzerland,Canada,Round of 32,2,1,2,3,L,5
+M00583,2026-07-30,BC Place,Vancouver,Mexico,Iran,Round of 32,2,1,1,1,D,2
+M00584,2026-06-14,Mercedes-Benz Stadium,Atlanta,South Africa,Egypt,Round of 32,2,1,1,1,D,2
+M00585,2026-07-16,Levi's Stadium,San Francisco,Iran,Poland,Round of 32,2,1,1,2,L,3
+M00586,2026-07-14,Estadio BBVA,Monterrey,Ghana,Panama,Round of 32,2,1,1,0,W,1
+M00587,2026-07-10,Levi's Stadium,San Francisco,Colombia,Serbia,Round of 32,2,1,2,0,W,2
+M00588,2026-07-24,NRG Stadium,Houston,Saudi Arabia,Uruguay,Round of 32,2,1,1,1,D,2
+M00589,2026-06-23,Lincoln Financial Field,Philadelphia,Senegal,Panama,Round of 32,2,1,0,0,D,0
+M00590,2026-06-30,Lincoln Financial Field,Philadelphia,Scotland,Qatar,Round of 32,2,1,3,3,D,6
+M00591,2026-07-26,Gillette Stadium,Boston,Argentina,Brazil,Round of 32,2,1,2,2,D,4
+M00592,2026-07-12,Levi's Stadium,San Francisco,Tunisia,Egypt,Round of 32,2,1,0,0,D,0
+M00593,2026-07-16,NRG Stadium,Houston,Panama,Uruguay,Round of 32,2,1,1,1,D,2
+M00594,2026-07-17,Estadio BBVA,Monterrey,Brazil,Portugal,Round of 32,2,1,2,0,W,2
+M00595,2026-07-30,Mercedes-Benz Stadium,Atlanta,United States,Uruguay,Round of 32,2,1,0,1,L,1
+M00596,2026-06-29,AT&T Stadium,Dallas,Brazil,Spain,Round of 32,2,1,1,2,L,3
+M00597,2026-07-22,NRG Stadium,Houston,Uruguay,Jamaica,Round of 32,2,1,1,2,L,3
+M00598,2026-06-24,Gillette Stadium,Boston,South Africa,Panama,Round of 32,2,1,2,0,W,2
+M00599,2026-07-16,NRG Stadium,Houston,Saudi Arabia,Scotland,Round of 32,2,1,6,1,W,7
+M00600,2026-07-20,Lincoln Financial Field,Philadelphia,Croatia,Belgium,Round of 32,2,1,1,2,L,3
+M00601,2026-07-23,Lincoln Financial Field,Philadelphia,Turkey,England,Round of 32,2,1,0,3,L,3
+M00602,2026-06-14,Hard Rock Stadium,Miami,Morocco,Sweden,Round of 32,2,1,1,2,L,3
+M00603,2026-07-26,BC Place,Vancouver,Mexico,Chile,Round of 32,2,1,1,1,D,2
+M00604,2026-07-30,Mercedes-Benz Stadium,Atlanta,Belgium,Tunisia,Round of 32,2,1,2,1,W,3
+M00605,2026-06-21,Estadio Akron,Guadalajara,France,Qatar,Round of 32,2,1,2,2,D,4
+M00606,2026-07-11,Gillette Stadium,Boston,Nigeria,Panama,Round of 32,2,1,3,1,W,4
+M00607,2026-06-29,SoFi Stadium,Los Angeles,Brazil,Chile,Round of 32,2,1,3,1,W,4
+M00608,2026-07-17,Lincoln Financial Field,Philadelphia,Netherlands,Ghana,Round of 32,2,1,0,1,L,1
+M00609,2026-06-13,Lumen Field,Seattle,Saudi Arabia,South Africa,Round of 32,2,1,1,2,L,3
+M00610,2026-06-13,Estadio BBVA,Monterrey,Mexico,Serbia,Round of 32,2,1,0,3,L,3
+M00611,2026-07-28,Arrowhead Stadium,Kansas City,Japan,Serbia,Round of 32,2,1,2,3,L,5
+M00612,2026-06-30,Hard Rock Stadium,Miami,Spain,France,Round of 32,2,1,0,2,L,2
+M00613,2026-07-10,BC Place,Vancouver,Chile,Brazil,Round of 32,2,1,1,1,D,2
+M00614,2026-07-10,NRG Stadium,Houston,Croatia,Iran,Round of 32,2,1,2,3,L,5
+M00615,2026-07-02,Lumen Field,Seattle,Austria,Portugal,Round of 32,2,1,1,1,D,2
+M00616,2026-07-22,NRG Stadium,Houston,Egypt,Jamaica,Round of 32,2,1,1,2,L,3
+M00617,2026-06-11,Levi's Stadium,San Francisco,Algeria,Serbia,Round of 32,2,1,0,1,L,1
+M00618,2026-07-24,Gillette Stadium,Boston,Brazil,Uzbekistan,Round of 32,2,1,3,1,W,4
+M00619,2026-07-21,Estadio BBVA,Monterrey,Serbia,Morocco,Round of 32,2,1,2,2,D,4
+M00620,2026-07-01,AT&T Stadium,Dallas,Canada,Iran,Round of 32,2,1,1,2,L,3
+M00621,2026-06-17,Lumen Field,Seattle,United States,Cameroon,Round of 32,2,1,1,0,W,1
+M00622,2026-07-01,Lincoln Financial Field,Philadelphia,Croatia,Japan,Round of 32,2,1,1,1,D,2
+M00623,2026-07-05,Lincoln Financial Field,Philadelphia,France,Scotland,Round of 32,2,1,0,0,D,0
+M00624,2026-07-02,Arrowhead Stadium,Kansas City,Costa Rica,Scotland,Round of 32,2,1,3,2,W,5
+M00625,2026-07-17,MetLife Stadium,East Rutherford,Uzbekistan,South Africa,Round of 32,2,1,1,1,D,2
+M00626,2026-07-04,Lincoln Financial Field,Philadelphia,Ukraine,Ghana,Round of 32,2,1,0,2,L,2
+M00627,2026-06-18,BMO Field,Toronto,England,Cameroon,Round of 32,2,1,3,1,W,4
+M00628,2026-07-06,Arrowhead Stadium,Kansas City,Argentina,Denmark,Round of 32,2,1,1,1,D,2
+M00629,2026-07-21,Arrowhead Stadium,Kansas City,Tunisia,Portugal,Round of 32,2,1,3,0,W,3
+M00630,2026-06-25,Lincoln Financial Field,Philadelphia,Ecuador,Morocco,Round of 32,2,1,0,3,L,3
+M00631,2026-06-20,BMO Field,Toronto,Croatia,Japan,Round of 32,2,1,4,2,W,6
+M00632,2026-07-04,Estadio Akron,Guadalajara,South Africa,Iraq,Round of 32,2,1,0,0,D,0
+M00633,2026-07-11,Gillette Stadium,Boston,Tunisia,Australia,Round of 32,2,1,2,0,W,2
+M00634,2026-07-29,AT&T Stadium,Dallas,Turkey,Tunisia,Round of 32,2,1,1,0,W,1
+M00635,2026-07-14,Estadio Azteca,Mexico City,Iran,Costa Rica,Round of 32,2,1,0,0,D,0
+M00636,2026-06-18,SoFi Stadium,Los Angeles,Italy,Uzbekistan,Round of 32,2,1,0,1,L,1
+M00637,2026-06-23,Mercedes-Benz Stadium,Atlanta,Australia,South Korea,Round of 32,2,1,3,0,W,3
+M00638,2026-07-14,BMO Field,Toronto,Denmark,Chile,Round of 32,2,1,0,0,D,0
+M00639,2026-06-24,BC Place,Vancouver,Portugal,Tunisia,Round of 32,2,1,1,0,W,1
+M00640,2026-07-09,SoFi Stadium,Los Angeles,Netherlands,Iran,Round of 32,2,1,2,0,W,2
+M00641,2026-07-13,Estadio Akron,Guadalajara,Jamaica,Croatia,Round of 32,2,1,0,5,L,5
+M00642,2026-06-14,BMO Field,Toronto,Jamaica,Uzbekistan,Round of 32,2,1,3,2,W,5
+M00643,2026-07-27,MetLife Stadium,East Rutherford,Cameroon,Argentina,Round of 32,2,1,1,1,D,2
+M00644,2026-06-11,Gillette Stadium,Boston,United States,Ukraine,Round of 32,2,1,2,3,L,5
+M00645,2026-06-13,Estadio Akron,Guadalajara,Uzbekistan,Italy,Round of 32,2,1,1,0,W,1
+M00646,2026-06-15,SoFi Stadium,Los Angeles,Uruguay,Algeria,Round of 32,2,1,0,2,L,2
+M00647,2026-06-13,Arrowhead Stadium,Kansas City,Italy,Japan,Round of 32,2,1,2,1,W,3
+M00648,2026-07-30,Mercedes-Benz Stadium,Atlanta,Mexico,Serbia,Round of 32,2,1,1,3,L,4
+M00649,2026-07-22,Estadio Akron,Guadalajara,Nigeria,South Africa,Round of 32,2,1,1,1,D,2
+M00650,2026-07-09,Estadio BBVA,Monterrey,Ecuador,United States,Round of 32,2,1,1,1,D,2
+M00651,2026-07-24,Mercedes-Benz Stadium,Atlanta,Peru,Netherlands,Round of 32,2,1,0,2,L,2
+M00652,2026-06-18,Lumen Field,Seattle,Nigeria,Uruguay,Round of 32,2,1,0,1,L,1
+M00653,2026-07-14,Mercedes-Benz Stadium,Atlanta,Saudi Arabia,United States,Round of 32,2,1,1,1,D,2
+M00654,2026-06-11,MetLife Stadium,East Rutherford,Egypt,Sweden,Round of 32,2,1,2,1,W,3
+M00655,2026-07-24,Estadio Akron,Guadalajara,Argentina,Panama,Round of 32,2,1,2,0,W,2
+M00656,2026-06-25,Lincoln Financial Field,Philadelphia,Saudi Arabia,Peru,Round of 32,2,1,0,2,L,2
+M00657,2026-06-20,NRG Stadium,Houston,Jamaica,Uruguay,Round of 32,2,1,0,1,L,1
+M00658,2026-07-29,Hard Rock Stadium,Miami,Austria,South Africa,Round of 32,2,1,1,4,L,5
+M00659,2026-07-07,MetLife Stadium,East Rutherford,Spain,Cameroon,Round of 32,2,1,1,0,W,1
+M00660,2026-06-15,Hard Rock Stadium,Miami,Turkey,Poland,Round of 32,2,1,0,2,L,2
+M00661,2026-07-09,SoFi Stadium,Los Angeles,Iraq,Spain,Round of 32,2,1,2,1,W,3
+M00662,2026-07-06,BMO Field,Toronto,Turkey,Spain,Round of 32,2,1,0,5,L,5
+M00663,2026-06-24,SoFi Stadium,Los Angeles,Sweden,Australia,Round of 32,2,1,2,1,W,3
+M00664,2026-06-29,Lincoln Financial Field,Philadelphia,Croatia,Iran,Round of 32,2,1,1,1,D,2
+M00665,2026-07-01,Levi's Stadium,San Francisco,Egypt,Qatar,Round of 32,2,1,2,0,W,2
+M00666,2026-06-20,Lincoln Financial Field,Philadelphia,Turkey,Colombia,Round of 32,2,1,3,1,W,4
+M00667,2026-06-28,SoFi Stadium,Los Angeles,Mexico,Argentina,Round of 32,2,1,0,2,L,2
+M00668,2026-07-28,Lumen Field,Seattle,Australia,Iraq,Round of 32,2,1,0,0,D,0
+M00669,2026-07-08,BC Place,Vancouver,Morocco,Tunisia,Round of 32,2,1,1,0,W,1
+M00670,2026-07-22,Estadio BBVA,Monterrey,England,Ecuador,Round of 32,2,1,2,1,W,3
+M00671,2026-07-25,Estadio Akron,Guadalajara,Iran,Colombia,Round of 32,2,1,2,1,W,3
+M00672,2026-06-30,Estadio BBVA,Monterrey,Mexico,Switzerland,Round of 32,2,1,0,1,L,1
+M00673,2026-07-11,Lincoln Financial Field,Philadelphia,Serbia,Australia,Round of 32,2,1,1,0,W,1
+M00674,2026-07-26,Mercedes-Benz Stadium,Atlanta,Sweden,Colombia,Round of 32,2,1,1,2,L,3
+M00675,2026-07-16,Estadio Akron,Guadalajara,Jamaica,England,Round of 32,2,1,2,2,D,4
+M00676,2026-07-14,Mercedes-Benz Stadium,Atlanta,Mexico,Qatar,Round of 32,2,1,0,1,L,1
+M00677,2026-06-27,Gillette Stadium,Boston,Peru,Turkey,Round of 32,2,1,1,2,L,3
+M00678,2026-06-16,BMO Field,Toronto,Chile,Ghana,Round of 32,2,1,2,0,W,2
+M00679,2026-07-15,Gillette Stadium,Boston,Ecuador,Netherlands,Round of 32,2,1,3,2,W,5
+M00680,2026-07-05,SoFi Stadium,Los Angeles,England,Brazil,Round of 32,2,1,1,1,D,2
+M00681,2026-07-29,Gillette Stadium,Boston,Italy,Poland,Round of 32,2,1,1,3,L,4
+M00682,2026-07-02,Arrowhead Stadium,Kansas City,Panama,Poland,Round of 32,2,1,0,5,L,5
+M00683,2026-06-23,Hard Rock Stadium,Miami,France,Sweden,Round of 32,2,1,2,2,D,4
+M00684,2026-06-26,Gillette Stadium,Boston,South Africa,Panama,Round of 32,2,1,1,1,D,2
+M00685,2026-07-16,Levi's Stadium,San Francisco,United States,Turkey,Round of 32,2,1,0,5,L,5
+M00686,2026-07-10,Estadio Azteca,Mexico City,Brazil,United States,Round of 32,2,1,3,2,W,5
+M00687,2026-07-04,BC Place,Vancouver,Argentina,Ukraine,Round of 32,2,1,1,2,L,3
+M00688,2026-07-27,BC Place,Vancouver,Jamaica,Belgium,Round of 32,2,1,2,0,W,2
+M00689,2026-07-04,Levi's Stadium,San Francisco,Colombia,Poland,Round of 32,2,1,4,0,W,4
+M00690,2026-07-17,Lincoln Financial Field,Philadelphia,Mexico,Spain,Round of 32,2,1,0,1,L,1
+M00691,2026-06-12,NRG Stadium,Houston,South Africa,Switzerland,Round of 32,2,1,0,1,L,1
+M00692,2026-07-18,Estadio Akron,Guadalajara,Australia,Iraq,Round of 32,2,1,2,2,D,4
+M00693,2026-06-23,Levi's Stadium,San Francisco,Brazil,Switzerland,Round of 32,2,1,1,0,W,1
+M00694,2026-07-17,Lincoln Financial Field,Philadelphia,Sweden,United States,Round of 32,2,1,1,1,D,2
+M00695,2026-07-22,Levi's Stadium,San Francisco,Japan,Qatar,Round of 32,2,1,4,1,W,5
+M00696,2026-07-27,BC Place,Vancouver,Ukraine,South Korea,Round of 32,2,1,2,2,D,4
+M00697,2026-07-27,Estadio Azteca,Mexico City,Jamaica,Denmark,Round of 32,2,1,5,1,W,6
+M00698,2026-07-27,BC Place,Vancouver,Denmark,Croatia,Round of 32,2,1,0,0,D,0
+M00699,2026-07-22,SoFi Stadium,Los Angeles,Serbia,Australia,Round of 32,2,1,1,3,L,4
+M00700,2026-06-15,SoFi Stadium,Los Angeles,Iran,Spain,Round of 32,2,1,1,1,D,2
+M00701,2026-06-19,Lincoln Financial Field,Philadelphia,France,Canada,Round of 32,2,1,4,0,W,4
+M00702,2026-06-20,MetLife Stadium,East Rutherford,Italy,Egypt,Round of 32,2,1,0,3,L,3
+M00703,2026-07-10,Estadio Azteca,Mexico City,Poland,Iran,Round of 32,2,1,1,0,W,1
+M00704,2026-07-21,BC Place,Vancouver,England,Morocco,Round of 32,2,1,1,0,W,1
+M00705,2026-06-12,MetLife Stadium,East Rutherford,Ghana,Japan,Round of 32,2,1,0,2,L,2
+M00706,2026-07-07,MetLife Stadium,East Rutherford,Saudi Arabia,Qatar,Round of 32,2,1,2,0,W,2
+M00707,2026-07-27,NRG Stadium,Houston,Germany,Saudi Arabia,Round of 32,2,1,1,3,L,4
+M00708,2026-06-12,Estadio Akron,Guadalajara,Saudi Arabia,Brazil,Round of 32,2,1,1,1,D,2
+M00709,2026-06-17,Mercedes-Benz Stadium,Atlanta,Serbia,Belgium,Round of 32,2,1,2,1,W,3
+M00710,2026-07-20,NRG Stadium,Houston,Turkey,Austria,Round of 32,2,1,2,0,W,2
+M00711,2026-07-31,Estadio BBVA,Monterrey,Uruguay,Scotland,Round of 32,2,1,2,2,D,4
+M00712,2026-07-06,BMO Field,Toronto,Netherlands,Peru,Round of 32,2,1,1,2,L,3
+M00713,2026-07-25,Lincoln Financial Field,Philadelphia,Qatar,Turkey,Round of 32,2,1,2,0,W,2
+M00714,2026-06-16,SoFi Stadium,Los Angeles,Argentina,Tunisia,Round of 32,2,1,3,2,W,5
+M00715,2026-07-05,Estadio BBVA,Monterrey,Netherlands,Mexico,Round of 32,2,1,0,5,L,5
+M00716,2026-06-14,MetLife Stadium,East Rutherford,Australia,Panama,Round of 32,2,1,2,1,W,3
+M00717,2026-06-16,BC Place,Vancouver,Tunisia,Denmark,Round of 32,2,1,2,3,L,5
+M00718,2026-07-31,Levi's Stadium,San Francisco,Canada,Ghana,Round of 32,2,1,1,1,D,2
+M00719,2026-07-14,SoFi Stadium,Los Angeles,Qatar,Belgium,Round of 32,2,1,1,1,D,2
+M00720,2026-07-25,BC Place,Vancouver,Sweden,Poland,Round of 32,2,1,1,1,D,2
+M00721,2026-06-15,NRG Stadium,Houston,Scotland,Spain,Round of 32,2,1,2,1,W,3
+M00722,2026-07-23,SoFi Stadium,Los Angeles,Saudi Arabia,Uzbekistan,Round of 32,2,1,2,0,W,2
+M00723,2026-06-12,Gillette Stadium,Boston,Serbia,Chile,Round of 32,2,1,1,1,D,2
+M00724,2026-07-29,Estadio BBVA,Monterrey,Uzbekistan,Switzerland,Round of 32,2,1,1,2,L,3
+M00725,2026-06-21,Lincoln Financial Field,Philadelphia,Italy,Colombia,Round of 32,2,1,0,1,L,1
+M00726,2026-07-24,Levi's Stadium,San Francisco,Qatar,Peru,Round of 32,2,1,1,1,D,2
+M00727,2026-07-31,AT&T Stadium,Dallas,Peru,Croatia,Round of 32,2,1,0,0,D,0
+M00728,2026-06-14,Hard Rock Stadium,Miami,South Korea,Uruguay,Round of 32,2,1,2,1,W,3
+M00729,2026-06-15,Levi's Stadium,San Francisco,Canada,Sweden,Round of 32,2,1,1,0,W,1
+M00730,2026-07-19,Estadio BBVA,Monterrey,Iraq,Morocco,Round of 32,2,1,3,0,W,3
+M00731,2026-07-21,NRG Stadium,Houston,Colombia,Germany,Round of 32,2,1,2,0,W,2
+M00732,2026-06-25,Estadio Azteca,Mexico City,Costa Rica,South Korea,Round of 32,2,1,1,2,L,3
+M00733,2026-07-08,Lumen Field,Seattle,Australia,Peru,Round of 32,2,1,2,2,D,4
+M00734,2026-07-23,Estadio BBVA,Monterrey,Cameroon,Uzbekistan,Round of 32,2,1,2,1,W,3
+M00735,2026-06-29,Lincoln Financial Field,Philadelphia,Netherlands,Morocco,Round of 32,2,1,1,1,D,2
+M00736,2026-06-16,NRG Stadium,Houston,Algeria,Italy,Round of 32,2,1,1,2,L,3
+M00737,2026-07-26,Mercedes-Benz Stadium,Atlanta,Switzerland,United States,Round of 32,2,1,2,2,D,4
+M00738,2026-07-01,Estadio Azteca,Mexico City,South Africa,Peru,Round of 32,2,1,0,1,L,1
+M00739,2026-06-11,Arrowhead Stadium,Kansas City,Belgium,Netherlands,Round of 32,2,1,2,0,W,2
+M00740,2026-07-29,NRG Stadium,Houston,Costa Rica,Ecuador,Round of 32,2,1,3,3,D,6
+M00741,2026-06-16,Lumen Field,Seattle,Belgium,Switzerland,Round of 32,2,1,0,3,L,3
+M00742,2026-07-16,Estadio Akron,Guadalajara,Canada,Jamaica,Round of 32,2,1,1,0,W,1
+M00743,2026-06-16,Estadio Azteca,Mexico City,Belgium,Germany,Round of 32,2,1,1,1,D,2
+M00744,2026-07-19,Levi's Stadium,San Francisco,Australia,Netherlands,Round of 32,2,1,1,1,D,2
+M00745,2026-06-29,Estadio Akron,Guadalajara,Peru,France,Round of 32,2,1,2,1,W,3
+M00746,2026-07-27,Lincoln Financial Field,Philadelphia,Peru,Netherlands,Round of 32,2,1,0,1,L,1
+M00747,2026-06-21,Estadio BBVA,Monterrey,Qatar,Iran,Round of 32,2,1,2,1,W,3
+M00748,2026-06-28,Arrowhead Stadium,Kansas City,Denmark,Croatia,Round of 32,2,1,0,1,L,1
+M00749,2026-06-20,AT&T Stadium,Dallas,Scotland,South Korea,Round of 32,2,1,1,1,D,2
+M00750,2026-06-28,Estadio Akron,Guadalajara,Denmark,Costa Rica,Round of 32,2,1,1,2,L,3
+M00751,2026-07-31,AT&T Stadium,Dallas,Argentina,Japan,Round of 32,2,1,1,2,L,3
+M00752,2026-06-26,BC Place,Vancouver,Ecuador,Ukraine,Round of 32,2,1,3,1,W,4
+M00753,2026-06-23,BMO Field,Toronto,Iraq,Morocco,Round of 32,2,1,2,1,W,3
+M00754,2026-06-30,MetLife Stadium,East Rutherford,Belgium,Switzerland,Round of 32,2,1,3,1,W,4
+M00755,2026-07-20,Estadio BBVA,Monterrey,United States,Chile,Round of 32,2,1,2,1,W,3
+M00756,2026-07-02,Estadio Akron,Guadalajara,Chile,Jamaica,Round of 32,2,1,1,2,L,3
+M00757,2026-06-19,Arrowhead Stadium,Kansas City,Nigeria,Iraq,Round of 16,3,1,2,0,W,2
+M00758,2026-07-25,Gillette Stadium,Boston,Colombia,Senegal,Round of 16,3,1,1,0,W,1
+M00759,2026-06-22,Estadio BBVA,Monterrey,Panama,Colombia,Round of 16,3,1,1,2,L,3
+M00760,2026-07-28,BC Place,Vancouver,Colombia,Brazil,Round of 16,3,1,0,2,L,2
+M00761,2026-07-01,Estadio BBVA,Monterrey,Qatar,Turkey,Round of 16,3,1,1,0,W,1
+M00762,2026-07-04,Hard Rock Stadium,Miami,Scotland,Mexico,Round of 16,3,1,3,0,W,3
+M00763,2026-07-18,Lumen Field,Seattle,Qatar,Austria,Round of 16,3,1,1,1,D,2
+M00764,2026-06-12,BMO Field,Toronto,Cameroon,Australia,Round of 16,3,1,1,1,D,2
+M00765,2026-07-09,Arrowhead Stadium,Kansas City,Algeria,Poland,Round of 16,3,1,1,1,D,2
+M00766,2026-07-31,Estadio Akron,Guadalajara,Tunisia,Italy,Round of 16,3,1,2,1,W,3
+M00767,2026-06-19,Arrowhead Stadium,Kansas City,Cameroon,Japan,Round of 16,3,1,2,1,W,3
+M00768,2026-07-23,Mercedes-Benz Stadium,Atlanta,Turkey,Scotland,Round of 16,3,1,1,1,D,2
+M00769,2026-07-31,Estadio BBVA,Monterrey,Algeria,Canada,Round of 16,3,1,1,2,L,3
+M00770,2026-07-19,BC Place,Vancouver,Italy,Jamaica,Round of 16,3,1,3,1,W,4
+M00771,2026-07-15,Estadio Akron,Guadalajara,Uzbekistan,United States,Round of 16,3,1,0,1,L,1
+M00772,2026-07-31,Estadio Azteca,Mexico City,Saudi Arabia,Spain,Round of 16,3,1,0,0,D,0
+M00773,2026-07-19,AT&T Stadium,Dallas,Tunisia,Saudi Arabia,Round of 16,3,1,1,0,W,1
+M00774,2026-07-23,Estadio Azteca,Mexico City,Belgium,Ukraine,Round of 16,3,1,2,2,D,4
+M00775,2026-07-20,SoFi Stadium,Los Angeles,Denmark,Ghana,Round of 16,3,1,3,0,W,3
+M00776,2026-07-24,Estadio BBVA,Monterrey,Qatar,Ghana,Round of 16,3,1,1,1,D,2
+M00777,2026-06-17,MetLife Stadium,East Rutherford,Chile,Costa Rica,Round of 16,3,1,3,0,W,3
+M00778,2026-06-25,Lincoln Financial Field,Philadelphia,Belgium,Scotland,Round of 16,3,1,2,3,L,5
+M00779,2026-07-06,BMO Field,Toronto,Costa Rica,Ecuador,Round of 16,3,1,2,1,W,3
+M00780,2026-07-25,Mercedes-Benz Stadium,Atlanta,Cameroon,Uzbekistan,Round of 16,3,1,3,0,W,3
+M00781,2026-07-11,Hard Rock Stadium,Miami,Uruguay,Germany,Round of 16,3,1,1,0,W,1
+M00782,2026-06-16,Hard Rock Stadium,Miami,Brazil,Canada,Round of 16,3,1,1,0,W,1
+M00783,2026-07-03,Arrowhead Stadium,Kansas City,Egypt,Switzerland,Round of 16,3,1,2,0,W,2
+M00784,2026-07-31,Gillette Stadium,Boston,Chile,Panama,Round of 16,3,1,0,1,L,1
+M00785,2026-07-03,BC Place,Vancouver,Iran,Panama,Round of 16,3,1,2,0,W,2
+M00786,2026-07-27,BMO Field,Toronto,Belgium,Jamaica,Round of 16,3,1,2,1,W,3
+M00787,2026-06-30,SoFi Stadium,Los Angeles,Colombia,Italy,Round of 16,3,1,0,2,L,2
+M00788,2026-06-12,Levi's Stadium,San Francisco,Algeria,Portugal,Round of 16,3,1,2,0,W,2
+M00789,2026-07-24,Lumen Field,Seattle,Nigeria,Belgium,Round of 16,3,1,4,0,W,4
+M00790,2026-07-14,Lumen Field,Seattle,South Africa,Turkey,Round of 16,3,1,1,4,L,5
+M00791,2026-07-02,Estadio Akron,Guadalajara,Australia,Denmark,Round of 16,3,1,0,1,L,1
+M00792,2026-07-06,Lumen Field,Seattle,Jamaica,Sweden,Round of 16,3,1,3,0,W,3
+M00793,2026-07-23,Estadio Akron,Guadalajara,Serbia,Nigeria,Round of 16,3,1,1,2,L,3
+M00794,2026-07-28,Gillette Stadium,Boston,United States,Germany,Round of 16,3,1,1,1,D,2
+M00795,2026-07-08,Estadio BBVA,Monterrey,Costa Rica,Iraq,Round of 16,3,1,3,2,W,5
+M00796,2026-06-24,Gillette Stadium,Boston,France,Egypt,Round of 16,3,1,3,1,W,4
+M00797,2026-07-31,AT&T Stadium,Dallas,Scotland,Egypt,Round of 16,3,1,3,1,W,4
+M00798,2026-07-15,Lumen Field,Seattle,Qatar,Belgium,Round of 16,3,1,1,4,L,5
+M00799,2026-06-23,BMO Field,Toronto,Ecuador,Colombia,Round of 16,3,1,1,3,L,4
+M00800,2026-07-23,BC Place,Vancouver,Portugal,Scotland,Round of 16,3,1,2,1,W,3
+M00801,2026-07-01,Estadio BBVA,Monterrey,Iran,Nigeria,Round of 16,3,1,2,3,L,5
+M00802,2026-07-18,Hard Rock Stadium,Miami,Senegal,United States,Round of 16,3,1,2,2,D,4
+M00803,2026-07-10,Lumen Field,Seattle,Uruguay,Ecuador,Round of 16,3,1,0,2,L,2
+M00804,2026-06-30,AT&T Stadium,Dallas,Cameroon,Egypt,Round of 16,3,1,1,0,W,1
+M00805,2026-07-01,Hard Rock Stadium,Miami,Cameroon,Croatia,Round of 16,3,1,1,1,D,2
+M00806,2026-06-18,Lumen Field,Seattle,Turkey,Colombia,Round of 16,3,1,1,0,W,1
+M00807,2026-06-20,Estadio BBVA,Monterrey,Ecuador,Algeria,Round of 16,3,1,2,1,W,3
+M00808,2026-06-19,Estadio BBVA,Monterrey,Mexico,Senegal,Round of 16,3,1,1,1,D,2
+M00809,2026-07-12,Lumen Field,Seattle,Canada,Serbia,Round of 16,3,1,1,1,D,2
+M00810,2026-07-12,Arrowhead Stadium,Kansas City,Australia,Denmark,Round of 16,3,1,0,1,L,1
+M00811,2026-07-01,BMO Field,Toronto,Croatia,Austria,Round of 16,3,1,3,2,W,5
+M00812,2026-07-03,MetLife Stadium,East Rutherford,Senegal,England,Round of 16,3,1,1,1,D,2
+M00813,2026-06-23,Estadio BBVA,Monterrey,Japan,Croatia,Round of 16,3,1,2,0,W,2
+M00814,2026-07-22,BC Place,Vancouver,Australia,South Korea,Round of 16,3,1,1,0,W,1
+M00815,2026-07-12,Estadio Akron,Guadalajara,Mexico,Tunisia,Round of 16,3,1,1,1,D,2
+M00816,2026-07-12,Lumen Field,Seattle,Algeria,Costa Rica,Round of 16,3,1,1,0,W,1
+M00817,2026-06-12,Lincoln Financial Field,Philadelphia,Netherlands,Uzbekistan,Round of 16,3,1,1,2,L,3
+M00818,2026-06-28,Lincoln Financial Field,Philadelphia,Brazil,Spain,Round of 16,3,1,1,2,L,3
+M00819,2026-06-21,BMO Field,Toronto,Saudi Arabia,Brazil,Round of 16,3,1,1,3,L,4
+M00820,2026-07-16,Hard Rock Stadium,Miami,Qatar,Japan,Round of 16,3,1,0,0,D,0
+M00821,2026-06-28,Estadio Azteca,Mexico City,Qatar,Portugal,Round of 16,3,1,0,2,L,2
+M00822,2026-07-29,BMO Field,Toronto,Saudi Arabia,Spain,Round of 16,3,1,3,2,W,5
+M00823,2026-07-08,Hard Rock Stadium,Miami,Saudi Arabia,Poland,Round of 16,3,1,2,1,W,3
+M00824,2026-07-29,Lincoln Financial Field,Philadelphia,South Africa,Nigeria,Round of 16,3,1,2,2,D,4
+M00825,2026-07-09,NRG Stadium,Houston,Argentina,Spain,Round of 16,3,1,0,1,L,1
+M00826,2026-07-09,Hard Rock Stadium,Miami,Uruguay,Netherlands,Round of 16,3,1,0,0,D,0
+M00827,2026-07-28,Estadio Azteca,Mexico City,Turkey,Poland,Round of 16,3,1,1,3,L,4
+M00828,2026-07-21,Estadio Akron,Guadalajara,Algeria,Senegal,Round of 16,3,1,5,1,W,6
+M00829,2026-06-19,Gillette Stadium,Boston,Denmark,Morocco,Round of 16,3,1,2,0,W,2
+M00830,2026-07-17,Estadio Azteca,Mexico City,Poland,England,Round of 16,3,1,2,2,D,4
+M00831,2026-07-19,Lumen Field,Seattle,Saudi Arabia,Scotland,Round of 16,3,1,1,0,W,1
+M00832,2026-06-29,Arrowhead Stadium,Kansas City,Colombia,Egypt,Round of 16,3,1,0,4,L,4
+M00833,2026-07-13,Hard Rock Stadium,Miami,Qatar,Scotland,Round of 16,3,1,3,3,D,6
+M00834,2026-06-14,NRG Stadium,Houston,Croatia,Canada,Round of 16,3,1,0,2,L,2
+M00835,2026-07-25,Mercedes-Benz Stadium,Atlanta,Nigeria,Croatia,Round of 16,3,1,1,1,D,2
+M00836,2026-07-26,Levi's Stadium,San Francisco,Turkey,Switzerland,Round of 16,3,1,3,0,W,3
+M00837,2026-07-06,BC Place,Vancouver,Turkey,Tunisia,Round of 16,3,1,3,0,W,3
+M00838,2026-07-21,NRG Stadium,Houston,Switzerland,Uzbekistan,Round of 16,3,1,3,2,W,5
+M00839,2026-07-05,BMO Field,Toronto,Morocco,Mexico,Round of 16,3,1,4,2,W,6
+M00840,2026-07-31,AT&T Stadium,Dallas,Italy,Nigeria,Round of 16,3,1,0,3,L,3
+M00841,2026-07-28,NRG Stadium,Houston,United States,Iran,Round of 16,3,1,0,0,D,0
+M00842,2026-07-10,BC Place,Vancouver,Tunisia,Ecuador,Round of 16,3,1,2,0,W,2
+M00843,2026-06-11,AT&T Stadium,Dallas,Colombia,Iraq,Round of 16,3,1,2,1,W,3
+M00844,2026-07-21,Estadio Azteca,Mexico City,Egypt,Jamaica,Round of 16,3,1,3,1,W,4
+M00845,2026-07-06,Gillette Stadium,Boston,Italy,Australia,Round of 16,3,1,1,5,L,6
+M00846,2026-07-12,NRG Stadium,Houston,Canada,Poland,Round of 16,3,1,1,0,W,1
+M00847,2026-07-02,Mercedes-Benz Stadium,Atlanta,Colombia,Brazil,Round of 16,3,1,4,1,W,5
+M00848,2026-07-31,Levi's Stadium,San Francisco,Qatar,Japan,Round of 16,3,1,2,0,W,2
+M00849,2026-06-13,Hard Rock Stadium,Miami,Cameroon,England,Round of 16,3,1,4,0,W,4
+M00850,2026-06-12,Hard Rock Stadium,Miami,Morocco,Jamaica,Round of 16,3,1,0,1,L,1
+M00851,2026-07-10,MetLife Stadium,East Rutherford,Denmark,Jamaica,Round of 16,3,1,1,1,D,2
+M00852,2026-07-25,Mercedes-Benz Stadium,Atlanta,Canada,Austria,Round of 16,3,1,1,3,L,4
+M00853,2026-06-21,NRG Stadium,Houston,Nigeria,Argentina,Round of 16,3,1,2,2,D,4
+M00854,2026-07-04,NRG Stadium,Houston,Netherlands,Ghana,Round of 16,3,1,1,1,D,2
+M00855,2026-07-23,Lumen Field,Seattle,Netherlands,Peru,Round of 16,3,1,0,0,D,0
+M00856,2026-07-21,Arrowhead Stadium,Kansas City,England,Mexico,Round of 16,3,1,0,1,L,1
+M00857,2026-07-29,Lincoln Financial Field,Philadelphia,Egypt,Tunisia,Round of 16,3,1,1,6,L,7
+M00858,2026-06-16,Hard Rock Stadium,Miami,Canada,Ghana,Round of 16,3,1,0,1,L,1
+M00859,2026-07-11,AT&T Stadium,Dallas,France,Sweden,Round of 16,3,1,3,1,W,4
+M00860,2026-06-25,BMO Field,Toronto,Croatia,Iraq,Round of 16,3,1,1,0,W,1
+M00861,2026-07-25,Levi's Stadium,San Francisco,France,Germany,Round of 16,3,1,1,2,L,3
+M00862,2026-07-25,Mercedes-Benz Stadium,Atlanta,Portugal,Costa Rica,Round of 16,3,1,3,1,W,4
+M00863,2026-06-25,Estadio BBVA,Monterrey,Panama,Italy,Round of 16,3,1,2,2,D,4
+M00864,2026-06-17,Hard Rock Stadium,Miami,Netherlands,South Africa,Round of 16,3,1,1,4,L,5
+M00865,2026-06-30,Mercedes-Benz Stadium,Atlanta,Colombia,Peru,Round of 16,3,1,2,0,W,2
+M00866,2026-07-22,Mercedes-Benz Stadium,Atlanta,Peru,Croatia,Round of 16,3,1,1,2,L,3
+M00867,2026-07-17,MetLife Stadium,East Rutherford,Italy,Saudi Arabia,Round of 16,3,1,0,2,L,2
+M00868,2026-06-21,BMO Field,Toronto,Senegal,Ghana,Round of 16,3,1,1,0,W,1
+M00869,2026-06-24,Mercedes-Benz Stadium,Atlanta,Uruguay,South Africa,Round of 16,3,1,2,2,D,4
+M00870,2026-07-24,BMO Field,Toronto,Mexico,Morocco,Round of 16,3,1,0,0,D,0
+M00871,2026-06-17,Mercedes-Benz Stadium,Atlanta,Poland,Netherlands,Round of 16,3,1,1,1,D,2
+M00872,2026-07-27,Estadio BBVA,Monterrey,Portugal,Iraq,Round of 16,3,1,3,2,W,5
+M00873,2026-07-01,Mercedes-Benz Stadium,Atlanta,Uruguay,Costa Rica,Round of 16,3,1,2,1,W,3
+M00874,2026-07-22,AT&T Stadium,Dallas,Turkey,Brazil,Round of 16,3,1,2,0,W,2
+M00875,2026-07-19,Arrowhead Stadium,Kansas City,Turkey,Qatar,Round of 16,3,1,1,0,W,1
+M00876,2026-07-23,Arrowhead Stadium,Kansas City,Tunisia,Germany,Round of 16,3,1,4,1,W,5
+M00877,2026-07-19,Gillette Stadium,Boston,Poland,Saudi Arabia,Round of 16,3,1,2,1,W,3
+M00878,2026-06-29,SoFi Stadium,Los Angeles,South Africa,United States,Round of 16,3,1,2,0,W,2
+M00879,2026-07-05,Hard Rock Stadium,Miami,Turkey,South Korea,Round of 16,3,1,1,0,W,1
+M00880,2026-07-21,AT&T Stadium,Dallas,Turkey,South Korea,Round of 16,3,1,1,1,D,2
+M00881,2026-07-04,Levi's Stadium,San Francisco,Iran,France,Round of 16,3,1,1,2,L,3
+M00882,2026-07-17,Estadio Akron,Guadalajara,Croatia,United States,Round of 16,3,1,3,3,D,6
+M00883,2026-07-24,Lumen Field,Seattle,Ecuador,Australia,Quarter Finals,4,1,1,0,W,1
+M00884,2026-06-12,AT&T Stadium,Dallas,Panama,Italy,Quarter Finals,4,1,4,0,W,4
+M00885,2026-06-24,SoFi Stadium,Los Angeles,France,Scotland,Quarter Finals,4,1,1,1,D,2
+M00886,2026-07-13,Arrowhead Stadium,Kansas City,England,Mexico,Quarter Finals,4,1,1,0,W,1
+M00887,2026-07-13,Estadio Akron,Guadalajara,Morocco,Egypt,Quarter Finals,4,1,2,1,W,3
+M00888,2026-07-06,AT&T Stadium,Dallas,Canada,Algeria,Quarter Finals,4,1,1,0,W,1
+M00889,2026-07-15,Mercedes-Benz Stadium,Atlanta,Morocco,Saudi Arabia,Quarter Finals,4,1,3,1,W,4
+M00890,2026-06-30,AT&T Stadium,Dallas,Scotland,Netherlands,Quarter Finals,4,1,0,1,L,1
+M00891,2026-06-20,Levi's Stadium,San Francisco,South Korea,Poland,Quarter Finals,4,1,0,1,L,1
+M00892,2026-07-21,AT&T Stadium,Dallas,United States,Iraq,Quarter Finals,4,1,2,1,W,3
+M00893,2026-07-08,Lincoln Financial Field,Philadelphia,Argentina,Algeria,Quarter Finals,4,1,0,0,D,0
+M00894,2026-06-16,Estadio Akron,Guadalajara,England,Ukraine,Quarter Finals,4,1,1,0,W,1
+M00895,2026-07-20,SoFi Stadium,Los Angeles,Portugal,Panama,Quarter Finals,4,1,3,2,W,5
+M00896,2026-07-28,Lumen Field,Seattle,Argentina,Cameroon,Quarter Finals,4,1,0,3,L,3
+M00897,2026-07-26,Mercedes-Benz Stadium,Atlanta,Portugal,France,Quarter Finals,4,1,2,0,W,2
+M00898,2026-06-21,BC Place,Vancouver,Tunisia,France,Quarter Finals,4,1,1,3,L,4
+M00899,2026-07-14,NRG Stadium,Houston,Uruguay,Saudi Arabia,Quarter Finals,4,1,1,1,D,2
+M00900,2026-06-19,NRG Stadium,Houston,Denmark,Peru,Quarter Finals,4,1,0,1,L,1
+M00901,2026-07-30,MetLife Stadium,East Rutherford,Egypt,Portugal,Quarter Finals,4,1,1,2,L,3
+M00902,2026-06-28,AT&T Stadium,Dallas,Chile,Costa Rica,Quarter Finals,4,1,0,0,D,0
+M00903,2026-07-17,AT&T Stadium,Dallas,Ukraine,Egypt,Quarter Finals,4,1,1,0,W,1
+M00904,2026-07-13,Estadio Azteca,Mexico City,Japan,Jamaica,Quarter Finals,4,1,1,2,L,3
+M00905,2026-07-17,Lumen Field,Seattle,England,South Korea,Quarter Finals,4,1,1,1,D,2
+M00906,2026-06-27,Hard Rock Stadium,Miami,Ecuador,Denmark,Quarter Finals,4,1,0,1,L,1
+M00907,2026-07-27,Hard Rock Stadium,Miami,Qatar,Tunisia,Quarter Finals,4,1,4,1,W,5
+M00908,2026-06-11,SoFi Stadium,Los Angeles,Sweden,Iran,Quarter Finals,4,1,1,0,W,1
+M00909,2026-06-13,BC Place,Vancouver,France,Ukraine,Quarter Finals,4,1,3,1,W,4
+M00910,2026-06-20,Lumen Field,Seattle,Ecuador,United States,Quarter Finals,4,1,1,2,L,3
+M00911,2026-07-26,Estadio Akron,Guadalajara,Spain,Qatar,Quarter Finals,4,1,0,0,D,0
+M00912,2026-06-26,Estadio Akron,Guadalajara,Sweden,Chile,Quarter Finals,4,1,2,2,D,4
+M00913,2026-06-28,AT&T Stadium,Dallas,Egypt,Colombia,Quarter Finals,4,1,0,1,L,1
+M00914,2026-06-18,SoFi Stadium,Los Angeles,Qatar,Ecuador,Quarter Finals,4,1,3,0,W,3
+M00915,2026-07-14,SoFi Stadium,Los Angeles,Serbia,Turkey,Quarter Finals,4,1,1,1,D,2
+M00916,2026-07-10,Arrowhead Stadium,Kansas City,United States,Italy,Quarter Finals,4,1,1,1,D,2
+M00917,2026-06-16,BMO Field,Toronto,Argentina,Chile,Quarter Finals,4,1,1,2,L,3
+M00918,2026-06-23,Arrowhead Stadium,Kansas City,France,Peru,Quarter Finals,4,1,2,1,W,3
+M00919,2026-07-28,Lincoln Financial Field,Philadelphia,Qatar,Argentina,Quarter Finals,4,1,2,2,D,4
+M00920,2026-07-18,BC Place,Vancouver,Jamaica,Ecuador,Quarter Finals,4,1,0,1,L,1
+M00921,2026-07-15,Lincoln Financial Field,Philadelphia,Austria,South Africa,Quarter Finals,4,1,2,1,W,3
+M00922,2026-07-07,MetLife Stadium,East Rutherford,Switzerland,France,Quarter Finals,4,1,3,1,W,4
+M00923,2026-07-03,MetLife Stadium,East Rutherford,Sweden,Australia,Quarter Finals,4,1,3,2,W,5
+M00924,2026-07-29,Estadio BBVA,Monterrey,Chile,France,Quarter Finals,4,1,2,1,W,3
+M00925,2026-06-30,Hard Rock Stadium,Miami,South Africa,Egypt,Quarter Finals,4,1,1,1,D,2
+M00926,2026-06-26,Estadio Akron,Guadalajara,Poland,Saudi Arabia,Quarter Finals,4,1,3,1,W,4
+M00927,2026-06-20,NRG Stadium,Houston,Japan,England,Quarter Finals,4,1,2,0,W,2
+M00928,2026-06-25,Estadio Akron,Guadalajara,Netherlands,Spain,Quarter Finals,4,1,1,1,D,2
+M00929,2026-07-10,AT&T Stadium,Dallas,Tunisia,Ecuador,Quarter Finals,4,1,1,0,W,1
+M00930,2026-07-13,Mercedes-Benz Stadium,Atlanta,Uzbekistan,Belgium,Quarter Finals,4,1,2,1,W,3
+M00931,2026-06-15,SoFi Stadium,Los Angeles,Morocco,United States,Quarter Finals,4,1,0,0,D,0
+M00932,2026-06-19,Lincoln Financial Field,Philadelphia,Canada,Cameroon,Quarter Finals,4,1,7,0,W,7
+M00933,2026-07-01,Estadio BBVA,Monterrey,Brazil,Ukraine,Quarter Finals,4,1,3,2,W,5
+M00934,2026-07-01,BMO Field,Toronto,Tunisia,Colombia,Quarter Finals,4,1,2,1,W,3
+M00935,2026-06-15,Gillette Stadium,Boston,Scotland,Sweden,Quarter Finals,4,1,2,1,W,3
+M00936,2026-06-17,Mercedes-Benz Stadium,Atlanta,Croatia,Iraq,Quarter Finals,4,1,0,1,L,1
+M00937,2026-07-09,BMO Field,Toronto,Belgium,Serbia,Quarter Finals,4,1,2,0,W,2
+M00938,2026-06-18,Estadio Azteca,Mexico City,Colombia,Canada,Quarter Finals,4,1,1,3,L,4
+M00939,2026-06-30,BMO Field,Toronto,Poland,Jamaica,Quarter Finals,4,1,1,2,L,3
+M00940,2026-06-16,Lumen Field,Seattle,Ukraine,Portugal,Quarter Finals,4,1,1,1,D,2
+M00941,2026-07-26,SoFi Stadium,Los Angeles,Cameroon,Argentina,Quarter Finals,4,1,0,1,L,1
+M00942,2026-06-20,AT&T Stadium,Dallas,Poland,Chile,Quarter Finals,4,1,1,1,D,2
+M00943,2026-07-03,Estadio BBVA,Monterrey,Algeria,Turkey,Quarter Finals,4,1,2,1,W,3
+M00944,2026-07-24,Arrowhead Stadium,Kansas City,South Korea,England,Quarter Finals,4,1,0,1,L,1
+M00945,2026-06-12,Estadio BBVA,Monterrey,Ukraine,Serbia,Quarter Finals,4,1,1,2,L,3
+M00946,2026-07-28,Lincoln Financial Field,Philadelphia,Costa Rica,Qatar,Quarter Finals,4,1,2,1,W,3
+M00947,2026-06-17,Mercedes-Benz Stadium,Atlanta,Belgium,Panama,Quarter Finals,4,1,2,2,D,4
+M00948,2026-06-14,Lincoln Financial Field,Philadelphia,Portugal,France,Quarter Finals,4,1,2,0,W,2
+M00949,2026-07-06,Estadio Azteca,Mexico City,Croatia,Poland,Quarter Finals,4,1,0,2,L,2
+M00950,2026-07-22,AT&T Stadium,Dallas,Cameroon,Morocco,Quarter Finals,4,1,0,1,L,1
+M00951,2026-06-27,AT&T Stadium,Dallas,Uzbekistan,Iraq,Quarter Finals,4,1,3,2,W,5
+M00952,2026-06-23,BMO Field,Toronto,Germany,Netherlands,Quarter Finals,4,1,2,0,W,2
+M00953,2026-07-02,Hard Rock Stadium,Miami,Croatia,Netherlands,Quarter Finals,4,1,1,1,D,2
+M00954,2026-06-14,Lumen Field,Seattle,Spain,Panama,Quarter Finals,4,1,1,1,D,2
+M00955,2026-07-27,Estadio BBVA,Monterrey,Qatar,Canada,Quarter Finals,4,1,1,1,D,2
+M00956,2026-07-05,Estadio Akron,Guadalajara,Japan,Germany,Quarter Finals,4,1,0,0,D,0
+M00957,2026-06-24,Lumen Field,Seattle,Serbia,Ecuador,Quarter Finals,4,1,1,0,W,1
+M00958,2026-07-09,Mercedes-Benz Stadium,Atlanta,Scotland,Brazil,Quarter Finals,4,1,2,0,W,2
+M00959,2026-07-20,Lincoln Financial Field,Philadelphia,Spain,Morocco,Quarter Finals,4,1,2,0,W,2
+M00960,2026-07-12,Estadio Akron,Guadalajara,Nigeria,Brazil,Quarter Finals,4,1,1,0,W,1
+M00961,2026-06-14,AT&T Stadium,Dallas,Australia,Panama,Quarter Finals,4,1,1,0,W,1
+M00962,2026-06-19,Estadio Akron,Guadalajara,Scotland,United States,Quarter Finals,4,1,0,3,L,3
+M00963,2026-07-14,Lincoln Financial Field,Philadelphia,Austria,Ghana,Quarter Finals,4,1,2,0,W,2
+M00964,2026-07-31,MetLife Stadium,East Rutherford,Morocco,Saudi Arabia,Quarter Finals,4,1,3,0,W,3
+M00965,2026-07-03,BC Place,Vancouver,Peru,Egypt,Quarter Finals,4,1,0,1,L,1
+M00966,2026-07-03,Levi's Stadium,San Francisco,Saudi Arabia,Japan,Quarter Finals,4,1,4,1,W,5
+M00967,2026-06-22,MetLife Stadium,East Rutherford,Peru,Scotland,Semi Finals,5,1,2,1,W,3
+M00968,2026-06-25,MetLife Stadium,East Rutherford,Colombia,Senegal,Semi Finals,5,1,1,0,W,1
+M00969,2026-07-11,Estadio Azteca,Mexico City,Scotland,England,Semi Finals,5,1,4,0,W,4
+M00970,2026-06-21,Hard Rock Stadium,Miami,Uzbekistan,Sweden,Semi Finals,5,1,2,3,L,5
+M00971,2026-06-26,NRG Stadium,Houston,Turkey,Cameroon,Semi Finals,5,1,3,2,W,5
+M00972,2026-07-29,Lincoln Financial Field,Philadelphia,Saudi Arabia,England,Semi Finals,5,1,0,1,L,1
+M00973,2026-07-03,Lumen Field,Seattle,Qatar,Peru,Semi Finals,5,1,1,2,L,3
+M00974,2026-07-18,Levi's Stadium,San Francisco,Serbia,Ukraine,Semi Finals,5,1,1,0,W,1
+M00975,2026-07-03,MetLife Stadium,East Rutherford,South Africa,Tunisia,Semi Finals,5,1,2,1,W,3
+M00976,2026-07-03,Mercedes-Benz Stadium,Atlanta,Algeria,Tunisia,Semi Finals,5,1,1,1,D,2
+M00977,2026-07-12,Arrowhead Stadium,Kansas City,Qatar,Austria,Semi Finals,5,1,1,3,L,4
+M00978,2026-06-13,AT&T Stadium,Dallas,Serbia,South Korea,Semi Finals,5,1,3,3,D,6
+M00979,2026-07-19,Lincoln Financial Field,Philadelphia,England,Turkey,Semi Finals,5,1,4,1,W,5
+M00980,2026-07-11,MetLife Stadium,East Rutherford,Germany,Saudi Arabia,Semi Finals,5,1,1,1,D,2
+M00981,2026-06-23,Mercedes-Benz Stadium,Atlanta,Chile,Morocco,Semi Finals,5,1,1,3,L,4
+M00982,2026-06-22,Levi's Stadium,San Francisco,Chile,Egypt,Semi Finals,5,1,2,0,W,2
+M00983,2026-06-20,Mercedes-Benz Stadium,Atlanta,England,Germany,Semi Finals,5,1,2,1,W,3
+M00984,2026-07-04,AT&T Stadium,Dallas,Portugal,Saudi Arabia,Semi Finals,5,1,2,1,W,3
+M00985,2026-07-23,Estadio BBVA,Monterrey,Ecuador,Egypt,Semi Finals,5,1,1,0,W,1
+M00986,2026-07-02,Arrowhead Stadium,Kansas City,Uzbekistan,Belgium,Semi Finals,5,1,1,0,W,1
+M00987,2026-06-21,Estadio Akron,Guadalajara,Colombia,Croatia,Semi Finals,5,1,3,0,W,3
+M00988,2026-07-22,Levi's Stadium,San Francisco,Morocco,Japan,Semi Finals,5,1,2,0,W,2
+M00989,2026-07-16,Estadio Azteca,Mexico City,Serbia,Egypt,Semi Finals,5,1,2,2,D,4
+M00990,2026-07-18,Lumen Field,Seattle,Sweden,Cameroon,Semi Finals,5,1,2,0,W,2
+M00991,2026-07-27,Arrowhead Stadium,Kansas City,Peru,Argentina,Semi Finals,5,1,1,0,W,1
+M00992,2026-07-27,MetLife Stadium,East Rutherford,Croatia,Austria,Semi Finals,5,1,2,2,D,4
+M00993,2026-07-06,SoFi Stadium,Los Angeles,Tunisia,Qatar,Semi Finals,5,1,1,0,W,1
+M00994,2026-07-01,Lincoln Financial Field,Philadelphia,Serbia,Senegal,Semi Finals,5,1,1,0,W,1
+M00995,2026-06-17,BC Place,Vancouver,Morocco,Qatar,Semi Finals,5,1,0,2,L,2
+M00996,2026-07-28,AT&T Stadium,Dallas,Switzerland,Uruguay,Semi Finals,5,1,0,1,L,1
+M00997,2026-07-01,Lumen Field,Seattle,Turkey,Ecuador,Semi Finals,5,1,1,3,L,4
+M00998,2026-07-26,Levi's Stadium,San Francisco,Morocco,Netherlands,Semi Finals,5,1,4,1,W,5
+M00999,2026-06-27,Gillette Stadium,Boston,Costa Rica,France,Semi Finals,5,1,3,2,W,5
+M01000,2026-06-15,Estadio Azteca,Mexico City,Turkey,Algeria,Semi Finals,5,1,3,1,W,4
+M01001,2026-07-27,MetLife Stadium,East Rutherford,Ukraine,Belgium,Semi Finals,5,1,2,2,D,4
+M01002,2026-07-09,Estadio Akron,Guadalajara,England,United States,Semi Finals,5,1,3,2,W,5
+M01003,2026-07-12,Estadio BBVA,Monterrey,Denmark,Canada,Semi Finals,5,1,4,2,W,6
+M01004,2026-07-05,Hard Rock Stadium,Miami,Uruguay,Australia,Semi Finals,5,1,3,0,W,3
+M01005,2026-07-22,Lincoln Financial Field,Philadelphia,Panama,Uzbekistan,Semi Finals,5,1,1,1,D,2
+M01006,2026-06-15,SoFi Stadium,Los Angeles,Denmark,Jamaica,Semi Finals,5,1,0,0,D,0
+M01007,2026-07-01,NRG Stadium,Houston,Brazil,Germany,Semi Finals,5,1,4,0,W,4
+M01008,2026-07-02,Lumen Field,Seattle,Belgium,Italy,Semi Finals,5,1,2,2,D,4
+M01009,2026-07-27,AT&T Stadium,Dallas,Peru,Denmark,Third Place Match,6,1,0,1,L,1
+M01010,2026-07-02,BC Place,Vancouver,Australia,Netherlands,Third Place Match,6,1,0,2,L,2
+M01011,2026-07-08,Lumen Field,Seattle,Algeria,Germany,Third Place Match,6,1,0,2,L,2
+M01012,2026-06-21,SoFi Stadium,Los Angeles,Iraq,Canada,Third Place Match,6,1,1,2,L,3
+M01013,2026-06-24,Gillette Stadium,Boston,Belgium,Uruguay,Third Place Match,6,1,4,1,W,5
+M01014,2026-07-16,NRG Stadium,Houston,Mexico,Algeria,Third Place Match,6,1,0,2,L,2
+M01015,2026-06-30,Lincoln Financial Field,Philadelphia,Ghana,Brazil,Third Place Match,6,1,1,2,L,3
+M01016,2026-07-06,BC Place,Vancouver,Belgium,England,Third Place Match,6,1,1,0,W,1
+M01017,2026-07-04,MetLife Stadium,East Rutherford,Switzerland,England,Third Place Match,6,1,0,1,L,1
+M01018,2026-06-29,BC Place,Vancouver,Canada,Netherlands,Third Place Match,6,1,1,1,D,2
+M01019,2026-06-12,Gillette Stadium,Boston,Austria,Belgium,Third Place Match,6,1,0,1,L,1
+M01020,2026-06-29,AT&T Stadium,Dallas,Denmark,Nigeria,Third Place Match,6,1,3,0,W,3
+M01021,2026-06-30,Estadio BBVA,Monterrey,Panama,Portugal,Third Place Match,6,1,2,0,W,2
+M01022,2026-07-23,NRG Stadium,Houston,Panama,South Korea,Third Place Match,6,1,1,0,W,1
+M01023,2026-07-15,Estadio BBVA,Monterrey,Netherlands,Ghana,Third Place Match,6,1,1,1,D,2
+M01024,2026-07-05,Estadio Azteca,Mexico City,Serbia,Peru,Third Place Match,6,1,1,0,W,1
+M01025,2026-06-13,NRG Stadium,Houston,Serbia,Jamaica,Third Place Match,6,1,1,2,L,3
+M01026,2026-06-27,Lincoln Financial Field,Philadelphia,Costa Rica,Panama,Third Place Match,6,1,1,1,D,2
+M01027,2026-06-14,Mercedes-Benz Stadium,Atlanta,Scotland,Uzbekistan,Third Place Match,6,1,3,0,W,3
+M01028,2026-06-17,AT&T Stadium,Dallas,Tunisia,Ghana,Third Place Match,6,1,2,2,D,4
+M01029,2026-07-15,Estadio Akron,Guadalajara,Ghana,Uruguay,Third Place Match,6,1,2,2,D,4
+M01030,2026-07-16,SoFi Stadium,Los Angeles,Uzbekistan,Sweden,Final,7,1,6,2,W,8
+M01031,2026-07-07,BC Place,Vancouver,Peru,Saudi Arabia,Final,7,1,2,0,W,2
+M01032,2026-07-11,Arrowhead Stadium,Kansas City,Qatar,Turkey,Final,7,1,1,2,L,3
+M01033,2026-07-26,SoFi Stadium,Los Angeles,Netherlands,Mexico,Final,7,1,1,4,L,5
+M01034,2026-07-14,Mercedes-Benz Stadium,Atlanta,South Korea,Uzbekistan,Final,7,1,0,0,D,0
+M01035,2026-06-22,Lumen Field,Seattle,Portugal,Jamaica,Final,7,1,1,0,W,1
+M01036,2026-06-19,SoFi Stadium,Los Angeles,Poland,Austria,Final,7,1,1,4,L,5
+M01037,2026-07-24,Estadio Akron,Guadalajara,Canada,Netherlands,Final,7,1,1,0,W,1
+M01038,2026-06-20,NRG Stadium,Houston,Austria,Nigeria,Final,7,1,1,2,L,3
+M01039,2026-06-15,AT&T Stadium,Dallas,Colombia,South Africa,Final,7,1,3,0,W,3
+M01040,2026-07-06,Levi's Stadium,San Francisco,Peru,Qatar,Final,7,1,2,0,W,2
+M01041,2026-07-10,MetLife Stadium,East Rutherford,Scotland,Saudi Arabia,Final,7,1,2,1,W,3
+M01042,2026-07-18,Estadio Akron,Guadalajara,Tunisia,Senegal,Final,7,1,1,1,D,2
+M01043,2026-06-20,Mercedes-Benz Stadium,Atlanta,Portugal,Canada,Final,7,1,2,2,D,4
+M01044,2026-07-18,Hard Rock Stadium,Miami,Qatar,Iraq,Final,7,1,3,0,W,3
+M01045,2026-07-30,Hard Rock Stadium,Miami,Belgium,Uzbekistan,Final,7,1,1,2,L,3
+M01046,2026-07-03,Estadio Akron,Guadalajara,Brazil,Australia,Final,7,1,2,2,D,4
+M01047,2026-07-22,BC Place,Vancouver,Ukraine,United States,Final,7,1,0,5,L,5
+M01048,2026-07-11,SoFi Stadium,Los Angeles,Qatar,Senegal,Final,7,1,1,0,W,1
+M01049,2026-07-06,Mercedes-Benz Stadium,Atlanta,Serbia,Brazil,Final,7,1,1,3,L,4
+M01050,2026-07-24,Estadio BBVA,Monterrey,Senegal,Iraq,Final,7,1,0,1,L,1

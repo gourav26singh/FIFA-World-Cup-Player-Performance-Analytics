@@ -1,0 +1,8 @@
+tournament_stage,stage_order,is_knockout,total_matches,total_goals,total_assists,total_yellow,total_red,avg_rating,goals_per_match
+Group Stage,1,0,578,1630,1538,2806,158,3.63,2.82
+Round of 32,2,1,178,532,480,907,50,3.63,2.99
+Round of 16,3,1,126,364,348,671,32,3.64,2.89
+Quarter Finals,4,1,84,245,261,495,30,3.67,2.92
+Semi Finals,5,1,42,134,121,250,15,3.68,3.19
+Third Place Match,6,1,21,57,57,97,11,3.6,2.71
+Final,7,1,21,62,54,120,10,3.6,2.95

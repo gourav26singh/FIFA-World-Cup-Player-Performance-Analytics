@@ -1,0 +1,5 @@
+position,player_count,avg_goals_per_match,avg_assists_per_match,avg_shots_per_match,avg_tackles,avg_interceptions,avg_clearances,avg_pass_accuracy,avg_distance_km,avg_player_rating,avg_offensive,avg_defensive,avg_stamina,avg_creativity,avg_aerial_won,avg_yellow_per_match
+Defender,432,0.019,0.024,0.217,1.31,1.079,1.74,0.82,3.993,3.79,32.263,67.332,82.171,30.018,1.039,0.124
+Forward,288,0.143,0.078,0.984,0.332,0.17,0.124,0.78,4.125,3.884,65.541,24.888,82.374,59.62,0.627,0.085
+Goalkeeper,144,0.0,0.008,0.0,0.0,0.135,0.419,0.721,2.411,2.068,10.091,69.261,78.844,30.077,0.417,0.084
+Midfielder,384,0.052,0.081,0.471,0.886,0.647,0.42,0.85,4.499,3.861,56.093,50.998,82.364,60.177,0.626,0.083

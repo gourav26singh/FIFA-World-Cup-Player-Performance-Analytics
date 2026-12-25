@@ -1,0 +1,1249 @@
+player_id,player_name,age,nationality,team,jersey_number,position,height_cm,weight_kg,preferred_foot,club_name,market_value_eur,total_goals_tournament,total_assists_tournament,total_minutes_tournament,player_of_match_awards,tournament_rating,age_group,market_value_millions,height_group
+P00055,Rodri Fati,26,Spanish,Spain,3,Goalkeeper,195,75,Left,RB Salzburg,4384884,0,0,242,0,5.8,26-29,4.38,190cm+
+P00070,Ansu Le Normand,19,Spanish,Spain,18,Midfielder,178,75,Right,Chelsea,4918927,0,3,342,0,5.5,Under 21,4.92,170-179cm
+P00066,Gavi Ramos,18,Spanish,Spain,14,Midfielder,177,72,Left,AIK,125015698,1,1,245,0,8.4,Under 21,125.02,170-179cm
+P00073,Pedro Cubarsi,20,Spanish,Spain,21,Forward,182,74,Right,PSV Eindhoven,11805512,5,3,422,0,6.7,Under 21,11.81,180-184cm
+P00059,Alvaro Oyarzabal,23,Spanish,Spain,7,Defender,191,81,Left,Juventus,13325174,0,0,440,0,5.7,22-25,13.33,190cm+
+P00072,Dani Gavi,21,Spanish,Spain,20,Midfielder,181,78,Right,Dinamo Zagreb,34588916,1,2,332,0,6.7,Under 21,34.59,180-184cm
+P00058,Rodri Laporte,27,Spanish,Spain,6,Defender,188,80,Right,Legia Warsaw,12330574,0,1,264,0,7.0,26-29,12.33,185-189cm
+P00078,Ansu Fati,27,Spanish,Spain,26,Forward,182,72,Right,Red Star Belgrade,2617484,2,1,191,0,6.8,26-29,2.62,180-184cm
+P00056,Pedro Torres,24,Spanish,Spain,4,Defender,176,78,Left,Legia Warsaw,15191371,0,0,324,0,6.7,22-25,15.19,170-179cm
+P00074,Gavi Le Normand,25,Spanish,Spain,22,Forward,172,70,Right,Galatasaray,27469713,1,3,547,0,5.7,22-25,27.47,170-179cm
+P00069,Ferran Cubarsi,24,Spanish,Spain,17,Midfielder,181,81,Left,Manchester City,16807939,1,2,403,0,5.8,22-25,16.81,180-184cm
+P00071,Marco Mikel,18,Spanish,Spain,19,Midfielder,183,70,Right,Liverpool,41434814,0,2,391,0,7.4,Under 21,41.43,180-184cm
+P00076,Alvaro Gavi,28,Spanish,Spain,24,Forward,183,75,Right,PSV Eindhoven,13496935,5,0,266,0,5.8,26-29,13.5,180-184cm
+P00067,Rodri Alonso,25,Spanish,Spain,15,Midfielder,183,78,Right,RB Salzburg,9912074,3,1,404,0,6.6,22-25,9.91,180-184cm
+P00057,Gavi Asensio,22,Spanish,Spain,5,Defender,187,76,Right,Grasshoppers,1169641,0,0,213,0,0.0,22-25,1.17,185-189cm
+P00062,Marco Carvajal,33,Spanish,Spain,10,Defender,175,73,Right,Grasshoppers,50389187,0,1,291,0,0.0,30-33,50.39,170-179cm
+P00077,Ferran Morata,26,Spanish,Spain,25,Forward,188,78,Right,Borussia Dortmund,19184237,0,1,357,0,0.0,26-29,19.18,185-189cm
+P00064,Aymeric Yamal,27,Spanish,Spain,12,Defender,181,80,Left,Feyenoord,4476815,0,0,261,0,0.0,26-29,4.48,180-184cm
+P00061,Ansu Alba,28,Spanish,Spain,9,Defender,193,83,Right,Dinamo Zagreb,22482687,1,1,209,0,0.0,26-29,22.48,190cm+
+P00068,Alvaro Llorente,19,Spanish,Spain,16,Midfielder,186,80,Right,Partizan,37350285,0,1,281,0,0.0,Under 21,37.35,185-189cm
+P00060,Ferran Pau,35,Spanish,Spain,8,Defender,179,72,Right,Sporting CP,2223129,0,0,167,0,0.0,34+,2.22,170-179cm
+P00075,Rodri Mikel,25,Spanish,Spain,23,Forward,173,73,Right,Inter Milan,48284094,0,2,172,0,0.0,22-25,48.28,170-179cm
+P00063,Dani Garcia,28,Spanish,Spain,11,Defender,183,80,Right,Porto,2850234,0,1,142,0,0.0,26-29,2.85,180-184cm
+P00065,Pedro Riquelme,24,Spanish,Spain,13,Midfielder,171,67,Right,Young Boys,6535074,0,1,402,0,0.0,22-25,6.54,170-179cm
+P00053,Pedro Gavi,36,Spanish,Spain,1,Goalkeeper,191,80,Left,Fenerbahce,2084465,0,0,67,0,0.0,34+,2.08,190cm+
+P00054,Gavi Morata,27,Spanish,Spain,2,Goalkeeper,190,75,Left,Borussia Dortmund,1484206,0,0,392,0,0.0,26-29,1.48,190cm+
+P01225,Lyle Mvala,38,South African,South Africa,3,Goalkeeper,190,82,Right,TP Mazembe,1803794,0,0,464,0,6.6,34+,1.8,190cm+
+P01241,Sphephelo Mbatha,27,South African,South Africa,19,Midfielder,178,76,Right,Club Africain,22197366,0,0,427,0,7.3,26-29,22.2,170-179cm
+P01243,Percy Mkhize,24,South African,South Africa,21,Forward,187,75,Left,Club Africain,10066009,1,0,224,0,5.2,22-25,10.07,185-189cm
+P01240,Mothobi Xoki,25,South African,South Africa,18,Midfielder,185,79,Right,Raja Casablanca,3313516,1,0,460,0,6.6,22-25,3.31,185-189cm
+P01228,Lyle Makgopa,27,South African,South Africa,6,Defender,181,72,Right,JS Kabylie,15167829,1,0,253,1,6.0,26-29,15.17,180-184cm
+P01239,Ronwen Mkhize,26,South African,South Africa,17,Midfielder,183,74,Right,ES Tunis,56794189,1,0,279,0,6.7,26-29,56.79,180-184cm
+P01247,Ronwen Mokoena,23,South African,South Africa,25,Forward,169,69,Right,Al Ahly,10986060,2,1,351,0,7.5,22-25,10.99,< 170cm
+P01229,Teboho Maela,24,South African,South Africa,7,Defender,179,76,Left,Kaizer Chiefs,11936472,0,0,203,0,6.2,22-25,11.94,170-179cm
+P01244,Themba Xoki,24,South African,South Africa,22,Forward,178,75,Right,TP Mazembe,7907726,1,0,123,0,7.3,22-25,7.91,170-179cm
+P01233,Luther Maboe,22,South African,South Africa,11,Defender,190,81,Right,Al Ahly,10904101,0,1,331,0,6.8,22-25,10.9,190cm+
+P01238,Teboho Billiat,26,South African,South Africa,16,Midfielder,186,79,Right,Gor Mahia,11171377,0,1,200,0,5.7,26-29,11.17,185-189cm
+P01246,Teboho Zwane,26,South African,South Africa,24,Forward,169,72,Right,Club Africain,18839767,0,0,178,0,5.8,26-29,18.84,< 170cm
+P01226,Percy Williams,25,South African,South Africa,4,Defender,172,73,Right,Orlando Pirates,3827050,0,0,463,0,5.5,22-25,3.83,170-179cm
+P01227,Themba Sithole,29,South African,South Africa,5,Defender,184,77,Right,ASEC Mimosas,23381618,0,0,499,0,6.9,26-29,23.38,180-184cm
+P01237,Lyle Mothiba,19,South African,South Africa,15,Midfielder,174,70,Right,Mamelodi Sundowns,14055270,0,0,30,0,0.0,Under 21,14.06,170-179cm
+P01234,Evidence Zungu,34,South African,South Africa,12,Defender,184,80,Right,MC Alger,35009648,0,0,34,0,0.0,34+,35.01,180-184cm
+P01235,Percy Lorch,31,South African,South Africa,13,Midfielder,183,76,Left,Al Ahly,13340560,0,0,376,0,0.0,30-33,13.34,180-184cm
+P01236,Themba Mdantsane,22,South African,South Africa,14,Midfielder,177,69,Right,Al Ahly,2843803,0,1,283,0,0.0,22-25,2.84,170-179cm
+P01245,Lyle Mbatha,24,South African,South Africa,23,Forward,171,72,Right,TP Mazembe,6738220,0,0,162,0,0.0,22-25,6.74,170-179cm
+P01232,Sphephelo Moseamedi,25,South African,South Africa,10,Defender,173,70,Right,Kaizer Chiefs,10272165,0,1,267,0,0.0,22-25,10.27,170-179cm
+P01248,Mothobi Mvala,29,South African,South Africa,26,Forward,183,82,Right,Club Africain,4868899,1,0,243,0,0.0,26-29,4.87,180-184cm
+P01231,Mothobi Mokoena,33,South African,South Africa,9,Defender,188,76,Right,Mamelodi Sundowns,65166284,0,0,83,0,0.0,30-33,65.17,185-189cm
+P01230,Ronwen Dolly,30,South African,South Africa,8,Defender,183,76,Left,JS Kabylie,40274135,0,0,181,0,0.0,30-33,40.27,180-184cm
+P01242,Luther Zwane,25,South African,South Africa,20,Midfielder,172,71,Right,Al-Masry,3563990,0,0,167,0,0.0,22-25,3.56,170-179cm
+P01224,Themba Mokoena,26,South African,South Africa,2,Goalkeeper,188,77,Right,Gor Mahia,7307306,0,0,153,0,0.0,26-29,7.31,185-189cm
+P01223,Percy Zwane,32,South African,South Africa,1,Goalkeeper,187,81,Right,Al Ahly,1883396,0,0,73,0,0.0,30-33,1.88,185-189cm
+P00626,Gianluca Advincula,25,Peruvian,Peru,2,Goalkeeper,195,77,Right,Gremio,2234659,0,0,160,0,5.9,22-25,2.23,190cm+
+P00635,Sergio Lora,22,Peruvian,Peru,11,Defender,187,79,Right,Colo-Colo,7568023,0,0,241,0,7.0,22-25,7.57,185-189cm
+P00650,Christian Cueva,26,Peruvian,Peru,26,Forward,175,72,Right,River Plate,14334409,5,2,480,1,6.1,26-29,14.33,170-179cm
+P00629,Gianluca Tapia,23,Peruvian,Peru,5,Defender,189,75,Left,Santos,3718377,1,0,341,0,7.4,22-25,3.72,185-189cm
+P00638,Gianluca Peña,29,Peruvian,Peru,14,Midfielder,173,73,Right,Universidad de Chile,146864940,1,0,190,0,7.5,26-29,146.86,170-179cm
+P00633,Christian Valera,28,Peruvian,Peru,9,Defender,190,81,Right,Flamengo,1457590,0,0,88,0,6.6,26-29,1.46,190cm+
+P00636,Alexander Hohberg,27,Peruvian,Peru,12,Defender,179,79,Left,LDU Quito,5750956,0,0,181,0,6.5,26-29,5.75,170-179cm
+P00632,André Yotun,27,Peruvian,Peru,8,Defender,188,81,Right,Millonarios,16057761,0,1,254,0,5.1,26-29,16.06,185-189cm
+P00639,Pedro Garcia,29,Peruvian,Peru,15,Midfielder,182,76,Right,Universidad de Chile,6071428,0,0,127,0,5.4,26-29,6.07,180-184cm
+P00630,Pedro Callens,29,Peruvian,Peru,6,Defender,191,79,Right,Barcelona SC,1301709,0,0,333,0,5.9,26-29,1.3,190cm+
+P00642,Christian Urruti,28,Peruvian,Peru,18,Midfielder,174,79,Right,LDU Quito,19951489,0,1,253,0,7.5,26-29,19.95,170-179cm
+P00648,Luis Lapadula,29,Peruvian,Peru,24,Forward,174,73,Left,Emelec,2084203,3,0,248,0,6.1,26-29,2.08,170-179cm
+P00646,Gianluca Urruti,26,Peruvian,Peru,22,Forward,184,74,Right,Millonarios,8032380,1,0,262,0,6.2,26-29,8.03,180-184cm
+P00647,Pedro Lliuya,25,Peruvian,Peru,23,Forward,194,75,Right,Atletico Nacional,7169728,0,0,67,0,6.7,22-25,7.17,190cm+
+P00634,Renato Traverso,33,Peruvian,Peru,10,Defender,179,80,Right,Nacional,25538402,0,0,57,0,0.0,30-33,25.54,170-179cm
+P00637,Paolo Flores,33,Peruvian,Peru,13,Midfielder,180,74,Right,Nacional,2233688,0,0,139,0,0.0,30-33,2.23,180-184cm
+P00628,Paolo Carrillo,29,Peruvian,Peru,4,Defender,179,78,Right,Colo-Colo,3188401,0,0,404,0,0.0,26-29,3.19,170-179cm
+P00641,André Gonzalez,27,Peruvian,Peru,17,Midfielder,177,73,Right,Penarol,3565779,0,1,126,0,0.0,26-29,3.57,170-179cm
+P00631,Luis Abram,34,Peruvian,Peru,7,Defender,183,79,Left,Sao Paulo,14916212,0,0,323,0,0.0,34+,14.92,180-184cm
+P00640,Luis Cartagena,30,Peruvian,Peru,16,Midfielder,176,68,Right,Nacional,84915109,1,0,344,0,0.0,30-33,84.92,170-179cm
+P00644,Sergio Lapadula,22,Peruvian,Peru,20,Midfielder,182,76,Left,LDU Quito,9583419,0,0,324,0,0.0,22-25,9.58,180-184cm
+P00649,André Advincula,18,Peruvian,Peru,25,Forward,183,70,Right,Deportivo Cali,18257949,2,2,345,0,0.0,Under 21,18.26,180-184cm
+P00643,Renato Lliuya,28,Peruvian,Peru,19,Midfielder,181,77,Right,Universidad de Chile,16541745,0,1,346,0,0.0,26-29,16.54,180-184cm
+P00645,Paolo Gonzalez,27,Peruvian,Peru,21,Forward,167,76,Right,Atletico Nacional,95330064,1,0,144,0,0.0,26-29,95.33,< 170cm
+P00625,Paolo Lapadula,30,Peruvian,Peru,1,Goalkeeper,180,71,Right,Flamengo,8269183,0,0,292,0,0.0,30-33,8.27,180-184cm
+P00627,Pedro Cueva,23,Peruvian,Peru,3,Goalkeeper,187,76,Right,Emelec,3412371,0,0,346,0,0.0,22-25,3.41,185-189cm
+P00133,Memphis van Dijk,31,Dutch,Netherlands,3,Goalkeeper,190,83,Right,AIK,7105500,0,0,323,0,6.4,30-33,7.11,190cm+
+P00141,Teun Gravenberch,18,Dutch,Netherlands,11,Defender,179,74,Right,Copenhagen,24863794,0,0,91,0,6.2,Under 21,24.86,170-179cm
+P00147,Matthijs Wijndal,25,Dutch,Netherlands,17,Midfielder,179,78,Right,Midtjylland,3323339,1,0,300,0,6.0,22-25,3.32,170-179cm
+P00145,Memphis van de Ven,19,Dutch,Netherlands,15,Midfielder,181,76,Right,Grasshoppers,5825326,1,0,421,0,6.3,Under 21,5.83,180-184cm
+P00140,Denzel Malen,27,Dutch,Netherlands,10,Defender,183,76,Right,Besiktas,19251935,0,1,248,0,7.4,26-29,19.25,180-184cm
+P00136,Memphis Simons,26,Dutch,Netherlands,6,Defender,179,73,Right,RB Salzburg,89592644,1,0,215,0,7.4,26-29,89.59,170-179cm
+P00153,Memphis Zerrouki,25,Dutch,Netherlands,23,Forward,166,71,Right,Fenerbahce,154445945,2,1,165,0,8.4,22-25,154.45,< 170cm
+P00135,Cody Dumfries,30,Dutch,Netherlands,5,Defender,181,78,Right,Fenerbahce,26893686,0,0,348,0,6.0,30-33,26.89,180-184cm
+P00154,Daley Gakpo,26,Dutch,Netherlands,24,Forward,185,76,Left,Besiktas,27908261,0,1,264,0,6.6,26-29,27.91,185-189cm
+P00144,Cody de Jong,25,Dutch,Netherlands,14,Midfielder,184,84,Left,Rapid Vienna,30674910,0,4,482,1,6.3,22-25,30.67,180-184cm
+P00156,Virgil van Dijk,29,Dutch,Netherlands,26,Forward,177,72,Right,Anderlecht,12881745,1,0,356,0,6.7,26-29,12.88,170-179cm
+P00138,Matthijs Timber,31,Dutch,Netherlands,8,Defender,192,75,Right,Benfica,3113021,1,0,301,0,6.4,30-33,3.11,190cm+
+P00137,Daley Berghuis,26,Dutch,Netherlands,7,Defender,187,75,Left,RB Leipzig,3632122,0,0,110,0,5.2,26-29,3.63,185-189cm
+P00146,Daley Frimpong,24,Dutch,Netherlands,16,Midfielder,174,74,Right,Marseille,29198612,0,0,236,0,6.6,22-25,29.2,170-179cm
+P00142,Xavi Veerman,29,Dutch,Netherlands,12,Defender,189,76,Right,Tottenham,3161289,0,0,19,0,0.0,26-29,3.16,185-189cm
+P00149,Denzel Zerrouki,31,Dutch,Netherlands,19,Midfielder,180,76,Right,Young Boys,4090830,1,2,260,0,0.0,30-33,4.09,180-184cm
+P00134,Frenkie de Ligt,25,Dutch,Netherlands,4,Defender,191,84,Right,Atletico Madrid,3079799,0,0,20,0,0.0,22-25,3.08,190cm+
+P00155,Matthijs Blind,20,Dutch,Netherlands,25,Forward,184,79,Right,Roma,5709728,1,0,320,0,0.0,Under 21,5.71,180-184cm
+P00152,Cody Lang,23,Dutch,Netherlands,22,Forward,190,83,Right,Dinamo Zagreb,118478456,1,1,73,0,0.0,22-25,118.48,190cm+
+P00150,Teun Gakpo,21,Dutch,Netherlands,20,Midfielder,177,76,Right,Midtjylland,7013403,0,0,254,0,0.0,Under 21,7.01,170-179cm
+P00148,Virgil Lang,22,Dutch,Netherlands,18,Midfielder,183,78,Right,Copenhagen,1940925,0,3,267,0,0.0,22-25,1.94,180-184cm
+P00139,Virgil Weghorst,29,Dutch,Netherlands,9,Defender,189,79,Right,Lech Poznan,28344304,0,0,181,0,0.0,26-29,28.34,185-189cm
+P00151,Frenkie Wijndal,30,Dutch,Netherlands,21,Forward,172,72,Right,Benfica,35232276,1,0,450,0,0.0,30-33,35.23,170-179cm
+P00143,Frenkie Ake,25,Dutch,Netherlands,13,Midfielder,179,76,Right,Sporting CP,81570317,0,4,234,0,0.0,22-25,81.57,170-179cm
+P00131,Frenkie Gakpo,29,Dutch,Netherlands,1,Goalkeeper,188,82,Right,Tottenham,15983743,0,0,80,0,0.0,26-29,15.98,185-189cm
+P00132,Cody Blind,37,Dutch,Netherlands,2,Goalkeeper,191,80,Right,AIK,4711160,0,1,137,0,0.0,34+,4.71,190cm+
+P01041,Achraf Saiss,30,Moroccan,Morocco,1,Goalkeeper,188,78,Right,Zamalek,2480872,0,0,305,0,5.1,30-33,2.48,185-189cm
+P01054,Romain Aboukhlal,18,Moroccan,Morocco,14,Midfielder,183,85,Right,TP Mazembe,46433213,3,2,568,0,7.4,Under 21,46.43,180-184cm
+P01059,Noussair Chibi,22,Moroccan,Morocco,19,Midfielder,182,75,Right,Al-Hilal Omdurman,3323569,0,0,128,0,5.8,22-25,3.32,180-184cm
+P01048,Yassine Dari,32,Moroccan,Morocco,8,Defender,181,74,Right,Wydad Casablanca,3240864,0,0,200,0,5.9,30-33,3.24,180-184cm
+P01063,Nayef Chibi,17,Moroccan,Morocco,23,Forward,168,70,Right,TP Mazembe,7351828,2,0,330,0,6.3,Under 21,7.35,< 170cm
+P01045,Romain Mazraoui,33,Moroccan,Morocco,5,Defender,188,81,Right,Gor Mahia,10590344,1,0,415,0,6.0,30-33,10.59,185-189cm
+P01062,Romain Aguerd,29,Moroccan,Morocco,22,Forward,168,69,Right,Gor Mahia,12547415,2,1,233,0,7.0,26-29,12.55,< 170cm
+P01058,Hakim Aguerd,21,Moroccan,Morocco,18,Midfielder,182,78,Left,TP Mazembe,16376317,0,0,59,0,7.3,Under 21,16.38,180-184cm
+P01050,Noussair El Khannouss,23,Moroccan,Morocco,10,Defender,180,74,Left,Club Africain,2970061,1,0,248,0,5.9,22-25,2.97,180-184cm
+P01065,Yassine Amrabat,31,Moroccan,Morocco,25,Forward,181,77,Left,Club Africain,93873778,1,2,244,0,6.4,30-33,93.87,180-184cm
+P01066,Hakim Ziyech,19,Moroccan,Morocco,26,Forward,188,81,Right,TP Mazembe,73476489,2,2,444,0,7.1,Under 21,73.48,185-189cm
+P01064,Sofyan Saiss,32,Moroccan,Morocco,24,Forward,186,76,Right,MC Alger,10549298,1,2,346,0,5.0,30-33,10.55,185-189cm
+P01047,Sofyan Hakimi,27,Moroccan,Morocco,7,Defender,183,77,Right,Zamalek,2957986,1,0,169,0,5.6,26-29,2.96,180-184cm
+P01057,Yassine El Yamiq,19,Moroccan,Morocco,17,Midfielder,177,77,Right,Al-Hilal Omdurman,21194147,0,3,279,0,6.2,Under 21,21.19,170-179cm
+P01056,Sofyan Chair,28,Moroccan,Morocco,16,Midfielder,191,79,Left,Gor Mahia,19794234,1,5,406,0,5.9,26-29,19.79,190cm+
+P01060,Selim Saiss,21,Moroccan,Morocco,20,Midfielder,186,82,Right,Al-Hilal Omdurman,62179334,2,0,325,0,7.2,Under 21,62.18,185-189cm
+P01049,Hakim Ezzalzouli,26,Moroccan,Morocco,9,Defender,184,73,Right,Wydad Casablanca,79514063,0,0,215,0,0.0,26-29,79.51,180-184cm
+P01055,Nayef Saibari,24,Moroccan,Morocco,15,Midfielder,175,70,Right,ASEC Mimosas,3938028,2,0,250,0,0.0,22-25,3.94,170-179cm
+P01061,Achraf El Yamiq,21,Moroccan,Morocco,21,Forward,181,72,Right,Wydad Casablanca,21996955,0,0,261,0,0.0,Under 21,22.0,180-184cm
+P01053,Achraf Amellah,24,Moroccan,Morocco,13,Midfielder,186,77,Left,JS Kabylie,20874115,0,0,187,0,0.0,22-25,20.87,185-189cm
+P01044,Achraf Bounou,29,Moroccan,Morocco,4,Defender,190,79,Right,Orlando Pirates,13987052,0,0,254,0,0.0,26-29,13.99,190cm+
+P01046,Nayef Boufal,28,Moroccan,Morocco,6,Defender,183,76,Right,Al-Masry,5261191,0,0,245,0,0.0,26-29,5.26,180-184cm
+P01051,Selim Benoun,24,Moroccan,Morocco,11,Defender,185,75,Left,Gor Mahia,6526379,0,0,395,0,0.0,22-25,6.53,185-189cm
+P01052,Azzedine Riad,24,Moroccan,Morocco,12,Defender,184,76,Left,Gor Mahia,6360926,0,0,162,0,0.0,22-25,6.36,180-184cm
+P01042,Romain Amrabat,26,Moroccan,Morocco,2,Goalkeeper,187,73,Right,ASEC Mimosas,3417291,0,0,374,0,0.0,26-29,3.42,185-189cm
+P01043,Nayef Ziyech,28,Moroccan,Morocco,3,Goalkeeper,189,78,Left,Mamelodi Sundowns,1555212,0,0,318,0,0.0,26-29,1.56,185-189cm
+P01017,Idrissa Sarr,28,Senegalese,Senegal,3,Goalkeeper,189,82,Right,Orlando Pirates,975312,0,0,127,0,6.4,26-29,0.98,185-189cm
+P01031,Boulaye Diouf,30,Senegalese,Senegal,17,Midfielder,176,71,Left,ASEC Mimosas,7754653,1,1,346,0,6.1,30-33,7.75,170-179cm
+P01036,Kalidou Faye,25,Senegalese,Senegal,22,Forward,165,66,Right,Mamelodi Sundowns,4846987,2,3,356,0,7.1,22-25,4.85,< 170cm
+P01030,Edouard Ndiaye,30,Senegalese,Senegal,16,Midfielder,177,74,Left,JS Kabylie,6919469,0,3,364,0,6.9,30-33,6.92,170-179cm
+P01023,Pape Gomis,22,Senegalese,Senegal,9,Defender,175,74,Left,ASEC Mimosas,55313325,0,1,244,0,5.8,22-25,55.31,170-179cm
+P01037,Idrissa Seck,31,Senegalese,Senegal,23,Forward,163,71,Right,Kaizer Chiefs,6123607,1,3,302,0,6.6,30-33,6.12,< 170cm
+P01019,Kalidou Mendy,25,Senegalese,Senegal,5,Defender,179,75,Right,ES Tunis,8887392,0,0,241,0,5.9,22-25,8.89,170-179cm
+P01034,Ismaila Koulibaly,25,Senegalese,Senegal,20,Midfielder,177,72,Right,Zamalek,1872776,0,0,130,0,4.9,22-25,1.87,170-179cm
+P01038,Edouard Koulibaly,34,Senegalese,Senegal,24,Forward,170,71,Left,Mamelodi Sundowns,8684872,0,1,236,0,5.7,34+,8.68,170-179cm
+P01039,Boulaye Mendy,24,Senegalese,Senegal,25,Forward,180,77,Left,ES Tunis,13286443,1,1,539,1,7.0,22-25,13.29,180-184cm
+P01033,Ferland Seck,23,Senegalese,Senegal,19,Midfielder,185,79,Right,Wydad Casablanca,2884880,0,1,293,0,4.2,22-25,2.88,185-189cm
+P01026,Moussa Fall,30,Senegalese,Senegal,12,Defender,183,77,Right,Gor Mahia,9111599,1,0,226,0,6.7,30-33,9.11,180-184cm
+P01020,Idrissa N'Diaye,22,Senegalese,Senegal,6,Defender,182,80,Left,Gor Mahia,44159910,0,0,265,0,7.2,22-25,44.16,180-184cm
+P01022,Boulaye Niang,36,Senegalese,Senegal,8,Defender,180,75,Left,ASEC Mimosas,23882475,1,1,294,0,7.1,34+,23.88,180-184cm
+P01029,Idrissa Dia,22,Senegalese,Senegal,15,Midfielder,182,74,Right,ES Tunis,8228535,0,0,65,0,6.7,22-25,8.23,180-184cm
+P01025,Ismaila Ba,29,Senegalese,Senegal,11,Defender,185,81,Left,Al-Masry,84380961,0,0,401,0,7.6,26-29,84.38,185-189cm
+P01021,Edouard Cisse,31,Senegalese,Senegal,7,Defender,187,80,Right,Raja Casablanca,8146955,0,0,218,0,0.0,30-33,8.15,185-189cm
+P01024,Ferland Sow,32,Senegalese,Senegal,10,Defender,182,75,Left,Gor Mahia,24985556,0,0,243,0,0.0,30-33,24.99,180-184cm
+P01040,Pape Sarr,27,Senegalese,Senegal,26,Forward,186,78,Right,Orlando Pirates,44198676,1,1,172,0,0.0,26-29,44.2,185-189cm
+P01035,Sadio Diouf,24,Senegalese,Senegal,21,Forward,180,71,Right,TP Mazembe,31138172,0,0,212,0,0.0,22-25,31.14,180-184cm
+P01032,Pape Faye,22,Senegalese,Senegal,18,Midfielder,178,74,Left,TP Mazembe,4603871,0,0,139,0,0.0,22-25,4.6,170-179cm
+P01028,Kalidou Diallo,21,Senegalese,Senegal,14,Midfielder,182,79,Right,MC Alger,21460633,1,1,260,0,0.0,Under 21,21.46,180-184cm
+P01027,Sadio Sabaly,25,Senegalese,Senegal,13,Midfielder,174,73,Right,Al-Hilal Omdurman,3633424,0,1,209,0,0.0,22-25,3.63,170-179cm
+P01018,Sadio Diatta,28,Senegalese,Senegal,4,Defender,181,77,Right,Kaizer Chiefs,8080708,0,0,202,0,0.0,26-29,8.08,180-184cm
+P01016,Kalidou Mendy,25,Senegalese,Senegal,2,Goalkeeper,191,79,Right,TP Mazembe,31261966,0,0,235,0,0.0,22-25,31.26,190cm+
+P01015,Sadio Koulibaly,24,Senegalese,Senegal,1,Goalkeeper,185,79,Right,MC Alger,84425124,0,0,337,0,0.0,22-25,84.43,185-189cm
+P01172,Ismael Brahimi,34,Algerian,Algeria,2,Goalkeeper,187,80,Right,ES Tunis,14485120,0,0,210,0,6.5,34+,14.49,185-189cm
+P01196,Ramiz Mandrea,23,Algerian,Algeria,26,Forward,185,75,Left,Kaizer Chiefs,13914095,3,1,421,0,7.3,22-25,13.91,185-189cm
+P01193,Sofiane Kara,24,Algerian,Algeria,23,Forward,181,71,Right,TP Mazembe,10715789,1,0,135,0,5.7,22-25,10.72,180-184cm
+P01178,Houssem Belkebla,36,Algerian,Algeria,8,Defender,181,82,Left,Al Ahly,9696289,0,0,468,0,6.7,34+,9.7,180-184cm
+P01186,Yacine Benkhemassa,25,Algerian,Algeria,16,Midfielder,177,72,Left,Raja Casablanca,10597938,0,0,194,0,5.0,22-25,10.6,170-179cm
+P01183,Riyad Benrahma,30,Algerian,Algeria,13,Midfielder,181,71,Right,MC Alger,67041277,1,3,508,0,7.2,30-33,67.04,180-184cm
+P01179,Ramiz Slimani,29,Algerian,Algeria,9,Defender,192,81,Right,Mamelodi Sundowns,3261743,1,0,551,0,7.2,26-29,3.26,190cm+
+P01176,Sofiane Zerrouki,31,Algerian,Algeria,6,Defender,179,73,Right,Al Ahly,2784708,0,0,149,0,5.9,30-33,2.78,170-179cm
+P01189,Adam Kara,21,Algerian,Algeria,19,Midfielder,177,75,Right,Kaizer Chiefs,16623778,1,3,343,1,7.9,Under 21,16.62,170-179cm
+P01194,Yacine Bennacer,30,Algerian,Algeria,24,Forward,185,77,Left,TP Mazembe,46357247,2,2,288,0,6.4,30-33,46.36,185-189cm
+P01182,Islam Touzi,19,Algerian,Algeria,12,Defender,178,69,Right,Al Ahly,1744100,0,0,254,0,5.3,Under 21,1.74,170-179cm
+P01192,Ismael Boufantin,29,Algerian,Algeria,22,Forward,177,78,Right,Al-Masry,4923166,2,2,305,0,5.1,26-29,4.92,170-179cm
+P01174,Riyad Bensebaini,22,Algerian,Algeria,4,Defender,193,80,Right,MC Alger,8118573,0,0,126,0,7.1,22-25,8.12,190cm+
+P01191,Riyad Mokrani,28,Algerian,Algeria,21,Forward,192,76,Left,ASEC Mimosas,4028721,0,1,264,0,6.9,26-29,4.03,190cm+
+P01177,Yacine Aouar,20,Algerian,Algeria,7,Defender,183,79,Right,JS Kabylie,16417911,0,1,274,0,6.2,Under 21,16.42,180-184cm
+P01181,Nabil Khezami,29,Algerian,Algeria,11,Defender,183,83,Right,Orlando Pirates,6091684,0,0,375,0,0.0,26-29,6.09,180-184cm
+P01188,Ramiz Boufantin,28,Algerian,Algeria,18,Midfielder,188,78,Right,JS Kabylie,110660571,5,3,277,0,0.0,26-29,110.66,185-189cm
+P01180,Adam Toudic,20,Algerian,Algeria,10,Defender,184,78,Right,Zamalek,8424078,0,0,35,0,0.0,Under 21,8.42,180-184cm
+P01187,Houssem Mokrani,24,Algerian,Algeria,17,Midfielder,176,72,Left,Gor Mahia,200000000,2,0,265,0,0.0,22-25,200.0,170-179cm
+P01190,Nabil Bennacer,24,Algerian,Algeria,20,Midfielder,178,76,Left,Raja Casablanca,1834275,0,0,102,0,0.0,22-25,1.83,170-179cm
+P01184,Ismael Brahim,21,Algerian,Algeria,14,Midfielder,187,79,Left,Raja Casablanca,7191033,4,2,323,0,0.0,Under 21,7.19,185-189cm
+P01195,Houssem Brahimi,27,Algerian,Algeria,25,Forward,168,69,Right,MC Alger,89315055,3,1,378,0,0.0,26-29,89.32,< 170cm
+P01175,Ismael Benlamri,30,Algerian,Algeria,5,Defender,183,77,Left,Kaizer Chiefs,59133562,0,0,107,0,0.0,30-33,59.13,180-184cm
+P01185,Sofiane Bayo,18,Algerian,Algeria,15,Midfielder,178,68,Right,Mamelodi Sundowns,19119764,1,0,276,0,0.0,Under 21,19.12,170-179cm
+P01171,Riyad Bennacer,28,Algerian,Algeria,1,Goalkeeper,192,79,Right,ASEC Mimosas,13935454,0,0,298,0,0.0,26-29,13.94,190cm+
+P01173,Sofiane Mandrea,32,Algerian,Algeria,3,Goalkeeper,192,79,Right,ES Tunis,6671023,0,0,218,0,0.0,30-33,6.67,190cm+
+P00105,Gianluigi Chiesa,33,Italian,Italy,1,Goalkeeper,187,75,Right,Borussia Dortmund,2092367,0,0,473,0,5.8,30-33,2.09,185-189cm
+P00116,Alessandro Udogie,24,Italian,Italy,12,Defender,185,77,Left,Young Boys,5208350,0,0,199,0,6.4,22-25,5.21,185-189cm
+P00115,Stephan Guglielmo,25,Italian,Italy,11,Defender,189,77,Left,Brondby,112187356,1,1,492,0,8.4,22-25,112.19,185-189cm
+P00111,Sandro Scamacca,26,Italian,Italy,7,Defender,184,75,Right,RB Leipzig,2779126,1,0,384,0,6.1,26-29,2.78,180-184cm
+P00119,Nicolo Vicario,27,Italian,Italy,15,Midfielder,170,74,Right,Lech Poznan,6332763,0,0,341,0,6.0,26-29,6.33,170-179cm
+P00122,Ciro Colpani,26,Italian,Italy,18,Midfielder,177,76,Right,Rapid Vienna,37583779,1,0,286,0,6.2,26-29,37.58,170-179cm
+P00112,Marco Locatelli,24,Italian,Italy,8,Defender,186,74,Right,Young Boys,42849612,0,1,409,0,7.3,22-25,42.85,185-189cm
+P00124,Stephan Chiesa,27,Italian,Italy,20,Midfielder,177,75,Right,Bayer Leverkusen,8878530,1,0,221,0,7.3,26-29,8.88,170-179cm
+P00129,Marco Tonali,27,Italian,Italy,25,Forward,171,68,Left,Feyenoord,11851880,2,0,271,0,5.1,26-29,11.85,170-179cm
+P00125,Gianluigi Calafiori,25,Italian,Italy,21,Forward,189,77,Right,Atletico Madrid,123748005,0,0,217,0,5.4,22-25,123.75,185-189cm
+P00114,Lorenzo Frascati,20,Italian,Italy,10,Defender,192,76,Right,Feyenoord,39892640,0,0,357,0,6.1,Under 21,39.89,190cm+
+P00123,Lorenzo Retegui,34,Italian,Italy,19,Midfielder,177,74,Right,Midtjylland,5468237,0,1,363,0,5.5,34+,5.47,170-179cm
+P00128,Sandro Chiesa,31,Italian,Italy,24,Forward,185,78,Right,Juventus,5781531,4,3,382,0,7.3,30-33,5.78,185-189cm
+P00109,Federico Pellegrini,24,Italian,Italy,5,Defender,172,71,Right,RB Salzburg,13518441,0,0,268,0,6.6,22-25,13.52,170-179cm
+P00120,Sandro Bellanova,22,Italian,Italy,16,Midfielder,174,70,Right,Borussia Dortmund,61013834,0,1,357,0,6.9,22-25,61.01,170-179cm
+P00113,Ciro Spinazzola,31,Italian,Italy,9,Defender,186,77,Right,AC Milan,1767995,0,0,109,0,0.0,30-33,1.77,185-189cm
+P00118,Federico Berardi,27,Italian,Italy,14,Midfielder,182,79,Right,Lech Poznan,52387376,0,1,204,0,0.0,26-29,52.39,180-184cm
+P00117,Gianluigi Di Lorenzo,34,Italian,Italy,13,Midfielder,182,74,Left,Paris Saint-Germain,12170058,1,2,411,0,0.0,34+,12.17,180-184cm
+P00108,Gianluigi Verratti,31,Italian,Italy,4,Defender,182,71,Right,Barcelona,5678945,0,0,80,0,0.0,30-33,5.68,180-184cm
+P00121,Marco Calafiori,24,Italian,Italy,17,Midfielder,184,76,Right,Malmo FF,10349123,0,0,0,0,0.0,22-25,10.35,180-184cm
+P00127,Nicolo Retegui,29,Italian,Italy,23,Forward,182,80,Left,Anderlecht,11905673,3,2,388,0,0.0,26-29,11.91,180-184cm
+P00130,Ciro Immobile,31,Italian,Italy,26,Forward,163,72,Right,AIK,11478348,1,0,107,0,0.0,30-33,11.48,< 170cm
+P00126,Federico Colpani,29,Italian,Italy,22,Forward,175,74,Right,Juventus,132284994,1,1,204,0,0.0,26-29,132.28,170-179cm
+P00110,Nicolo Bastoni,29,Italian,Italy,6,Defender,182,80,Left,Young Boys,4258075,1,0,433,0,0.0,26-29,4.26,180-184cm
+P00106,Federico Tonali,38,Italian,Italy,2,Goalkeeper,183,77,Right,Borussia Dortmund,3518278,0,0,69,0,0.0,34+,3.52,180-184cm
+P00107,Nicolo Immobile,29,Italian,Italy,3,Goalkeeper,189,79,Right,Dinamo Zagreb,2791089,0,0,110,0,0.0,26-29,2.79,185-189cm
+P00470,Vinicius Martins,34,Brazilian,Brazil,2,Goalkeeper,186,84,Left,Nacional,1736891,0,0,258,0,6.2,34+,1.74,185-189cm
+P00488,Richarlison Junior,32,Brazilian,Brazil,20,Midfielder,182,76,Right,Deportivo Cali,35973227,0,1,214,0,5.9,30-33,35.97,180-184cm
+P00493,Casemiro Martins,30,Brazilian,Brazil,25,Forward,178,73,Left,Colo-Colo,9390513,4,0,295,0,5.6,30-33,9.39,170-179cm
+P00481,Neymar Pereira,20,Brazilian,Brazil,13,Midfielder,183,75,Right,Nacional,3233609,0,2,357,0,5.9,Under 21,3.23,180-184cm
+P00487,Alisson Reis,29,Brazilian,Brazil,19,Midfielder,175,71,Right,Gremio,4416108,0,0,364,0,4.6,26-29,4.42,170-179cm
+P00484,Gabriel Souza,30,Brazilian,Brazil,16,Midfielder,177,75,Right,River Plate,11278232,1,2,414,0,7.1,30-33,11.28,170-179cm
+P00485,Casemiro Carvalho,29,Brazilian,Brazil,17,Midfielder,185,72,Right,Millonarios,9937761,0,0,164,0,5.6,26-29,9.94,185-189cm
+P00477,Marquinhos Santos,32,Brazilian,Brazil,9,Defender,192,74,Left,Santos,12570282,0,0,382,0,6.4,30-33,12.57,190cm+
+P00479,Richarlison Ferreira,27,Brazilian,Brazil,11,Defender,185,73,Right,Penarol,26911549,0,0,423,0,8.1,26-29,26.91,185-189cm
+P00478,Alisson Oliveira,30,Brazilian,Brazil,10,Defender,191,78,Right,Flamengo,2674701,0,0,340,0,6.6,30-33,2.67,190cm+
+P00483,Rodrygo Costa,24,Brazilian,Brazil,15,Midfielder,181,72,Right,Sao Paulo,7936109,2,2,367,0,6.2,22-25,7.94,180-184cm
+P00474,Rodrygo Fabinho,28,Brazilian,Brazil,6,Defender,181,78,Right,River Plate,2286808,0,1,135,0,6.8,26-29,2.29,180-184cm
+P00480,Bruno Lima,22,Brazilian,Brazil,12,Defender,185,77,Right,Atletico Nacional,38230618,0,0,329,0,4.9,22-25,38.23,185-189cm
+P00476,Casemiro Alexandre,29,Brazilian,Brazil,8,Defender,184,79,Right,River Plate,5776478,0,1,166,0,5.9,26-29,5.78,180-184cm
+P00473,Vinicius Guimaraes,20,Brazilian,Brazil,5,Defender,187,77,Left,Barcelona SC,17050213,0,1,410,0,0.0,Under 21,17.05,185-189cm
+P00491,Rodrygo Reis,27,Brazilian,Brazil,23,Forward,169,74,Left,River Plate,4740758,1,1,339,0,0.0,26-29,4.74,< 170cm
+P00486,Marquinhos Nunes,29,Brazilian,Brazil,18,Midfielder,185,83,Left,Emelec,22488292,0,0,152,0,0.0,26-29,22.49,185-189cm
+P00492,Gabriel Junior,24,Brazilian,Brazil,24,Forward,181,76,Right,River Plate,5105484,0,0,323,0,0.0,22-25,5.11,180-184cm
+P00472,Neymar Mendes,29,Brazilian,Brazil,4,Defender,187,76,Right,Colo-Colo,1710606,0,1,326,0,0.0,26-29,1.71,185-189cm
+P00482,Vinicius Moreira,30,Brazilian,Brazil,14,Midfielder,178,77,Left,Emelec,3080284,0,0,97,0,0.0,30-33,3.08,170-179cm
+P00494,Marquinhos Paqueta,27,Brazilian,Brazil,26,Forward,177,75,Right,Gremio,47892505,1,0,149,0,0.0,26-29,47.89,170-179cm
+P00475,Gabriel Alisson,31,Brazilian,Brazil,7,Defender,179,72,Right,Barcelona SC,11192687,0,0,185,0,0.0,30-33,11.19,170-179cm
+P00489,Neymar Carvalho,28,Brazilian,Brazil,21,Forward,183,72,Right,Independiente,8457754,4,2,364,0,0.0,26-29,8.46,180-184cm
+P00490,Vinicius Nunes,23,Brazilian,Brazil,22,Forward,183,76,Right,Gremio,71236832,2,0,321,0,0.0,22-25,71.24,180-184cm
+P00469,Neymar Junior,31,Brazilian,Brazil,1,Goalkeeper,193,85,Right,Boca Juniors,4064273,0,0,346,0,0.0,30-33,4.06,190cm+
+P00471,Rodrygo Paqueta,38,Brazilian,Brazil,3,Goalkeeper,190,79,Right,Flamengo,15579427,0,0,287,0,0.0,34+,15.58,190cm+
+P00444,Scott McGregor,32,Scottish,Scotland,2,Goalkeeper,188,77,Right,Anderlecht,10797402,0,0,438,0,6.5,30-33,10.8,185-189cm
+P00455,Andrew Ferguson,26,Scottish,Scotland,13,Midfielder,180,74,Left,Liverpool,34801587,0,2,427,0,5.9,26-29,34.8,180-184cm
+P00468,Liam Gilmour,23,Scottish,Scotland,26,Forward,177,76,Right,Fenerbahce,17755685,0,1,186,0,5.8,22-25,17.76,170-179cm
+P00450,Graeme Doak,31,Scottish,Scotland,8,Defender,181,74,Right,FC Basel,2909646,0,0,244,0,6.3,30-33,2.91,180-184cm
+P00461,Ryan Clark,23,Scottish,Scotland,19,Midfielder,187,81,Left,Red Star Belgrade,40640708,1,1,501,0,8.1,22-25,40.64,185-189cm
+P00451,Liam Turnbull,31,Scottish,Scotland,9,Defender,183,76,Right,Arsenal,2354428,1,0,253,0,5.3,30-33,2.35,180-184cm
+P00459,Graeme Jack,27,Scottish,Scotland,17,Midfielder,169,70,Right,AC Milan,7629458,0,2,179,0,6.0,26-29,7.63,< 170cm
+P00447,Scott Patterson,23,Scottish,Scotland,5,Defender,197,79,Right,Partizan,2565981,0,1,358,0,6.1,22-25,2.57,190cm+
+P00453,Callum Christie,31,Scottish,Scotland,11,Defender,172,71,Right,Dinamo Zagreb,23551100,1,2,343,0,5.6,30-33,23.55,170-179cm
+P00454,Kieran Dykes,25,Scottish,Scotland,12,Defender,181,80,Right,Red Star Belgrade,6791168,0,0,328,0,5.9,22-25,6.79,180-184cm
+P00463,Andrew Jack,22,Scottish,Scotland,21,Forward,181,72,Right,Sporting CP,20817586,3,0,162,1,5.9,22-25,20.82,180-184cm
+P00465,John Clark,23,Scottish,Scotland,23,Forward,186,78,Left,Marseille,11797911,1,0,245,0,7.0,22-25,11.8,185-189cm
+P00462,Callum McTominay,26,Scottish,Scotland,20,Midfielder,187,77,Left,RB Leipzig,24763620,0,1,280,0,5.5,26-29,24.76,185-189cm
+P00456,Scott Lewis,24,Scottish,Scotland,14,Midfielder,180,76,Right,Brondby,19220064,1,3,498,0,6.7,22-25,19.22,180-184cm
+P00446,Andrew Adams,21,Scottish,Scotland,4,Defender,195,81,Right,Roma,31827715,0,0,210,0,8.8,Under 21,31.83,190cm+
+P00448,John Hanley,27,Scottish,Scotland,6,Defender,182,77,Right,Dinamo Zagreb,2633214,0,0,394,0,5.1,26-29,2.63,180-184cm
+P00460,Liam Gallagher,28,Scottish,Scotland,18,Midfielder,188,82,Right,AC Milan,28597174,2,0,293,0,0.0,26-29,28.6,185-189cm
+P00458,Stuart Shankland,21,Scottish,Scotland,16,Midfielder,176,75,Left,Inter Milan,5410461,0,0,137,0,0.0,Under 21,5.41,170-179cm
+P00457,John Armstrong,26,Scottish,Scotland,15,Midfielder,178,75,Right,Lech Poznan,78507696,1,2,189,0,0.0,26-29,78.51,170-179cm
+P00449,Stuart Hendry,27,Scottish,Scotland,7,Defender,180,72,Left,Besiktas,16383295,0,1,365,0,0.0,26-29,16.38,180-184cm
+P00452,Ryan Forrest,26,Scottish,Scotland,10,Defender,180,75,Right,Manchester City,1383066,0,1,430,0,0.0,26-29,1.38,180-184cm
+P00464,Scott Gallagher,29,Scottish,Scotland,22,Forward,177,78,Right,Bayern Munich,45919142,3,0,268,0,0.0,26-29,45.92,170-179cm
+P00467,Graeme McGregor,31,Scottish,Scotland,25,Forward,188,78,Right,Midtjylland,4597115,1,2,289,0,0.0,30-33,4.6,185-189cm
+P00466,Stuart McTominay,21,Scottish,Scotland,24,Forward,183,78,Right,PSV Eindhoven,42867706,1,1,246,0,0.0,Under 21,42.87,180-184cm
+P00445,John Gilmour,26,Scottish,Scotland,3,Goalkeeper,188,82,Right,Arsenal,6966545,0,0,234,0,0.0,26-29,6.97,185-189cm
+P00443,Andrew McTominay,23,Scottish,Scotland,1,Goalkeeper,190,83,Right,Anderlecht,13160802,0,0,87,0,0.0,22-25,13.16,190cm+
+P00263,Simon Wind,25,Danish,Denmark,3,Goalkeeper,189,80,Left,Copenhagen,5209601,0,0,535,0,5.3,22-25,5.21,185-189cm
+P00270,Mikkel Bah,32,Danish,Denmark,10,Defender,181,70,Left,Midtjylland,3316593,0,0,433,0,5.4,30-33,3.32,180-184cm
+P00264,Christian Maehle,32,Danish,Denmark,4,Defender,185,84,Right,Copenhagen,19203018,1,0,459,0,6.6,30-33,19.2,185-189cm
+P00284,Andreas Hojbjerg,24,Danish,Denmark,24,Forward,183,77,Left,Roma,21091317,1,2,509,0,4.8,22-25,21.09,180-184cm
+P00281,Christian Skov,30,Danish,Denmark,21,Forward,171,73,Right,AC Milan,25131000,1,3,277,0,6.8,30-33,25.13,170-179cm
+P00283,Simon Hansen,25,Danish,Denmark,23,Forward,187,78,Right,Partizan,15469796,2,1,234,0,6.5,22-25,15.47,185-189cm
+P00275,Simon Poulsen,23,Danish,Denmark,15,Midfielder,172,73,Right,AIK,4444778,1,0,197,0,5.7,22-25,4.44,170-179cm
+P00271,Kasper Cornelius,31,Danish,Denmark,11,Defender,177,66,Right,Barcelona,20421618,0,1,215,0,6.9,30-33,20.42,170-179cm
+P00265,Pierre-Emile Damsgaard,28,Danish,Denmark,5,Defender,188,71,Right,PSV Eindhoven,7243042,0,0,168,0,5.5,26-29,7.24,185-189cm
+P00268,Joakim Maeland,25,Danish,Denmark,8,Defender,180,75,Left,Barcelona,5505160,0,0,141,0,4.3,22-25,5.51,180-184cm
+P00285,Joakim Christensen,30,Danish,Denmark,25,Forward,191,81,Right,Manchester United,21394836,4,1,421,0,6.8,30-33,21.39,190cm+
+P00282,Pierre-Emile Laursen,24,Danish,Denmark,22,Forward,172,68,Right,Brondby,4491253,0,0,100,0,5.4,22-25,4.49,170-179cm
+P00277,Joakim Skov,28,Danish,Denmark,17,Midfielder,174,71,Right,Besiktas,12215380,0,1,355,0,5.1,26-29,12.22,170-179cm
+P00266,Simon Dolberg,25,Danish,Denmark,6,Defender,185,77,Left,Young Boys,11869878,1,0,204,0,7.0,22-25,11.87,185-189cm
+P00276,Andreas Vestergaard,27,Danish,Denmark,16,Midfielder,182,73,Left,Arsenal,3285521,0,1,344,0,6.9,26-29,3.29,180-184cm
+P00278,Rasmus Laursen,21,Danish,Denmark,18,Midfielder,189,84,Left,Osijek,51708759,0,0,115,0,5.2,Under 21,51.71,185-189cm
+P00286,Rasmus Wind,19,Danish,Denmark,26,Forward,182,78,Right,Paris Saint-Germain,11558415,4,1,467,0,0.0,Under 21,11.56,180-184cm
+P00267,Andreas Lindstrom,25,Danish,Denmark,7,Defender,179,75,Right,Ajax,27038070,0,0,233,0,0.0,22-25,27.04,170-179cm
+P00273,Christian Wass,22,Danish,Denmark,13,Midfielder,184,77,Right,Osijek,5818249,1,1,187,0,0.0,22-25,5.82,180-184cm
+P00269,Rasmus Andersen,30,Danish,Denmark,9,Defender,183,76,Right,Feyenoord,148079777,0,0,201,0,0.0,30-33,148.08,180-184cm
+P00280,Kasper Hojbjerg,27,Danish,Denmark,20,Midfielder,173,71,Left,Besiktas,3714891,0,1,161,0,0.0,26-29,3.71,170-179cm
+P00272,Jannik Olsen,25,Danish,Denmark,12,Defender,181,73,Right,Bayern Munich,14830801,0,0,107,0,0.0,22-25,14.83,180-184cm
+P00279,Mikkel Hansen,22,Danish,Denmark,19,Midfielder,180,72,Right,Sporting CP,9054642,1,1,369,0,0.0,22-25,9.05,180-184cm
+P00274,Pierre-Emile Christensen,21,Danish,Denmark,14,Midfielder,177,74,Right,Anderlecht,4375323,0,1,103,0,0.0,Under 21,4.38,170-179cm
+P00261,Christian Hojbjerg,31,Danish,Denmark,1,Goalkeeper,190,79,Right,Red Star Belgrade,1478667,0,0,174,0,0.0,30-33,1.48,190cm+
+P00262,Pierre-Emile Christensen,32,Danish,Denmark,2,Goalkeeper,184,78,Right,Anderlecht,1014967,0,0,326,0,0.0,30-33,1.01,180-184cm
+P01093,Mohammed Partey,24,Ghanaian,Ghana,1,Goalkeeper,188,83,Right,Wydad Casablanca,9734343,0,0,314,0,6.7,22-25,9.73,185-189cm
+P01102,Alexander Abubakari,28,Ghanaian,Ghana,10,Defender,185,77,Right,Wydad Casablanca,5651167,0,0,281,0,5.8,26-29,5.65,185-189cm
+P01096,Mohammed Sulemana,31,Ghanaian,Ghana,4,Defender,183,82,Left,ASEC Mimosas,4611388,0,0,239,0,4.6,30-33,4.61,180-184cm
+P01107,Jordan Kasim,25,Ghanaian,Ghana,15,Midfielder,183,83,Right,TP Mazembe,5462876,0,0,211,0,5.1,22-25,5.46,180-184cm
+P01114,Thomas Asante,24,Ghanaian,Ghana,22,Forward,178,83,Right,Kaizer Chiefs,17025722,3,4,231,0,4.8,22-25,17.03,170-179cm
+P01098,Jordan Baba,28,Ghanaian,Ghana,6,Defender,180,70,Right,MC Alger,1361966,0,0,204,0,5.5,26-29,1.36,180-184cm
+P01110,Inaki Asante,28,Ghanaian,Ghana,18,Midfielder,181,82,Right,ASEC Mimosas,9528081,0,1,313,0,7.5,26-29,9.53,180-184cm
+P01117,Kamaldeen Ayew,24,Ghanaian,Ghana,25,Forward,184,74,Right,Wydad Casablanca,16600369,1,0,388,0,6.8,22-25,16.6,180-184cm
+P01118,Inaki Williams,24,Ghanaian,Ghana,26,Forward,171,68,Right,Club Africain,27347683,2,0,324,0,6.2,22-25,27.35,170-179cm
+P01112,Daniel Partey,22,Ghanaian,Ghana,20,Midfielder,182,75,Right,Al-Hilal Omdurman,20831598,1,0,247,0,7.3,22-25,20.83,180-184cm
+P01116,Andre Partey,27,Ghanaian,Ghana,24,Forward,174,69,Right,Gor Mahia,19009013,1,2,257,0,6.1,26-29,19.01,170-179cm
+P01103,Daniel Lens,27,Ghanaian,Ghana,11,Defender,191,77,Right,Raja Casablanca,3210928,0,0,186,0,5.5,26-29,3.21,190cm+
+P01115,Jordan Issahaku,25,Ghanaian,Ghana,23,Forward,179,84,Right,Wydad Casablanca,74681058,2,3,421,0,7.4,22-25,74.68,170-179cm
+P01099,Andre Kudus,23,Ghanaian,Ghana,7,Defender,179,72,Left,ES Tunis,29521157,0,0,174,0,6.5,22-25,29.52,170-179cm
+P01104,Osman Mensah,28,Ghanaian,Ghana,12,Defender,192,74,Right,Al-Masry,3689239,0,1,432,0,5.1,26-29,3.69,190cm+
+P01113,Mohammed Attiogbe,22,Ghanaian,Ghana,21,Forward,163,67,Left,Zamalek,76768542,2,0,470,0,7.2,22-25,76.77,< 170cm
+P01108,Andre Osabutey,30,Ghanaian,Ghana,16,Midfielder,179,75,Right,TP Mazembe,35025737,0,1,400,0,0.0,30-33,35.03,170-179cm
+P01106,Thomas Rahman,28,Ghanaian,Ghana,14,Midfielder,172,71,Left,Al Ahly,8214628,0,1,221,0,0.0,26-29,8.21,170-179cm
+P01109,Kamaldeen Attiogbe,21,Ghanaian,Ghana,17,Midfielder,166,70,Right,Gor Mahia,13160708,0,3,215,0,0.0,Under 21,13.16,< 170cm
+P01097,Thomas Djiku,31,Ghanaian,Ghana,5,Defender,181,77,Right,JS Kabylie,4844869,0,0,167,0,0.0,30-33,4.84,180-184cm
+P01111,Alexander Issahaku,31,Ghanaian,Ghana,19,Midfielder,167,69,Right,JS Kabylie,66616143,0,2,270,0,0.0,30-33,66.62,< 170cm
+P01100,Kamaldeen Barnieh,37,Ghanaian,Ghana,8,Defender,178,69,Right,Kaizer Chiefs,2464692,0,0,185,0,0.0,34+,2.46,170-179cm
+P01105,Mohammed Otoo,32,Ghanaian,Ghana,13,Midfielder,178,75,Right,Kaizer Chiefs,82951403,0,0,248,0,0.0,30-33,82.95,170-179cm
+P01101,Inaki Seidu,24,Ghanaian,Ghana,9,Defender,179,78,Right,TP Mazembe,15848770,0,0,246,0,0.0,22-25,15.85,170-179cm
+P01095,Jordan Williams,23,Ghanaian,Ghana,3,Goalkeeper,183,73,Right,Al-Hilal Omdurman,28351276,0,0,346,0,0.0,22-25,28.35,180-184cm
+P01094,Thomas Ayew,28,Ghanaian,Ghana,2,Goalkeeper,188,81,Right,Wydad Casablanca,17073743,0,0,143,0,0.0,26-29,17.07,185-189cm
+P00990,Aymen Adnan,25,Iraqi,Iraq,2,Goalkeeper,191,78,Right,Al-Hilal,27043637,0,0,259,0,6.3,22-25,27.04,190cm+
+P00999,Ahmed Moutan,26,Iraqi,Iraq,11,Defender,187,80,Right,Al-Hilal,53746991,0,0,503,0,7.4,26-29,53.75,185-189cm
+P01005,Amir Majeed,27,Iraqi,Iraq,17,Midfielder,177,73,Right,Sydney FC,8190457,1,0,271,0,6.3,26-29,8.19,170-179cm
+P00997,Safaa Abbas,23,Iraqi,Iraq,9,Defender,176,74,Right,Al-Hilal,3042229,0,0,145,0,6.4,22-25,3.04,170-179cm
+P00992,Mohannad Al-Amiri,26,Iraqi,Iraq,4,Defender,186,80,Right,Western Sydney Wanderers,25133663,0,0,122,0,5.6,26-29,25.13,185-189cm
+P01002,Aymen Kasid,28,Iraqi,Iraq,14,Midfielder,181,75,Right,Ulsan HD,25276368,0,2,363,0,7.0,26-29,25.28,180-184cm
+P01007,Hussein Sadiq,25,Iraqi,Iraq,19,Midfielder,185,80,Left,Kawasaki Frontale,2919018,1,1,294,0,5.1,22-25,2.92,185-189cm
+P01010,Aymen Al-Khafaji,26,Iraqi,Iraq,22,Forward,184,83,Right,Al-Ahli,24086325,5,0,493,0,5.7,26-29,24.09,180-184cm
+P01013,Amir Adnan,26,Iraqi,Iraq,25,Forward,176,76,Left,Esteghlal,17633458,2,0,276,0,6.0,26-29,17.63,170-179cm
+P01001,Mohannad Al-Saadi,29,Iraqi,Iraq,13,Midfielder,175,79,Right,Ulsan HD,30647464,1,2,408,0,6.0,26-29,30.65,170-179cm
+P01008,Ahmed Hussein,26,Iraqi,Iraq,20,Midfielder,173,77,Left,Al-Duhail,9162130,1,2,370,0,7.3,26-29,9.16,170-179cm
+P00993,Aymen Attwan,27,Iraqi,Iraq,5,Defender,180,77,Right,Melbourne City,2781845,0,0,403,0,6.4,26-29,2.78,180-184cm
+P00995,Ali Mohanad,27,Iraqi,Iraq,7,Defender,188,84,Left,Melbourne City,4300161,0,0,365,0,6.1,26-29,4.3,185-189cm
+P00994,Ibrahim Daoud,29,Iraqi,Iraq,6,Defender,180,78,Right,Yokohama F. Marinos,2124773,0,0,190,0,5.8,26-29,2.12,180-184cm
+P01011,Ibrahim Sadiq,32,Iraqi,Iraq,23,Forward,175,73,Right,Bunyodkor,11418648,1,0,183,0,7.1,30-33,11.42,170-179cm
+P01003,Ibrahim Taher,31,Iraqi,Iraq,15,Midfielder,185,78,Left,Al-Nassr,3655581,0,0,229,0,6.1,30-33,3.66,185-189cm
+P00996,Amir Younis,28,Iraqi,Iraq,8,Defender,177,73,Right,Pohang Steelers,2038987,0,0,294,0,0.0,26-29,2.04,170-179cm
+P01012,Ali Hussein,24,Iraqi,Iraq,24,Forward,171,69,Right,Yokohama F. Marinos,3080894,0,0,129,0,0.0,22-25,3.08,170-179cm
+P01004,Ali Al-Timimi,24,Iraqi,Iraq,16,Midfielder,187,80,Right,Erbil SC,5736751,2,0,423,0,0.0,22-25,5.74,185-189cm
+P01000,Mustafa Natiq,29,Iraqi,Iraq,12,Defender,184,75,Left,Esteghlal,9993730,0,0,108,0,0.0,26-29,9.99,180-184cm
+P00998,Hussein Ibrahim,29,Iraqi,Iraq,10,Defender,190,78,Left,Jeonbuk Hyundai,26452992,0,0,319,0,0.0,26-29,26.45,190cm+
+P01006,Safaa Al-Khafaji,20,Iraqi,Iraq,18,Midfielder,176,72,Right,Bunyodkor,18303109,0,0,35,0,0.0,Under 21,18.3,170-179cm
+P01014,Safaa Mhawi,26,Iraqi,Iraq,26,Forward,184,75,Left,Esteghlal,11619579,1,1,212,0,0.0,26-29,11.62,180-184cm
+P01009,Mohannad Majeed,18,Iraqi,Iraq,21,Forward,187,75,Right,Al-Ahli,71687038,0,0,157,0,0.0,Under 21,71.69,185-189cm
+P00989,Mohannad Hussein,27,Iraqi,Iraq,1,Goalkeeper,187,73,Right,Ulsan HD,39256189,0,0,92,0,0.0,26-29,39.26,185-189cm
+P00991,Ibrahim Mhawi,30,Iraqi,Iraq,3,Goalkeeper,190,81,Right,Kawasaki Frontale,47033556,0,0,331,0,0.0,30-33,47.03,190cm+
+P01068,Samuel Iwobi,28,Nigerian,Nigeria,2,Goalkeeper,194,83,Left,Gor Mahia,4031553,0,0,151,0,5.7,26-29,4.03,190cm+
+P01077,Ademola Dessers,27,Nigerian,Nigeria,11,Defender,180,71,Left,Orlando Pirates,19607318,1,1,476,0,7.0,26-29,19.61,180-184cm
+P01092,Calvin Okafor,29,Nigerian,Nigeria,26,Forward,185,74,Left,Zamalek,3974269,3,1,542,0,5.7,26-29,3.97,185-189cm
+P01088,Samuel Ejuke,29,Nigerian,Nigeria,22,Forward,183,76,Right,TP Mazembe,4469531,4,0,440,0,5.6,26-29,4.47,180-184cm
+P01076,Moses Nwabili,23,Nigerian,Nigeria,10,Defender,184,74,Left,Mamelodi Sundowns,13284346,1,0,414,2,6.7,22-25,13.28,180-184cm
+P01087,Victor Ajayi,23,Nigerian,Nigeria,21,Forward,181,75,Right,Raja Casablanca,5257395,2,0,243,0,7.0,22-25,5.26,180-184cm
+P01089,Wilfred Agbadou,26,Nigerian,Nigeria,23,Forward,179,72,Right,Al Ahly,26979878,4,0,395,0,6.3,26-29,26.98,170-179cm
+P01071,Samuel Simon,29,Nigerian,Nigeria,5,Defender,183,76,Left,JS Kabylie,7541969,0,0,304,0,6.7,26-29,7.54,180-184cm
+P01080,Samuel Uzoho,19,Nigerian,Nigeria,14,Midfielder,181,74,Right,Orlando Pirates,27321405,1,0,161,0,7.8,Under 21,27.32,180-184cm
+P01081,Wilfred Iheanacho,25,Nigerian,Nigeria,15,Midfielder,170,67,Right,MC Alger,67565642,1,1,474,0,5.5,22-25,67.57,170-179cm
+P01085,Moses Agbadou,34,Nigerian,Nigeria,19,Midfielder,181,78,Left,Wydad Casablanca,2291413,0,0,220,0,7.0,34+,2.29,180-184cm
+P01078,Terem Bassey,27,Nigerian,Nigeria,12,Defender,187,71,Right,Wydad Casablanca,30732121,0,0,139,0,7.3,26-29,30.73,185-189cm
+P01091,Joe Iwobi,24,Nigerian,Nigeria,25,Forward,180,76,Left,Al-Masry,5745311,2,0,290,0,4.0,22-25,5.75,180-184cm
+P01083,Joe Ajayi,21,Nigerian,Nigeria,17,Midfielder,175,75,Right,Al-Masry,4298185,0,0,125,0,7.2,Under 21,4.3,170-179cm
+P01090,Alex Chukwueze,23,Nigerian,Nigeria,24,Forward,168,67,Left,Gor Mahia,30840644,2,0,191,1,6.8,22-25,30.84,< 170cm
+P01086,Ademola Chukwueze,24,Nigerian,Nigeria,20,Midfielder,170,71,Right,Club Africain,14312208,1,2,190,0,0.0,22-25,14.31,170-179cm
+P01074,Joe Aina,29,Nigerian,Nigeria,8,Defender,191,76,Right,Al-Masry,9885072,0,0,349,0,0.0,26-29,9.89,190cm+
+P01070,Victor Aribo,21,Nigerian,Nigeria,4,Defender,185,79,Left,MC Alger,2948449,0,0,122,0,0.0,Under 21,2.95,185-189cm
+P01079,Victor Ola-Aina,18,Nigerian,Nigeria,13,Midfielder,180,74,Right,ES Tunis,21422249,1,2,346,0,0.0,Under 21,21.42,180-184cm
+P01075,Calvin Sanusi,21,Nigerian,Nigeria,9,Defender,178,72,Left,MC Alger,32150410,0,0,137,0,0.0,Under 21,32.15,170-179cm
+P01073,Alex Ekong,30,Nigerian,Nigeria,7,Defender,190,77,Right,MC Alger,3837321,0,1,364,0,0.0,30-33,3.84,190cm+
+P01072,Wilfred Moffi,28,Nigerian,Nigeria,6,Defender,175,72,Right,Kaizer Chiefs,13564091,0,0,139,0,0.0,26-29,13.56,170-179cm
+P01082,Alex Awoniyi,19,Nigerian,Nigeria,16,Midfielder,176,75,Right,Gor Mahia,2832650,0,0,139,0,0.0,Under 21,2.83,170-179cm
+P01084,Calvin Ejuke,20,Nigerian,Nigeria,18,Midfielder,186,77,Left,MC Alger,17419548,1,2,148,0,0.0,Under 21,17.42,185-189cm
+P01067,Victor Chukwueze,31,Nigerian,Nigeria,1,Goalkeeper,181,73,Right,Raja Casablanca,35161251,0,0,148,0,0.0,30-33,35.16,180-184cm
+P01069,Wilfred Okafor,22,Nigerian,Nigeria,3,Goalkeeper,187,77,Right,Club Africain,1831229,0,0,277,0,0.0,22-25,1.83,185-189cm
+P00781,Anibal Rodriguez,27,Panamanian,Panama,1,Goalkeeper,191,79,Right,Cruz Azul,15427962,0,0,372,0,7.0,26-29,15.43,190cm+
+P00803,Michael Brown,20,Panamanian,Panama,23,Forward,179,77,Right,Club America,17240790,0,2,149,0,7.2,Under 21,17.24,170-179cm
+P00796,Eric Ortiz,24,Panamanian,Panama,16,Midfielder,180,71,Right,Inter Miami,2420957,0,0,109,0,6.2,22-25,2.42,180-184cm
+P00787,Eric Aguilar,24,Panamanian,Panama,7,Defender,186,70,Right,LAFC,10730789,0,0,217,0,6.3,22-25,10.73,185-189cm
+P00785,Jose Omar,23,Panamanian,Panama,5,Defender,176,74,Right,Inter Miami,66809584,0,0,184,0,6.7,22-25,66.81,170-179cm
+P00802,Jose Torres,34,Panamanian,Panama,22,Forward,184,80,Right,Cruz Azul,22783760,3,1,466,1,8.0,34+,22.78,180-184cm
+P00800,Cesar Rodriguez,32,Panamanian,Panama,20,Midfielder,180,77,Right,Cruz Azul,81123533,1,3,321,0,6.1,30-33,81.12,180-184cm
+P00788,Abdiel Martinez,23,Panamanian,Panama,8,Defender,186,78,Right,Cruz Azul,73325454,0,0,267,0,5.1,22-25,73.33,185-189cm
+P00790,Harold Valenzuela,26,Panamanian,Panama,10,Defender,180,76,Right,Tauro FC,1502996,0,0,137,0,6.5,26-29,1.5,180-184cm
+P00806,Armando Cooper,27,Panamanian,Panama,26,Forward,170,70,Left,Inter Miami,10194051,2,1,196,0,5.3,26-29,10.19,170-179cm
+P00791,Cesar Rojas,24,Panamanian,Panama,11,Defender,184,77,Right,LAFC,56246131,0,0,426,0,5.9,22-25,56.25,180-184cm
+P00797,Abdiel Sanchez,31,Panamanian,Panama,17,Midfielder,177,72,Right,Club America,14047337,0,3,317,0,6.7,30-33,14.05,170-179cm
+P00789,Armando Cummings,27,Panamanian,Panama,9,Defender,183,75,Right,Vancouver Whitecaps,2646500,0,0,417,0,5.9,26-29,2.65,180-184cm
+P00793,Anibal Perez,28,Panamanian,Panama,13,Midfielder,182,74,Right,New York Red Bulls,65029453,1,1,390,0,7.4,26-29,65.03,180-184cm
+P00798,Armando Torres,23,Panamanian,Panama,18,Midfielder,185,80,Right,Alajuelense,5410952,2,0,254,1,6.7,22-25,5.41,185-189cm
+P00786,Michael Escobar,32,Panamanian,Panama,6,Defender,188,72,Left,Tigres UANL,12972614,0,0,433,0,0.0,30-33,12.97,185-189cm
+P00805,Abdiel Davis,31,Panamanian,Panama,25,Forward,188,79,Left,LA Galaxy,12610482,4,2,292,0,0.0,30-33,12.61,185-189cm
+P00794,Jose Gomez,26,Panamanian,Panama,14,Midfielder,183,79,Left,Tauro FC,27227082,0,0,307,0,0.0,26-29,27.23,180-184cm
+P00795,Michael Gonzalez,28,Panamanian,Panama,15,Midfielder,184,78,Right,Atlanta United,21025701,0,0,211,0,0.0,26-29,21.03,180-184cm
+P00792,Yoel Rodriguez,19,Panamanian,Panama,12,Defender,187,78,Right,Saprissa,7360784,0,0,327,0,0.0,Under 21,7.36,185-189cm
+P00799,Harold Brown,27,Panamanian,Panama,19,Midfielder,184,79,Left,Guadalajara,18011399,0,1,61,0,0.0,26-29,18.01,180-184cm
+P00801,Anibal Sanchez,26,Panamanian,Panama,21,Forward,173,71,Right,Cruz Azul,121153649,2,0,194,0,0.0,26-29,121.15,170-179cm
+P00784,Anibal Barcenas,25,Panamanian,Panama,4,Defender,179,75,Right,Plaza Amador,12635953,0,0,199,0,0.0,22-25,12.64,170-179cm
+P00804,Eric Rodriguez,29,Panamanian,Panama,24,Forward,170,73,Right,LA Galaxy,45114742,1,0,162,0,0.0,26-29,45.11,170-179cm
+P00782,Jose Davis,22,Panamanian,Panama,2,Goalkeeper,190,84,Right,Tauro FC,13218977,0,0,186,0,0.0,22-25,13.22,190cm+
+P00783,Michael Cooper,28,Panamanian,Panama,3,Goalkeeper,193,79,Right,Plaza Amador,24328544,0,0,331,0,0.0,26-29,24.33,190cm+
+P01119,Samuel Choupo-Moting,26,Cameroonian,Cameroon,1,Goalkeeper,189,78,Right,ES Tunis,74850274,0,0,426,0,7.4,26-29,74.85,185-189cm
+P01126,Karl Mbeumo,27,Cameroonian,Cameroon,8,Defender,180,72,Right,Al-Masry,12097116,1,0,509,0,5.8,26-29,12.1,180-184cm
+P01141,Andre Bassogog,26,Cameroonian,Cameroon,23,Forward,179,73,Right,Gor Mahia,54663861,2,1,139,0,6.4,26-29,54.66,170-179cm
+P01131,Samuel Moumi,22,Cameroonian,Cameroon,13,Midfielder,177,77,Right,Al-Hilal Omdurman,3430408,0,0,150,0,5.7,22-25,3.43,170-179cm
+P01137,Jean Bassogog,22,Cameroonian,Cameroon,19,Midfielder,184,72,Right,Kaizer Chiefs,35461236,0,2,392,0,6.7,22-25,35.46,180-184cm
+P01122,Samuel Toko-Ekambi,27,Cameroonian,Cameroon,4,Defender,190,81,Right,Al Ahly,3575619,0,0,499,0,5.1,26-29,3.58,190cm+
+P01138,Moumi Choupo-Moting,30,Cameroonian,Cameroon,20,Midfielder,172,69,Right,JS Kabylie,17926924,0,2,117,0,6.2,30-33,17.93,170-179cm
+P01143,Karl Aboubakar,19,Cameroonian,Cameroon,25,Forward,177,75,Left,ASEC Mimosas,65761438,1,0,243,0,7.2,Under 21,65.76,170-179cm
+P01140,Eric Mba,30,Cameroonian,Cameroon,22,Forward,180,77,Right,Zamalek,75848303,2,0,178,1,7.0,30-33,75.85,180-184cm
+P01136,Nicolas Mba,24,Cameroonian,Cameroon,18,Midfielder,172,70,Right,TP Mazembe,8099666,0,1,149,0,6.1,22-25,8.1,170-179cm
+P01134,Vincent Lea,21,Cameroonian,Cameroon,16,Midfielder,177,71,Right,Al-Masry,15147546,2,2,340,0,5.9,Under 21,15.15,170-179cm
+P01130,Martin Njie,24,Cameroonian,Cameroon,12,Defender,180,76,Right,Wydad Casablanca,5255451,0,0,308,0,6.9,22-25,5.26,180-184cm
+P01133,Andre Kunde,24,Cameroonian,Cameroon,15,Midfielder,175,73,Right,JS Kabylie,52423431,1,2,259,0,6.9,22-25,52.42,170-179cm
+P01127,Nicolas Siani,31,Cameroonian,Cameroon,9,Defender,188,80,Left,Kaizer Chiefs,2163073,0,0,108,0,6.8,30-33,2.16,185-189cm
+P01129,Moumi Hongla,23,Cameroonian,Cameroon,11,Defender,179,73,Right,Orlando Pirates,3230524,0,1,120,0,5.1,22-25,3.23,170-179cm
+P01124,Andre Nkoulou,29,Cameroonian,Cameroon,6,Defender,180,74,Right,Wydad Casablanca,5318816,0,0,212,0,6.5,26-29,5.32,180-184cm
+P01139,Samuel Olinga,28,Cameroonian,Cameroon,21,Forward,185,74,Left,Orlando Pirates,29952234,2,1,150,0,0.0,26-29,29.95,185-189cm
+P01132,Eric Ndip,30,Cameroonian,Cameroon,14,Midfielder,172,68,Right,Al-Masry,17987721,0,1,51,0,0.0,30-33,17.99,170-179cm
+P01142,Vincent Choupo-Moting,25,Cameroonian,Cameroon,24,Forward,190,78,Right,TP Mazembe,74339222,1,1,412,0,0.0,22-25,74.34,190cm+
+P01135,Karl Olinga,22,Cameroonian,Cameroon,17,Midfielder,176,78,Right,Al-Hilal Omdurman,17678395,0,0,123,0,0.0,22-25,17.68,170-179cm
+P01128,Jean Ondoa,24,Cameroonian,Cameroon,10,Defender,178,74,Right,Orlando Pirates,1435281,0,0,107,0,0.0,22-25,1.44,170-179cm
+P01123,Eric Zambo,31,Cameroonian,Cameroon,5,Defender,188,83,Right,Club Africain,7012823,0,0,420,0,0.0,30-33,7.01,185-189cm
+P01125,Vincent Castelleto,22,Cameroonian,Cameroon,7,Defender,183,71,Right,Al-Hilal Omdurman,8947001,0,0,317,0,0.0,22-25,8.95,180-184cm
+P01144,Nicolas Anguissa,32,Cameroonian,Cameroon,26,Forward,167,66,Left,Gor Mahia,11547644,1,0,136,0,0.0,30-33,11.55,< 170cm
+P01120,Eric Aboubakar,24,Cameroonian,Cameroon,2,Goalkeeper,186,78,Right,MC Alger,843885,0,0,84,0,0.0,22-25,0.84,185-189cm
+P01121,Andre Anguissa,31,Cameroonian,Cameroon,3,Goalkeeper,185,83,Left,Al-Masry,3077649,0,0,233,0,0.0,30-33,3.08,185-189cm
+P00521,Luis Rodriguez,32,Colombian,Colombia,1,Goalkeeper,192,85,Right,Emelec,2318361,0,0,412,0,6.0,30-33,2.32,190cm+
+P00526,Duvan Lerma,28,Colombian,Colombia,6,Defender,177,71,Right,Atletico Nacional,2664505,2,0,466,0,6.3,26-29,2.66,170-179cm
+P00536,Yerry Cantillo,22,Colombian,Colombia,16,Midfielder,186,80,Right,Colo-Colo,9140160,0,2,274,0,5.5,22-25,9.14,185-189cm
+P00524,Luis Sanchez,22,Colombian,Colombia,4,Defender,182,76,Left,Flamengo,3321972,0,0,349,0,6.7,22-25,3.32,180-184cm
+P00541,Luis Villa,32,Colombian,Colombia,21,Forward,182,80,Right,Deportivo Cali,3578151,4,0,322,0,6.1,30-33,3.58,180-184cm
+P00529,Juan Quintero,30,Colombian,Colombia,9,Defender,187,81,Right,River Plate,2339600,1,1,291,0,6.3,30-33,2.34,185-189cm
+P00531,Jefferson Chara,26,Colombian,Colombia,11,Defender,172,74,Right,Universidad de Chile,3417682,0,0,327,0,5.9,26-29,3.42,170-179cm
+P00532,David Lucumi,21,Colombian,Colombia,12,Defender,180,75,Left,Sao Paulo,25815367,0,0,261,0,5.9,Under 21,25.82,180-184cm
+P00534,James Morelos,23,Colombian,Colombia,14,Midfielder,177,78,Left,Sao Paulo,11530262,0,0,230,0,7.3,22-25,11.53,170-179cm
+P00535,Duvan Tesillo,18,Colombian,Colombia,15,Midfielder,177,68,Right,River Plate,4396056,0,1,372,0,6.1,Under 21,4.4,170-179cm
+P00540,Jefferson Rodriguez,23,Colombian,Colombia,20,Midfielder,171,76,Right,Sao Paulo,25861649,1,0,279,0,6.4,22-25,25.86,170-179cm
+P00525,James Ospina,23,Colombian,Colombia,5,Defender,187,81,Right,Independiente,4706821,0,0,81,0,6.0,22-25,4.71,185-189cm
+P00539,Radamel Rios,30,Colombian,Colombia,19,Midfielder,190,81,Left,River Plate,21193087,0,1,307,0,7.9,30-33,21.19,190cm+
+P00546,Juan Cuadrado,23,Colombian,Colombia,26,Forward,190,78,Left,Atletico Nacional,19672993,1,0,197,0,6.7,22-25,19.67,190cm+
+P00530,Radamel Cuesta,29,Colombian,Colombia,10,Defender,178,78,Right,River Plate,28569010,0,0,84,0,0.0,26-29,28.57,170-179cm
+P00527,Yerry Barrios,22,Colombian,Colombia,7,Defender,193,77,Right,Universidad de Chile,32981186,0,0,287,0,0.0,22-25,32.98,190cm+
+P00542,James Munoz,17,Colombian,Colombia,22,Forward,183,75,Left,Santos,5550991,0,1,230,0,0.0,Under 21,5.55,180-184cm
+P00545,Davinson Mina,22,Colombian,Colombia,25,Forward,178,74,Left,River Plate,84963432,0,0,31,0,0.0,22-25,84.96,170-179cm
+P00543,Duvan Rios,24,Colombian,Colombia,23,Forward,188,80,Right,Emelec,16808320,4,1,389,0,0.0,22-25,16.81,185-189cm
+P00544,Yerry Rodriguez,25,Colombian,Colombia,24,Forward,181,75,Right,Universidad de Chile,4686013,3,0,276,0,0.0,22-25,4.69,180-184cm
+P00533,Luis Sinisterra,31,Colombian,Colombia,13,Midfielder,180,80,Left,Racing Club,2903455,0,1,130,0,0.0,30-33,2.9,180-184cm
+P00538,Juan Munoz,24,Colombian,Colombia,18,Midfielder,181,75,Right,Independiente,3059605,1,0,95,0,0.0,22-25,3.06,180-184cm
+P00537,Davinson Villa,24,Colombian,Colombia,17,Midfielder,185,79,Left,Penarol,25956016,0,1,119,0,0.0,22-25,25.96,185-189cm
+P00528,Davinson Borja,28,Colombian,Colombia,8,Defender,190,81,Left,Universidad de Chile,4185079,0,1,203,0,0.0,26-29,4.19,190cm+
+P00523,Duvan Cuadrado,32,Colombian,Colombia,3,Goalkeeper,191,83,Right,Palmeiras,5548705,0,0,314,0,0.0,30-33,5.55,190cm+
+P00522,James Mina,25,Colombian,Colombia,2,Goalkeeper,180,77,Left,Boca Juniors,5746296,0,0,317,0,0.0,22-25,5.75,180-184cm
+P00366,Alexander Lindelof,33,Swedish,Sweden,2,Goalkeeper,182,79,Left,Benfica,1744205,0,0,275,0,6.7,30-33,1.74,180-184cm
+P00368,Dejan Augustinsson,19,Swedish,Sweden,4,Defender,192,83,Right,Borussia Dortmund,3156641,0,0,156,0,5.8,Under 21,3.16,190cm+
+P00386,Alexander Hiljemark,20,Swedish,Sweden,22,Forward,183,75,Right,Liverpool,5666965,3,1,442,0,6.5,Under 21,5.67,180-184cm
+P00380,Viktor Holm,20,Swedish,Sweden,16,Midfielder,172,75,Right,Real Madrid,63921739,0,0,289,0,6.9,Under 21,63.92,170-179cm
+P00383,Mattias Ljungberg,26,Swedish,Sweden,19,Midfielder,175,75,Right,Brondby,6171391,1,3,459,0,5.6,26-29,6.17,170-179cm
+P00381,Robin Wahlqvist,31,Swedish,Sweden,17,Midfielder,165,71,Right,Malmo FF,13435801,0,0,281,0,6.0,30-33,13.44,< 170cm
+P00369,Alexander Ekdal,32,Swedish,Sweden,5,Defender,181,74,Right,Dinamo Zagreb,528822,0,0,426,0,7.2,30-33,0.53,180-184cm
+P00376,Filip Daka,24,Swedish,Sweden,12,Defender,191,85,Right,FC Basel,4894153,2,0,358,0,6.1,22-25,4.89,190cm+
+P00374,Mattias Karlsson,31,Swedish,Sweden,10,Defender,179,71,Left,Osijek,7428194,0,0,103,0,5.7,30-33,7.43,170-179cm
+P00390,Ludwig Olsson,22,Swedish,Sweden,26,Forward,173,73,Right,Dinamo Zagreb,48798366,1,1,482,0,7.7,22-25,48.8,170-179cm
+P00377,Dejan Gustafson,19,Swedish,Sweden,13,Midfielder,179,74,Right,Besiktas,15794088,0,1,261,0,5.5,Under 21,15.79,170-179cm
+P00370,Emil Berg,29,Swedish,Sweden,6,Defender,175,73,Right,Tottenham,10243337,0,1,202,0,6.9,26-29,10.24,170-179cm
+P00375,Karl Kristoffersen,30,Swedish,Sweden,11,Defender,186,76,Left,Midtjylland,6801724,1,1,339,0,6.7,30-33,6.8,185-189cm
+P00385,Dejan Wahlqvist,30,Swedish,Sweden,21,Forward,182,78,Right,Juventus,3535774,0,0,96,0,6.0,30-33,3.54,180-184cm
+P00389,Robin Lindelof,28,Swedish,Sweden,25,Forward,184,78,Left,Dinamo Zagreb,5845796,1,1,325,0,6.3,26-29,5.85,180-184cm
+P00388,Viktor Isak,33,Swedish,Sweden,24,Forward,175,72,Right,Paris Saint-Germain,16588527,2,2,324,0,0.0,30-33,16.59,170-179cm
+P00371,Viktor Krafth,23,Swedish,Sweden,7,Defender,183,79,Right,Paris Saint-Germain,4353169,0,0,95,0,0.0,22-25,4.35,180-184cm
+P00373,Ludwig Elanga,29,Swedish,Sweden,9,Defender,172,70,Right,Atletico Madrid,35972213,0,0,68,0,0.0,26-29,35.97,170-179cm
+P00382,Ludwig Hiljemark,25,Swedish,Sweden,18,Midfielder,181,78,Left,Grasshoppers,3030475,0,0,179,0,0.0,22-25,3.03,180-184cm
+P00372,Robin Björkman,27,Swedish,Sweden,8,Defender,189,77,Right,Legia Warsaw,13038313,0,0,0,0,0.0,26-29,13.04,185-189cm
+P00387,Emil Ljungberg,28,Swedish,Sweden,23,Forward,178,77,Right,Grasshoppers,45572673,1,1,187,0,0.0,26-29,45.57,170-179cm
+P00384,Karl Isak,27,Swedish,Sweden,20,Midfielder,177,76,Right,Barcelona,8289387,0,1,23,0,0.0,26-29,8.29,170-179cm
+P00379,Emil Garcia,24,Swedish,Sweden,15,Midfielder,177,73,Right,Legia Warsaw,24026785,0,1,115,0,0.0,22-25,24.03,170-179cm
+P00378,Alexander Ndicka,24,Swedish,Sweden,14,Midfielder,180,81,Right,Legia Warsaw,23674468,1,1,305,0,0.0,22-25,23.67,180-184cm
+P00365,Dejan Isak,29,Swedish,Sweden,1,Goalkeeper,190,80,Right,AC Milan,13416038,0,0,422,0,0.0,26-29,13.42,190cm+
+P00367,Emil Olsson,29,Swedish,Sweden,3,Goalkeeper,186,76,Left,Marseille,2818786,0,0,209,0,0.0,26-29,2.82,185-189cm
+P00340,Piotr Glik,27,Polish,Poland,2,Goalkeeper,191,73,Right,Bayer Leverkusen,5858673,0,0,303,0,4.6,26-29,5.86,190cm+
+P00359,Robert Skoras,34,Polish,Poland,21,Forward,170,71,Left,Paris Saint-Germain,12927808,1,1,399,0,5.3,34+,12.93,170-179cm
+P00354,Arkadiusz Puchacz,23,Polish,Poland,16,Midfielder,179,78,Left,Roma,8726917,0,2,254,0,5.7,22-25,8.73,170-179cm
+P00342,Robert Krychowiak,27,Polish,Poland,4,Defender,182,83,Right,Malmo FF,7306230,0,0,287,0,6.4,26-29,7.31,180-184cm
+P00346,Grzegorz Piatek,26,Polish,Poland,8,Defender,180,72,Right,Young Boys,3165157,0,0,374,0,5.7,26-29,3.17,180-184cm
+P00349,Jakub Helik,18,Polish,Poland,11,Defender,179,73,Right,Copenhagen,3656412,0,0,357,0,6.3,Under 21,3.66,170-179cm
+P00360,Piotr Urbański,22,Polish,Poland,22,Forward,186,75,Left,Copenhagen,15448669,0,1,435,0,5.7,22-25,15.45,185-189cm
+P00345,Arkadiusz Dawidowicz,31,Polish,Poland,7,Defender,180,75,Left,Porto,8671826,0,1,324,0,7.1,30-33,8.67,180-184cm
+P00363,Grzegorz Glik,20,Polish,Poland,25,Forward,182,79,Right,Porto,14358277,1,0,294,0,6.2,Under 21,14.36,180-184cm
+P00356,Krzysztof Urbański,28,Polish,Poland,18,Midfielder,179,76,Right,FC Basel,10952936,3,3,431,0,5.1,26-29,10.95,170-179cm
+P00362,Arkadiusz Zielinski,27,Polish,Poland,24,Forward,185,79,Right,Sporting CP,7885461,4,0,451,0,6.6,26-29,7.89,185-189cm
+P00353,Jan Rybus,32,Polish,Poland,15,Midfielder,173,70,Left,Club Brugge,2666185,0,0,104,0,5.7,30-33,2.67,170-179cm
+P00347,Krzysztof Grosicki,27,Polish,Poland,9,Defender,191,76,Right,Malmo FF,5761189,0,0,84,0,6.4,26-29,5.76,190cm+
+P00344,Jan Bednarek,29,Polish,Poland,6,Defender,182,79,Left,Benfica,1867106,0,0,377,0,6.3,26-29,1.87,180-184cm
+P00358,Jakub Zielinski,25,Polish,Poland,20,Midfielder,190,81,Right,Arsenal,37809770,1,1,144,1,7.5,22-25,37.81,190cm+
+P00364,Krzysztof Milik,23,Polish,Poland,26,Forward,170,81,Right,Atletico Madrid,8659602,0,0,158,0,5.6,22-25,8.66,170-179cm
+P00343,Piotr Szymanski,20,Polish,Poland,5,Defender,184,72,Right,Midtjylland,6807322,1,0,244,0,0.0,Under 21,6.81,180-184cm
+P00351,Robert Swierczok,31,Polish,Poland,13,Midfielder,185,82,Right,Benfica,17650534,0,0,63,0,0.0,30-33,17.65,185-189cm
+P00355,Grzegorz Skoras,21,Polish,Poland,17,Midfielder,178,74,Right,Ajax,6697432,0,0,132,0,0.0,Under 21,6.7,170-179cm
+P00357,Mateusz Kozlowski,25,Polish,Poland,19,Midfielder,172,73,Right,Bayern Munich,96310144,3,1,417,0,0.0,22-25,96.31,170-179cm
+P00350,Kamil Jozwiak,24,Polish,Poland,12,Defender,183,79,Left,Marseille,9705472,0,0,145,0,0.0,22-25,9.71,180-184cm
+P00361,Jan Kozlowski,25,Polish,Poland,23,Forward,171,68,Right,RB Salzburg,9090097,0,1,107,0,0.0,22-25,9.09,170-179cm
+P00352,Piotr Cash,27,Polish,Poland,14,Midfielder,174,74,Right,RB Leipzig,81075176,0,1,176,0,0.0,26-29,81.08,170-179cm
+P00348,Mateusz Frankowski,31,Polish,Poland,10,Defender,184,78,Left,Feyenoord,10570804,0,0,239,0,0.0,30-33,10.57,180-184cm
+P00339,Robert Zielinski,28,Polish,Poland,1,Goalkeeper,186,81,Right,AC Milan,1713925,0,0,53,0,0.0,26-29,1.71,185-189cm
+P00341,Jan Milik,33,Polish,Poland,3,Goalkeeper,189,81,Right,Copenhagen,1755377,0,0,309,0,0.0,30-33,1.76,185-189cm
+P00755,Leon Antonio,24,Jamaican,Jamaica,1,Goalkeeper,190,77,Right,Monterrey,2650518,0,0,465,0,5.3,22-25,2.65,190cm+
+P00766,Alvas Holness,27,Jamaican,Jamaica,12,Defender,182,77,Left,New York Red Bulls,38859688,1,0,443,0,7.0,26-29,38.86,180-184cm
+P00765,Shamar Gordon,27,Jamaican,Jamaica,11,Defender,178,80,Right,Toronto FC,19568919,0,0,136,0,5.3,26-29,19.57,170-179cm
+P00778,Andre Antonio,25,Jamaican,Jamaica,24,Forward,171,73,Right,CF Montreal,6791595,1,0,255,0,6.7,22-25,6.79,170-179cm
+P00779,Damion Gray,21,Jamaican,Jamaica,25,Forward,186,75,Right,Inter Miami,13429232,2,2,371,0,6.7,Under 21,13.43,185-189cm
+P00773,Adrian Rodrigues,24,Jamaican,Jamaica,19,Midfielder,185,76,Right,LAFC,4759435,0,0,451,0,6.7,22-25,4.76,185-189cm
+P00768,Michail McCarey,26,Jamaican,Jamaica,14,Midfielder,185,76,Right,Plaza Amador,18781161,1,0,165,0,6.1,26-29,18.78,185-189cm
+P00772,Kasey Williams,30,Jamaican,Jamaica,18,Midfielder,176,75,Right,Monterrey,2656619,0,1,260,0,5.9,30-33,2.66,170-179cm
+P00762,Damion Marshall,28,Jamaican,Jamaica,8,Defender,179,75,Right,LA Galaxy,17989095,0,0,217,0,5.9,26-29,17.99,170-179cm
+P00764,Adrian Simpson,29,Jamaican,Jamaica,10,Defender,181,76,Left,New York Red Bulls,5729437,0,0,448,0,7.0,26-29,5.73,180-184cm
+P00771,Damion Bishop,26,Jamaican,Jamaica,17,Midfielder,179,74,Right,Tauro FC,10030773,1,2,370,0,4.5,26-29,10.03,170-179cm
+P00776,Michail Williams,24,Jamaican,Jamaica,22,Forward,178,81,Left,Forge FC,13530722,1,5,403,0,6.8,22-25,13.53,170-179cm
+P00775,Leon Bishop,20,Jamaican,Jamaica,21,Forward,170,78,Left,Vancouver Whitecaps,27670378,3,1,289,0,7.8,Under 21,27.67,170-179cm
+P00763,Kasey Dickinson,26,Jamaican,Jamaica,9,Defender,186,77,Left,Tigres UANL,26129379,0,1,220,0,5.8,26-29,26.13,185-189cm
+P00759,Michail Pinnock,25,Jamaican,Jamaica,5,Defender,184,73,Right,Toronto FC,23832643,0,0,284,0,6.9,22-25,23.83,180-184cm
+P00758,Leon Lowe,21,Jamaican,Jamaica,4,Defender,187,81,Right,Tauro FC,43256708,0,0,257,0,0.0,Under 21,43.26,185-189cm
+P00777,Bobby Rodrigues,26,Jamaican,Jamaica,23,Forward,183,84,Left,Toronto FC,13069824,1,1,212,0,0.0,26-29,13.07,180-184cm
+P00780,Kasey Hector,21,Jamaican,Jamaica,26,Forward,183,71,Right,New York Red Bulls,47747860,2,0,266,0,0.0,Under 21,47.75,180-184cm
+P00767,Leon Grant,27,Jamaican,Jamaica,13,Midfielder,181,77,Right,Club America,8313229,0,1,456,0,0.0,26-29,8.31,180-184cm
+P00774,Shamar Antonio,30,Jamaican,Jamaica,20,Midfielder,182,76,Left,Forge FC,24568771,2,1,405,0,0.0,30-33,24.57,180-184cm
+P00761,Andre Johnson,28,Jamaican,Jamaica,7,Defender,180,72,Left,Plaza Amador,7581510,0,0,89,0,0.0,26-29,7.58,180-184cm
+P00770,Andre Ricketts,23,Jamaican,Jamaica,16,Midfielder,180,81,Right,CF Montreal,41343699,0,0,156,0,0.0,22-25,41.34,180-184cm
+P00769,Bobby Lambert,27,Jamaican,Jamaica,15,Midfielder,186,78,Left,New York Red Bulls,3186778,0,2,363,0,0.0,26-29,3.19,185-189cm
+P00760,Bobby Lawrence,24,Jamaican,Jamaica,6,Defender,180,73,Right,Toronto FC,1792743,0,1,354,0,0.0,22-25,1.79,180-184cm
+P00756,Michail Gray,27,Jamaican,Jamaica,2,Goalkeeper,189,82,Left,Inter Miami,23723229,0,0,103,0,0.0,26-29,23.72,185-189cm
+P00757,Bobby Hector,27,Jamaican,Jamaica,3,Goalkeeper,189,78,Right,Plaza Amador,40466205,0,0,248,0,0.0,26-29,40.47,185-189cm
+P00211,Ivan Kramaric,29,Croatian,Croatia,3,Goalkeeper,188,79,Left,Copenhagen,2779795,0,0,261,0,6.0,26-29,2.78,185-189cm
+P00213,Mateo Pasalic,24,Croatian,Croatia,5,Defender,188,80,Right,Red Star Belgrade,9204134,0,0,180,0,6.6,22-25,9.2,185-189cm
+P00214,Ivan Gvardiol,18,Croatian,Croatia,6,Defender,184,83,Right,Lech Poznan,16864918,0,1,415,0,5.4,Under 21,16.86,180-184cm
+P00218,Andrej Sutalo,26,Croatian,Croatia,10,Defender,178,70,Right,Arsenal,4072876,1,0,262,0,6.1,26-29,4.07,170-179cm
+P00233,Josko Brozovic,21,Croatian,Croatia,25,Forward,168,74,Right,Manchester City,6592729,5,2,362,1,5.6,Under 21,6.59,< 170cm
+P00227,Andrej Bajkovic,24,Croatian,Croatia,19,Midfielder,181,79,Right,Dinamo Zagreb,52215871,0,0,158,0,5.5,22-25,52.22,180-184cm
+P00224,Marcelo Petkovic,25,Croatian,Croatia,16,Midfielder,173,73,Right,RB Salzburg,29721743,1,1,175,0,5.8,22-25,29.72,170-179cm
+P00232,Marcelo Kovacic,22,Croatian,Croatia,24,Forward,186,75,Left,Borussia Dortmund,3603664,2,0,220,1,5.2,22-25,3.6,185-189cm
+P00225,Josko Musah,29,Croatian,Croatia,17,Midfielder,176,70,Right,Young Boys,6461488,0,1,310,0,4.6,26-29,6.46,170-179cm
+P00220,Ante Budimir,27,Croatian,Croatia,12,Defender,182,72,Right,Copenhagen,27467875,0,0,248,0,7.0,26-29,27.47,180-184cm
+P00216,Josko Bradaric,29,Croatian,Croatia,8,Defender,184,75,Right,FC Basel,111698546,0,0,384,0,6.2,26-29,111.7,180-184cm
+P00217,Dominik Juranovic,32,Croatian,Croatia,9,Defender,186,78,Right,Anderlecht,6227584,0,0,322,0,6.7,30-33,6.23,185-189cm
+P00222,Mateo Stanisic,19,Croatian,Croatia,14,Midfielder,183,78,Right,Red Star Belgrade,47105569,0,4,476,0,7.2,Under 21,47.11,180-184cm
+P00228,Mario Kovacic,27,Croatian,Croatia,20,Midfielder,180,79,Right,Dinamo Zagreb,8564613,0,1,355,0,5.5,26-29,8.56,180-184cm
+P00234,Dominik Kramaric,29,Croatian,Croatia,26,Forward,174,68,Right,Midtjylland,190657094,1,0,329,0,8.1,26-29,190.66,170-179cm
+P00215,Marcelo Lovren,29,Croatian,Croatia,7,Defender,186,76,Right,Barcelona,2665615,0,0,224,0,0.0,26-29,2.67,185-189cm
+P00212,Luka Vlasic,25,Croatian,Croatia,4,Defender,181,72,Right,Bayer Leverkusen,13905350,0,1,372,0,0.0,22-25,13.91,180-184cm
+P00221,Luka Barisic,26,Croatian,Croatia,13,Midfielder,177,72,Right,Grasshoppers,12894686,0,0,55,0,0.0,26-29,12.89,170-179cm
+P00229,Luka Musah,25,Croatian,Croatia,21,Forward,179,76,Right,RB Leipzig,23212847,0,2,247,0,0.0,22-25,23.21,170-179cm
+P00230,Mateo Kljulanovic,31,Croatian,Croatia,22,Forward,188,79,Right,Young Boys,4802810,0,0,177,0,0.0,30-33,4.8,185-189cm
+P00231,Ivan Bajkovic,23,Croatian,Croatia,23,Forward,178,78,Right,Inter Milan,9333358,4,0,343,0,0.0,22-25,9.33,170-179cm
+P00219,Mario Ivanusec,19,Croatian,Croatia,11,Defender,180,66,Right,Bayern Munich,3473792,1,0,254,0,0.0,Under 21,3.47,180-184cm
+P00223,Ivan Erlic,20,Croatian,Croatia,15,Midfielder,177,70,Left,Red Star Belgrade,2030836,1,2,296,0,0.0,Under 21,2.03,170-179cm
+P00226,Dominik Kljulanovic,26,Croatian,Croatia,18,Midfielder,174,76,Right,Benfica,13856929,1,0,178,0,0.0,26-29,13.86,170-179cm
+P00210,Mateo Brozovic,20,Croatian,Croatia,2,Goalkeeper,188,76,Right,Roma,74193816,0,0,177,0,0.0,Under 21,74.19,185-189cm
+P00209,Luka Kovacic,34,Croatian,Croatia,1,Goalkeeper,192,79,Right,Juventus,1103256,0,0,219,0,0.0,34+,1.1,190cm+
+P00417,Andriy Zinchenko,24,Ukrainian,Ukraine,1,Goalkeeper,190,77,Right,Club Brugge,3408608,0,0,500,0,6.2,22-25,3.41,190cm+
+P00438,Oleksandr Bondarenko,18,Ukrainian,Ukraine,22,Forward,182,76,Left,Ajax,17399028,5,1,332,0,6.2,Under 21,17.4,180-184cm
+P00426,Yevhen Yaremchuk,27,Ukrainian,Ukraine,10,Defender,181,80,Right,RB Salzburg,1325273,0,0,310,0,7.1,26-29,1.33,180-184cm
+P00441,Artem Tsygankov,26,Ukrainian,Ukraine,25,Forward,185,78,Left,Malmo FF,6072139,2,0,240,0,5.7,26-29,6.07,185-189cm
+P00440,Viktor Zinchenko,21,Ukrainian,Ukraine,24,Forward,185,77,Right,Atletico Madrid,4020522,2,2,440,0,6.2,Under 21,4.02,185-189cm
+P00428,Oleksiy Sobol,27,Ukrainian,Ukraine,12,Defender,185,82,Left,Red Star Belgrade,6835064,0,1,304,0,5.9,26-29,6.84,185-189cm
+P00442,Ruslan Sudakov,26,Ukrainian,Ukraine,26,Forward,172,75,Right,Copenhagen,6627388,3,0,388,0,6.5,26-29,6.63,170-179cm
+P00435,Yevhen Kryvtsov,24,Ukrainian,Ukraine,19,Midfielder,181,74,Right,Bayern Munich,82721909,2,1,465,0,6.2,22-25,82.72,180-184cm
+P00420,Andriy Dovbyk,31,Ukrainian,Ukraine,4,Defender,188,82,Right,AIK,3806096,0,0,296,0,5.7,30-33,3.81,185-189cm
+P00423,Viktor Karavaev,24,Ukrainian,Ukraine,7,Defender,185,81,Right,Dinamo Zagreb,23458810,0,0,362,0,5.6,22-25,23.46,185-189cm
+P00434,Ruslan Bondarenko,28,Ukrainian,Ukraine,18,Midfielder,183,75,Right,PSV Eindhoven,11638963,0,1,254,0,6.7,26-29,11.64,180-184cm
+P00421,Oleksandr Shaparenko,26,Ukrainian,Ukraine,5,Defender,191,81,Left,Atletico Madrid,10340840,0,0,84,0,6.8,26-29,10.34,190cm+
+P00429,Andriy Bushchan,22,Ukrainian,Ukraine,13,Midfielder,184,82,Right,Rapid Vienna,10807720,1,5,228,0,5.5,22-25,10.81,180-184cm
+P00439,Mykhailo Kryvtsov,18,Ukrainian,Ukraine,23,Forward,182,72,Right,Manchester United,8479911,1,0,379,0,6.7,Under 21,8.48,180-184cm
+P00427,Dmytro Kovalenko,29,Ukrainian,Ukraine,11,Defender,179,79,Right,Bayern Munich,2306483,1,1,213,0,5.2,26-29,2.31,170-179cm
+P00432,Viktor Stepanenko,31,Ukrainian,Ukraine,16,Midfielder,182,76,Left,Ajax,6975724,0,0,135,0,5.2,30-33,6.98,180-184cm
+P00437,Andriy Bolbat,27,Ukrainian,Ukraine,21,Forward,169,73,Left,Galatasaray,9508104,2,1,143,0,0.0,26-29,9.51,< 170cm
+P00436,Dmytro Zinchenko,26,Ukrainian,Ukraine,20,Midfielder,171,70,Right,AC Milan,33936030,0,4,351,0,0.0,26-29,33.94,170-179cm
+P00422,Mykhailo Zabarnyi,34,Ukrainian,Ukraine,6,Defender,178,70,Right,Tottenham,57440247,0,0,147,0,0.0,34+,57.44,170-179cm
+P00424,Artem Lunin,22,Ukrainian,Ukraine,8,Defender,180,71,Right,Paris Saint-Germain,1917150,1,0,298,0,0.0,22-25,1.92,180-184cm
+P00430,Oleksandr Sydorchuk,22,Ukrainian,Ukraine,14,Midfielder,175,76,Right,Tottenham,13869319,1,0,314,0,0.0,22-25,13.87,170-179cm
+P00431,Mykhailo Besedin,21,Ukrainian,Ukraine,15,Midfielder,180,70,Left,Partizan,1772808,2,2,298,0,0.0,Under 21,1.77,180-184cm
+P00433,Artem Bolbat,27,Ukrainian,Ukraine,17,Midfielder,172,74,Left,Paris Saint-Germain,2699796,0,1,271,0,0.0,26-29,2.7,170-179cm
+P00425,Ruslan Makarenko,30,Ukrainian,Ukraine,9,Defender,190,81,Right,Sporting CP,6794162,1,0,294,0,0.0,30-33,6.79,190cm+
+P00419,Mykhailo Sudakov,39,Ukrainian,Ukraine,3,Goalkeeper,185,82,Right,Anderlecht,82306689,0,0,257,0,0.0,34+,82.31,185-189cm
+P00418,Oleksandr Tsygankov,27,Ukrainian,Ukraine,2,Goalkeeper,184,76,Right,Real Madrid,3277200,0,0,322,0,0.0,26-29,3.28,180-184cm
+P00963,Eldor Rashidov,26,Uzbek,Uzbekistan,1,Goalkeeper,192,77,Left,Al-Hilal,15152057,0,0,270,0,6.6,26-29,15.15,190cm+
+P00970,Dostonbek Abdurakhmanov,32,Uzbek,Uzbekistan,8,Defender,185,77,Right,Esteghlal,10411003,0,0,191,0,6.3,30-33,10.41,185-189cm
+P00967,Sardor Zakirov,22,Uzbek,Uzbekistan,5,Defender,175,69,Right,Pakhtakor,3231483,0,1,206,0,6.9,22-25,3.23,170-179cm
+P00984,Sardor Nematov,28,Uzbek,Uzbekistan,22,Forward,179,69,Right,Kawasaki Frontale,19914626,4,2,558,0,5.8,26-29,19.91,170-179cm
+P00976,Sardor Holmatov,22,Uzbek,Uzbekistan,14,Midfielder,176,73,Right,Erbil SC,22796965,0,0,201,0,5.8,22-25,22.8,170-179cm
+P00969,Jaloliddin Tursunov,25,Uzbek,Uzbekistan,7,Defender,194,79,Right,Bunyodkor,34382763,0,0,369,0,6.3,22-25,34.38,190cm+
+P00986,Jaloliddin Rashidov,31,Uzbek,Uzbekistan,24,Forward,183,81,Right,Al-Ittihad,63199784,1,1,325,0,6.8,30-33,63.2,180-184cm
+P00978,Jaloliddin Sobirov,22,Uzbek,Uzbekistan,16,Midfielder,177,72,Right,Pakhtakor,41807913,0,1,480,0,7.2,22-25,41.81,170-179cm
+P00981,Azizbek Sattorov,30,Uzbek,Uzbekistan,19,Midfielder,182,80,Left,Esteghlal,17342406,1,2,195,0,7.1,30-33,17.34,180-184cm
+P00987,Dostonbek Kobilov,26,Uzbek,Uzbekistan,25,Forward,181,81,Right,Erbil SC,4081032,3,1,292,0,6.8,26-29,4.08,180-184cm
+P00971,Husniddin Umarov,24,Uzbek,Uzbekistan,9,Defender,187,77,Left,Pakhtakor,13636084,0,1,309,0,5.6,22-25,13.64,185-189cm
+P00988,Husniddin Nasrullaev,33,Uzbek,Uzbekistan,26,Forward,182,74,Right,Western Sydney Wanderers,10444601,1,1,300,0,6.2,30-33,10.44,180-184cm
+P00980,Husniddin Nematov,23,Uzbek,Uzbekistan,18,Midfielder,169,68,Right,Al-Ahli,11610416,0,0,276,0,5.8,22-25,11.61,< 170cm
+P00968,Otabek Yoldoshev,20,Uzbek,Uzbekistan,6,Defender,182,76,Right,Melbourne City,16247150,0,2,407,0,6.9,Under 21,16.25,180-184cm
+P00972,Azizbek Yusupov,24,Uzbek,Uzbekistan,10,Defender,175,80,Right,Western Sydney Wanderers,3600924,0,0,264,0,5.9,22-25,3.6,170-179cm
+P00977,Otabek Karimov,23,Uzbek,Uzbekistan,15,Midfielder,180,73,Right,Esteghlal,9505167,0,0,87,0,6.1,22-25,9.51,180-184cm
+P00983,Eldor Kenjayev,30,Uzbek,Uzbekistan,21,Forward,171,70,Left,Bunyodkor,32391095,3,1,218,0,0.0,30-33,32.39,170-179cm
+P00975,Eldor Miralimov,23,Uzbek,Uzbekistan,13,Midfielder,184,78,Left,Yokohama F. Marinos,52866669,1,1,468,0,0.0,22-25,52.87,180-184cm
+P00966,Eldor Hamrobekov,25,Uzbek,Uzbekistan,4,Defender,182,75,Right,Al-Shorta,3268779,1,1,385,0,0.0,22-25,3.27,180-184cm
+P00985,Otabek Sattorov,35,Uzbek,Uzbekistan,23,Forward,182,73,Left,Persepolis,6863884,3,0,328,0,0.0,34+,6.86,180-184cm
+P00974,Jasurbek Alijanov,27,Uzbek,Uzbekistan,12,Defender,184,73,Right,Kawasaki Frontale,8835044,0,0,269,0,0.0,26-29,8.84,180-184cm
+P00979,Dostonbek Kenjayev,24,Uzbek,Uzbekistan,17,Midfielder,179,78,Right,Urawa Red Diamonds,2354129,1,1,313,0,0.0,22-25,2.35,170-179cm
+P00973,Bobir Eshmurodov,34,Uzbek,Uzbekistan,11,Defender,185,82,Right,Al-Hilal,9028015,0,0,273,0,0.0,34+,9.03,185-189cm
+P00982,Bobir Rashidov,24,Uzbek,Uzbekistan,20,Midfielder,189,78,Right,Ulsan HD,5280961,1,1,433,0,0.0,22-25,5.28,185-189cm
+P00964,Sardor Kobilov,33,Uzbek,Uzbekistan,2,Goalkeeper,191,77,Left,Al-Ittihad,1343280,0,0,362,0,0.0,30-33,1.34,190cm+
+P00965,Otabek Nasrullaev,32,Uzbek,Uzbekistan,3,Goalkeeper,195,83,Right,Yokohama F. Marinos,15572962,0,0,388,0,0.0,30-33,15.57,190cm+
+P00600,Moises Mena,32,Ecuadorian,Ecuador,2,Goalkeeper,185,80,Right,Racing Club,2372868,0,0,335,0,5.8,30-33,2.37,185-189cm
+P00622,Angel Caicedo,33,Ecuadorian,Ecuador,24,Forward,183,77,Left,Santos,9796848,6,0,532,0,6.3,30-33,9.8,180-184cm
+P00607,Sebastian Angulo,28,Ecuadorian,Ecuador,9,Defender,184,74,Right,Emelec,27397336,0,0,221,0,6.1,26-29,27.4,180-184cm
+P00609,Felix Rodriguez,23,Ecuadorian,Ecuador,11,Defender,188,76,Right,LDU Quito,13324465,1,0,360,0,6.8,22-25,13.32,185-189cm
+P00618,Felix Caicedo,28,Ecuadorian,Ecuador,20,Midfielder,183,73,Right,River Plate,18506943,0,4,196,0,7.5,26-29,18.51,180-184cm
+P00605,Angel Plata,30,Ecuadorian,Ecuador,7,Defender,175,73,Left,Nacional,12127028,0,0,207,0,6.5,30-33,12.13,170-179cm
+P00610,Jackson Canga,27,Ecuadorian,Ecuador,12,Defender,194,82,Right,Atletico Nacional,11867067,0,1,385,0,7.3,26-29,11.87,190cm+
+P00612,Moises Minda,27,Ecuadorian,Ecuador,14,Midfielder,178,75,Right,Sao Paulo,2861183,1,2,196,0,6.2,26-29,2.86,170-179cm
+P00614,Angel Intriago,25,Ecuadorian,Ecuador,16,Midfielder,177,71,Right,Universidad de Chile,2782419,0,0,159,0,6.7,22-25,2.78,170-179cm
+P00606,Gonzalo Ramirez,23,Ecuadorian,Ecuador,8,Defender,197,84,Right,Palmeiras,50755642,0,1,248,0,7.0,22-25,50.76,190cm+
+P00602,Enner Hincapie,24,Ecuadorian,Ecuador,4,Defender,183,76,Right,Palmeiras,18320744,0,0,413,0,5.9,22-25,18.32,180-184cm
+P00623,Gonzalo Mena,24,Ecuadorian,Ecuador,25,Forward,169,71,Right,Deportivo Cali,6679419,0,1,271,0,6.1,22-25,6.68,< 170cm
+P00611,Enner Ibarra,29,Ecuadorian,Ecuador,13,Midfielder,175,72,Left,Universidad de Chile,7904747,0,0,142,0,5.8,26-29,7.9,170-179cm
+P00604,Pervis Gruezo,28,Ecuadorian,Ecuador,6,Defender,188,77,Right,Santos,2132342,0,0,96,0,5.5,26-29,2.13,185-189cm
+P00624,Sebastian Preciado,22,Ecuadorian,Ecuador,26,Forward,187,77,Right,Emelec,7834863,2,0,313,0,6.1,22-25,7.83,185-189cm
+P00603,Moises Torres,30,Ecuadorian,Ecuador,5,Defender,192,75,Left,Sao Paulo,12280463,2,1,173,0,0.0,30-33,12.28,190cm+
+P00608,Diego Pacho,30,Ecuadorian,Ecuador,10,Defender,189,81,Left,Nacional,19904950,0,0,205,0,0.0,30-33,19.9,185-189cm
+P00619,Enner Zapata,23,Ecuadorian,Ecuador,21,Forward,175,76,Left,Gremio,10194346,1,0,71,0,0.0,22-25,10.19,170-179cm
+P00613,Pervis Palacios,27,Ecuadorian,Ecuador,15,Midfielder,178,76,Right,Flamengo,22315224,0,0,120,0,0.0,26-29,22.32,170-179cm
+P00616,Sebastian Pellerano,32,Ecuadorian,Ecuador,18,Midfielder,179,73,Right,Universidad de Chile,25621571,0,3,257,0,0.0,30-33,25.62,170-179cm
+P00615,Gonzalo Zapata,22,Ecuadorian,Ecuador,17,Midfielder,183,76,Right,Nacional,2622278,0,0,317,0,0.0,22-25,2.62,180-184cm
+P00621,Pervis Molina,24,Ecuadorian,Ecuador,23,Forward,177,75,Left,Boca Juniors,9231927,0,0,89,0,0.0,22-25,9.23,170-179cm
+P00620,Moises Pellerano,24,Ecuadorian,Ecuador,22,Forward,180,75,Left,Sao Paulo,54777171,2,0,376,0,0.0,22-25,54.78,180-184cm
+P00617,Diego Molina,24,Ecuadorian,Ecuador,19,Midfielder,186,83,Right,LDU Quito,7288152,0,2,453,0,0.0,22-25,7.29,185-189cm
+P00601,Pervis Preciado,30,Ecuadorian,Ecuador,3,Goalkeeper,190,75,Right,Palmeiras,5179337,0,0,414,0,0.0,30-33,5.18,190cm+
+P00599,Enner Caicedo,30,Ecuadorian,Ecuador,1,Goalkeeper,185,74,Right,Penarol,5481490,0,0,303,0,0.0,30-33,5.48,185-189cm
+P00079,Harry Bellingham,33,English,England,1,Goalkeeper,190,80,Right,Chelsea,16141143,0,0,241,0,6.1,30-33,16.14,190cm+
+P00084,Phil Walker,30,English,England,6,Defender,184,82,Left,Barcelona,2890294,1,0,504,0,5.2,30-33,2.89,180-184cm
+P00082,Harry Rice,18,English,England,4,Defender,183,75,Right,Osijek,6394802,1,1,190,0,7.0,Under 21,6.39,180-184cm
+P00095,Declan Watkins,32,English,England,17,Midfielder,178,77,Left,Grasshoppers,8284492,0,2,119,1,5.6,30-33,8.28,170-179cm
+P00096,Marcus Chilwell,32,English,England,18,Midfielder,181,74,Left,FC Basel,121097496,0,2,378,0,7.8,30-33,121.1,180-184cm
+P00087,Marcus Mount,30,English,England,9,Defender,175,71,Right,Manchester City,1029642,0,0,151,0,6.2,30-33,1.03,170-179cm
+P00089,John Palmer,32,English,England,11,Defender,186,76,Left,Liverpool,25467909,1,0,263,1,6.8,30-33,25.47,185-189cm
+P00099,Harry Watkins,25,English,England,21,Forward,180,74,Right,Malmo FF,3386537,0,0,124,0,5.3,22-25,3.39,180-184cm
+P00097,Jack White,35,English,England,19,Midfielder,174,82,Right,Paris Saint-Germain,16431011,0,1,264,0,4.9,34+,16.43,170-179cm
+P00100,Jude Chilwell,26,English,England,22,Forward,194,80,Left,Arsenal,51186750,2,1,404,0,7.4,26-29,51.19,190cm+
+P00093,Phil Eze,33,English,England,15,Midfielder,171,68,Right,Rapid Vienna,6694892,1,0,151,0,6.5,30-33,6.69,170-179cm
+P00094,Bukayo Ramsdale,18,English,England,16,Midfielder,186,81,Right,Tottenham,9656375,3,1,369,0,7.3,Under 21,9.66,185-189cm
+P00091,Harry Phillips,24,English,England,13,Midfielder,181,77,Left,Anderlecht,2621838,0,0,475,0,5.7,22-25,2.62,180-184cm
+P00090,Kyle Gallagher,28,English,England,12,Defender,191,79,Left,Manchester United,3175537,0,0,368,0,6.3,26-29,3.18,190cm+
+P00092,Jude Maddison,30,English,England,14,Midfielder,176,67,Right,Partizan,3020416,0,0,185,0,0.0,30-33,3.02,170-179cm
+P00098,John Bellingham,29,English,England,20,Midfielder,185,78,Right,Marseille,12779416,1,1,157,0,0.0,26-29,12.78,185-189cm
+P00085,Bukayo Alexander-Arnold,20,English,England,7,Defender,186,76,Right,Napoli,5320640,0,0,336,0,0.0,Under 21,5.32,185-189cm
+P00102,Bukayo Bellingham,26,English,England,24,Forward,185,72,Right,Bayer Leverkusen,15039578,0,0,10,0,0.0,26-29,15.04,185-189cm
+P00088,Jack Toney,31,English,England,10,Defender,181,78,Left,Liverpool,1705330,0,0,323,0,0.0,30-33,1.71,180-184cm
+P00086,Declan Trippier,27,English,England,8,Defender,192,83,Right,Liverpool,43960854,0,1,361,0,0.0,26-29,43.96,190cm+
+P00103,Declan Saka,27,English,England,25,Forward,186,77,Left,Partizan,11207709,1,0,335,0,0.0,26-29,11.21,185-189cm
+P00104,Marcus Rashford,31,English,England,26,Forward,174,68,Right,Club Brugge,15799908,2,0,395,0,0.0,30-33,15.8,170-179cm
+P00101,Phil White,23,English,England,23,Forward,186,76,Right,Feyenoord,39029914,3,2,226,0,0.0,22-25,39.03,185-189cm
+P00083,Jude Grealish,23,English,England,5,Defender,181,68,Left,FC Basel,42246372,0,0,76,0,0.0,22-25,42.25,180-184cm
+P00080,Jude Saka,33,English,England,2,Goalkeeper,192,78,Right,Copenhagen,2995060,0,0,79,0,0.0,30-33,3.0,190cm+
+P00081,Phil Rashford,34,English,England,3,Goalkeeper,197,78,Left,Copenhagen,1700087,0,0,39,0,0.0,34+,1.7,190cm+
+P00911,Mathew Mooy,25,Australian,Australia,1,Goalkeeper,191,83,Left,Melbourne City,836742,0,0,262,0,5.5,22-25,0.84,190cm+
+P00927,Ajdin Jones,27,Australian,Australia,17,Midfielder,179,79,Left,Yokohama F. Marinos,1579010,0,2,344,0,6.4,26-29,1.58,170-179cm
+P00924,Aaron Metcalfe,26,Australian,Australia,14,Midfielder,185,78,Left,Melbourne City,31173317,0,0,296,0,6.8,26-29,31.17,185-189cm
+P00921,Craig Borges,23,Australian,Australia,11,Defender,182,76,Right,Al-Ahli,3511456,0,1,323,0,6.7,22-25,3.51,180-184cm
+P00914,Mathew Behich,24,Australian,Australia,4,Defender,185,77,Left,Western Sydney Wanderers,130568810,0,0,315,0,7.7,22-25,130.57,185-189cm
+P00932,Aaron Wright,23,Australian,Australia,22,Forward,185,76,Right,Ulsan HD,13009748,3,1,460,0,6.0,22-25,13.01,185-189cm
+P00929,Awer Vukovic,24,Australian,Australia,19,Midfielder,168,73,Right,Al-Sadd,17417040,0,0,228,0,6.3,22-25,17.42,< 170cm
+P00935,Ajdin Souttar,27,Australian,Australia,25,Forward,180,69,Left,Jeonbuk Hyundai,25297087,5,0,339,0,7.0,26-29,25.3,180-184cm
+P00920,Awer Tilio,20,Australian,Australia,10,Defender,182,76,Left,Western Sydney Wanderers,1334870,0,1,269,0,5.8,Under 21,1.33,180-184cm
+P00923,Mathew Boyle,26,Australian,Australia,13,Midfielder,167,73,Right,Al-Hilal,14075716,0,1,243,0,5.2,26-29,14.08,< 170cm
+P00928,Keanu Wright,18,Australian,Australia,18,Midfielder,183,74,Left,Urawa Red Diamonds,15846650,0,1,391,0,6.8,Under 21,15.85,180-184cm
+P00933,Jackson Vukovic,24,Australian,Australia,23,Forward,164,65,Left,Al-Nassr,28754254,0,4,281,0,7.9,22-25,28.75,< 170cm
+P00930,Craig Mooy,32,Australian,Australia,20,Midfielder,183,85,Right,Al-Ahli,2299362,2,3,309,0,6.9,30-33,2.3,180-184cm
+P00922,Mat Cummins,25,Australian,Australia,12,Defender,176,76,Right,Al-Ittihad,17170646,0,0,240,0,6.1,22-25,17.17,170-179cm
+P00919,Keanu McGree,31,Australian,Australia,9,Defender,179,66,Right,Al-Shorta,3959383,0,1,230,0,5.6,30-33,3.96,170-179cm
+P00926,Harry King,25,Australian,Australia,16,Midfielder,186,76,Right,Jeonbuk Hyundai,10271107,0,0,278,0,5.1,22-25,10.27,185-189cm
+P00936,Keanu Duke,21,Australian,Australia,26,Forward,178,67,Right,Sydney FC,45031610,1,0,201,0,0.0,Under 21,45.03,170-179cm
+P00916,Jackson Baccus,32,Australian,Australia,6,Defender,196,84,Right,Erbil SC,5408709,0,0,458,0,0.0,30-33,5.41,190cm+
+P00918,Ajdin Rogic,23,Australian,Australia,8,Defender,179,76,Right,Al-Sadd,7437631,0,0,403,0,0.0,22-25,7.44,170-179cm
+P00934,Harry Mooy,22,Australian,Australia,24,Forward,190,78,Right,Al-Hilal,53766198,0,1,338,0,0.0,22-25,53.77,190cm+
+P00915,Aaron Goodwin,23,Australian,Australia,5,Defender,183,74,Left,Pohang Steelers,6639159,0,1,283,0,0.0,22-25,6.64,180-184cm
+P00917,Harry Leckie,32,Australian,Australia,7,Defender,191,80,Right,Erbil SC,98450406,0,0,166,0,0.0,30-33,98.45,190cm+
+P00925,Jackson Kusini,29,Australian,Australia,15,Midfielder,180,75,Right,Western Sydney Wanderers,1956077,0,1,331,0,0.0,26-29,1.96,180-184cm
+P00931,Mathew Jones,25,Australian,Australia,21,Forward,181,75,Right,Al-Ahli,9649662,0,0,125,0,0.0,22-25,9.65,180-184cm
+P00913,Jackson Duke,23,Australian,Australia,3,Goalkeeper,188,81,Left,Yokohama F. Marinos,2038054,0,0,263,0,0.0,22-25,2.04,185-189cm
+P00912,Aaron Souttar,28,Australian,Australia,2,Goalkeeper,182,77,Left,Ulsan HD,8434271,0,0,127,0,0.0,26-29,8.43,180-184cm
+P00002,Antoine Tchouameni,29,French,France,2,Goalkeeper,190,84,Right,Anderlecht,53959475,0,0,329,0,6.6,26-29,53.96,190cm+
+P00014,Antoine Saliba,28,French,France,14,Midfielder,184,78,Right,Osijek,17554435,2,4,485,0,7.3,26-29,17.55,180-184cm
+P00015,Ousmane Konate,22,French,France,15,Midfielder,177,76,Right,Porto,4399784,0,0,92,0,6.3,22-25,4.4,170-179cm
+P00018,Theo Mukiele,18,French,France,18,Midfielder,178,74,Right,Red Star Belgrade,51401700,1,0,521,0,5.4,Under 21,51.4,170-179cm
+P00009,Theo Varane,29,French,France,9,Defender,188,81,Right,RB Salzburg,43758955,0,0,384,0,7.1,26-29,43.76,185-189cm
+P00025,Eduardo Tchouameni,28,French,France,25,Forward,186,78,Right,Anderlecht,9165626,3,1,237,0,6.1,26-29,9.17,185-189cm
+P00008,Eduardo Sissoko,22,French,France,8,Defender,176,76,Right,Galatasaray,3056356,0,0,385,0,5.9,22-25,3.06,170-179cm
+P00023,Ousmane Todibo,24,French,France,23,Forward,182,79,Right,Barcelona,23420128,0,0,282,0,5.4,22-25,23.42,180-184cm
+P00026,Theo Hernandez,33,French,France,26,Forward,181,72,Right,Grasshoppers,8331439,5,2,488,0,5.8,30-33,8.33,180-184cm
+P00017,Eduardo Olise,22,French,France,17,Midfielder,174,71,Right,Arsenal,3760393,1,0,148,0,6.7,22-25,3.76,170-179cm
+P00011,Randal Diarra,26,French,France,11,Defender,189,80,Left,Benfica,2897170,0,0,209,0,7.0,26-29,2.9,185-189cm
+P00019,Lucas Todibo,31,French,France,19,Midfielder,184,69,Right,Paris Saint-Germain,31444197,0,1,146,0,6.2,30-33,31.44,180-184cm
+P00012,Olivier Badiashile,24,French,France,12,Defender,185,73,Left,Young Boys,10428093,0,1,210,0,6.1,22-25,10.43,185-189cm
+P00024,Aurelien Griezmann,26,French,France,24,Forward,182,75,Right,Napoli,7661606,2,0,158,0,6.7,26-29,7.66,180-184cm
+P00021,Kylian Olise,22,French,France,21,Forward,175,73,Right,Napoli,13994073,1,3,347,0,7.0,22-25,13.99,170-179cm
+P00016,Aurelien Thuram,27,French,France,16,Midfielder,180,75,Right,Red Star Belgrade,13339861,0,1,208,0,0.0,26-29,13.34,180-184cm
+P00020,Randal Griezmann,20,French,France,20,Midfielder,175,73,Left,PSV Eindhoven,80603351,0,1,84,0,0.0,Under 21,80.6,170-179cm
+P00004,Kylian Camavinga,27,French,France,4,Defender,183,80,Right,Bayer Leverkusen,3795900,0,1,208,0,0.0,26-29,3.8,180-184cm
+P00005,Antoine Kounde,24,French,France,5,Defender,188,79,Right,Borussia Dortmund,21832889,0,0,143,0,0.0,22-25,21.83,185-189cm
+P00010,Lucas Pavard,23,French,France,10,Defender,183,81,Right,AIK,2280387,0,0,205,0,0.0,22-25,2.28,180-184cm
+P00022,Antoine Mukiele,23,French,France,22,Forward,185,78,Left,Liverpool,1745271,2,0,147,0,0.0,22-25,1.75,185-189cm
+P00013,Kylian Maignan,27,French,France,13,Midfielder,173,68,Left,Borussia Dortmund,5499220,1,2,305,0,0.0,26-29,5.5,170-179cm
+P00006,Ousmane Upamecano,25,French,France,6,Defender,185,74,Left,Bayern Munich,3260134,1,0,202,0,0.0,22-25,3.26,185-189cm
+P00007,Aurelien Rabiot,25,French,France,7,Defender,184,76,Right,Midtjylland,21875188,0,0,415,0,0.0,22-25,21.88,180-184cm
+P00001,Kylian Griezmann,24,French,France,1,Goalkeeper,191,81,Right,PSV Eindhoven,16574124,0,0,348,0,0.0,22-25,16.57,190cm+
+P00003,Ousmane Hernandez,24,French,France,3,Goalkeeper,191,77,Right,Besiktas,4935397,0,0,87,0,0.0,22-25,4.94,190cm+
+P00886,Firas Al-Shahrani,28,Saudi,Saudi Arabia,2,Goalkeeper,196,82,Right,Western Sydney Wanderers,4045511,0,0,97,0,6.1,26-29,4.05,190cm+
+P00906,Firas Al-Salem,24,Saudi,Saudi Arabia,22,Forward,168,70,Right,Al-Duhail,29501447,4,0,421,0,5.6,22-25,29.5,< 170cm
+P00903,Hassan Al-Qahtani,32,Saudi,Saudi Arabia,19,Midfielder,187,82,Right,Esteghlal,13588719,1,3,381,2,6.6,30-33,13.59,185-189cm
+P00889,Firas Al-Amri,23,Saudi,Saudi Arabia,5,Defender,184,78,Right,Erbil SC,4543864,0,0,375,0,5.3,22-25,4.54,180-184cm
+P00897,Salem Al-Tambakti,28,Saudi,Saudi Arabia,13,Midfielder,179,76,Right,Kawasaki Frontale,46218977,1,1,234,1,6.4,26-29,46.22,170-179cm
+P00901,Mohammed Al-Rubaie,25,Saudi,Saudi Arabia,17,Midfielder,180,72,Left,Bunyodkor,138466809,0,2,419,0,7.2,22-25,138.47,180-184cm
+P00908,Yasser Al-Buraikan,24,Saudi,Saudi Arabia,24,Forward,176,70,Right,Al-Shorta,6764595,6,1,495,0,7.0,22-25,6.76,170-179cm
+P00892,Mohammed Al-Breik,23,Saudi,Saudi Arabia,8,Defender,189,82,Right,Al-Sadd,38840218,0,1,518,0,6.0,22-25,38.84,185-189cm
+P00905,Salem Al-Rubaie,31,Saudi,Saudi Arabia,21,Forward,174,76,Right,Al-Ittihad,6875054,0,1,377,0,5.7,30-33,6.88,170-179cm
+P00895,Ali Al-Ghannam,33,Saudi,Saudi Arabia,11,Defender,180,72,Right,Jeonbuk Hyundai,10818260,0,0,395,0,5.4,30-33,10.82,180-184cm
+P00904,Ali Al-Buraikan,24,Saudi,Saudi Arabia,20,Midfielder,182,76,Right,Melbourne City,147161557,1,1,310,0,7.5,22-25,147.16,180-184cm
+P00902,Abdulrahman Al-Salem,23,Saudi,Saudi Arabia,18,Midfielder,178,74,Right,Yokohama F. Marinos,5305677,0,1,224,0,5.9,22-25,5.31,170-179cm
+P00893,Abdulrahman Al-Hamdan,24,Saudi,Saudi Arabia,9,Defender,185,78,Right,Al-Nassr,3454981,0,0,87,0,4.1,22-25,3.45,185-189cm
+P00888,Salem Al-Faraj,18,Saudi,Saudi Arabia,4,Defender,181,73,Right,Kawasaki Frontale,1861876,0,0,326,0,6.4,Under 21,1.86,180-184cm
+P00909,Mohammed Al-Shahrani,27,Saudi,Saudi Arabia,25,Forward,171,74,Right,Erbil SC,49821661,1,0,152,0,7.4,26-29,49.82,170-179cm
+P00910,Abdulrahman Al-Otaibi,34,Saudi,Saudi Arabia,26,Forward,177,69,Right,Yokohama F. Marinos,28916545,3,1,175,0,6.7,34+,28.92,170-179cm
+P00900,Yasser Al-Harbi,23,Saudi,Saudi Arabia,16,Midfielder,175,71,Right,Al-Shorta,23086576,0,1,161,0,0.0,22-25,23.09,170-179cm
+P00891,Yasser Al-Owais,22,Saudi,Saudi Arabia,7,Defender,184,77,Right,Al-Shorta,2896502,0,0,167,0,0.0,22-25,2.9,180-184cm
+P00894,Hassan Al-Zahrani,30,Saudi,Saudi Arabia,10,Defender,183,73,Right,Persepolis,29426078,0,1,28,0,0.0,30-33,29.43,180-184cm
+P00890,Saleh Al-Ghamdi,25,Saudi,Saudi Arabia,6,Defender,184,82,Right,Jeonbuk Hyundai,2298457,0,0,419,0,0.0,22-25,2.3,180-184cm
+P00898,Firas Al-Yami,22,Saudi,Saudi Arabia,14,Midfielder,175,78,Left,Sydney FC,61456330,1,0,144,0,0.0,22-25,61.46,170-179cm
+P00907,Saleh Al-Qahtani,23,Saudi,Saudi Arabia,23,Forward,168,68,Right,Kawasaki Frontale,200000000,1,2,172,0,0.0,22-25,200.0,< 170cm
+P00899,Saleh Al-Abdulkarim,28,Saudi,Saudi Arabia,15,Midfielder,173,67,Right,Al-Sadd,2584749,2,0,142,0,0.0,26-29,2.58,170-179cm
+P00896,Sultan Al-Mousa,25,Saudi,Saudi Arabia,12,Defender,187,77,Right,Western Sydney Wanderers,2301959,0,0,180,0,0.0,22-25,2.3,185-189cm
+P00887,Saleh Al-Otaibi,34,Saudi,Saudi Arabia,3,Goalkeeper,192,78,Right,Pakhtakor,3736086,0,0,245,0,0.0,34+,3.74,190cm+
+P00885,Salem Al-Buraikan,25,Saudi,Saudi Arabia,1,Goalkeeper,188,69,Left,Melbourne City,14754841,0,0,327,0,0.0,22-25,14.75,185-189cm
+P00548,Arturo Brereton,25,Chilean,Chile,2,Goalkeeper,188,75,Right,Millonarios,8358117,0,0,319,0,6.7,22-25,8.36,185-189cm
+P00565,Jean Delgado,29,Chilean,Chile,19,Midfielder,188,80,Right,Colo-Colo,15433298,1,2,391,1,5.9,26-29,15.43,185-189cm
+P00554,Erick Mena,24,Chilean,Chile,8,Defender,181,81,Right,Emelec,7915920,0,0,129,0,6.3,22-25,7.92,180-184cm
+P00560,Arturo Fuentes,18,Chilean,Chile,14,Midfielder,189,82,Right,Santos,12427351,0,1,158,0,6.5,Under 21,12.43,185-189cm
+P00561,Gary Villanueva,26,Chilean,Chile,15,Midfielder,176,74,Right,Universidad de Chile,80331857,1,2,460,0,7.6,26-29,80.33,170-179cm
+P00550,Alexis Pulgar,26,Chilean,Chile,4,Defender,188,76,Right,Santos,3209598,0,0,338,0,6.2,26-29,3.21,185-189cm
+P00558,Claudio Pavez,21,Chilean,Chile,12,Defender,185,78,Left,Atletico Nacional,2942422,0,1,483,0,5.9,Under 21,2.94,185-189cm
+P00569,Gary Delgado,23,Chilean,Chile,23,Forward,188,82,Left,LDU Quito,20735451,3,1,183,0,7.6,22-25,20.74,185-189cm
+P00562,Ben Castillo,34,Chilean,Chile,16,Midfielder,181,74,Right,Deportivo Cali,7537732,1,1,355,0,6.6,34+,7.54,180-184cm
+P00567,Alexis Valdivia,31,Chilean,Chile,21,Forward,186,76,Right,Universidad de Chile,28337354,0,1,130,0,6.0,30-33,28.34,185-189cm
+P00571,Erick Brereton,19,Chilean,Chile,25,Forward,190,79,Right,Barcelona SC,3636712,2,0,213,0,6.4,Under 21,3.64,190cm+
+P00570,Ben Vidal,27,Chilean,Chile,24,Forward,183,82,Right,Nacional,5584113,2,4,272,0,5.8,26-29,5.58,180-184cm
+P00552,Gary Diaz,26,Chilean,Chile,6,Defender,187,75,Right,Colo-Colo,2946622,1,0,318,0,7.8,26-29,2.95,185-189cm
+P00555,Mauricio Montes,26,Chilean,Chile,9,Defender,188,78,Right,Millonarios,1937860,0,0,189,0,5.5,26-29,1.94,185-189cm
+P00566,Paulo Vidal,28,Chilean,Chile,20,Midfielder,184,73,Left,Penarol,56292910,0,1,137,0,0.0,26-29,56.29,180-184cm
+P00568,Arturo Riquelme,23,Chilean,Chile,22,Forward,170,72,Right,Barcelona SC,6789709,3,1,405,0,0.0,22-25,6.79,170-179cm
+P00553,Ben Sierralta,32,Chilean,Chile,7,Defender,186,70,Left,Atletico Nacional,7343287,1,0,52,0,0.0,30-33,7.34,185-189cm
+P00556,Jean Zavala,19,Chilean,Chile,10,Defender,189,80,Left,River Plate,5994715,0,0,195,0,0.0,Under 21,5.99,185-189cm
+P00572,Mauricio Isla,17,Chilean,Chile,26,Forward,175,76,Right,Flamengo,2523097,0,0,220,0,0.0,Under 21,2.52,170-179cm
+P00563,Erick Valdivia,28,Chilean,Chile,17,Midfielder,182,73,Right,River Plate,6417752,1,2,319,0,0.0,26-29,6.42,180-184cm
+P00551,Arturo Aranguiz,19,Chilean,Chile,5,Defender,185,78,Right,Millonarios,753176,0,0,325,0,0.0,Under 21,0.75,185-189cm
+P00559,Alexis Lasarte,31,Chilean,Chile,13,Midfielder,171,69,Right,Deportivo Cali,22529469,1,0,242,0,0.0,30-33,22.53,170-179cm
+P00557,Paulo Albornoz,25,Chilean,Chile,11,Defender,183,78,Right,Barcelona SC,9884882,0,0,243,0,0.0,22-25,9.88,180-184cm
+P00564,Mauricio Riquelme,29,Chilean,Chile,18,Midfielder,168,74,Right,Penarol,10000275,3,1,412,0,0.0,26-29,10.0,< 170cm
+P00547,Alexis Vidal,27,Chilean,Chile,1,Goalkeeper,188,77,Right,Emelec,2045241,0,0,324,0,0.0,26-29,2.05,185-189cm
+P00549,Gary Isla,25,Chilean,Chile,3,Goalkeeper,188,77,Right,Millonarios,2319927,0,0,255,0,0.0,22-25,2.32,185-189cm
+P00705,Cyle Buchanan,25,Canadian,Canada,3,Goalkeeper,198,83,Left,LA Galaxy,1505463,0,0,316,0,5.9,22-25,1.51,190cm+
+P00715,Alphonso Wotherspoon,30,Canadian,Canada,13,Midfielder,181,78,Right,Tigres UANL,25297508,0,2,341,0,5.8,30-33,25.3,180-184cm
+P00723,Alphonso Piette,20,Canadian,Canada,21,Forward,171,66,Left,Tauro FC,28828751,0,0,132,0,5.8,Under 21,28.83,170-179cm
+P00724,Jonathan Zator,24,Canadian,Canada,22,Forward,183,72,Left,Vancouver Whitecaps,11856259,4,0,462,0,5.2,22-25,11.86,180-184cm
+P00710,Alistair Fraser,28,Canadian,Canada,8,Defender,172,74,Left,Plaza Amador,3184675,0,1,197,0,6.1,26-29,3.18,170-179cm
+P00713,Liam Cornelius,29,Canadian,Canada,11,Defender,191,79,Right,Cruz Azul,3772308,0,0,194,0,6.7,26-29,3.77,190cm+
+P00711,Tajon Utoikamanu,32,Canadian,Canada,9,Defender,183,81,Left,Toronto FC,20857491,0,0,301,0,6.1,30-33,20.86,180-184cm
+P00707,Jonathan Adekugbe,25,Canadian,Canada,5,Defender,183,75,Right,Vancouver Whitecaps,44729214,0,0,270,0,6.2,22-25,44.73,180-184cm
+P00721,Sam James,28,Canadian,Canada,19,Midfielder,185,82,Right,Guadalajara,103774107,2,1,183,0,6.9,26-29,103.77,185-189cm
+P00728,Tajon Buchanan,26,Canadian,Canada,26,Forward,178,71,Right,Guadalajara,10682047,1,2,309,0,6.1,26-29,10.68,170-179cm
+P00722,Liam David,29,Canadian,Canada,20,Midfielder,173,75,Right,Cruz Azul,3368297,1,1,422,0,6.1,26-29,3.37,170-179cm
+P00726,Stephen David,27,Canadian,Canada,24,Forward,175,76,Right,Forge FC,18011935,1,0,312,0,6.4,26-29,18.01,170-179cm
+P00716,Jonathan Cavallini,23,Canadian,Canada,14,Midfielder,180,75,Left,Club America,18055562,1,0,241,0,6.0,22-25,18.06,180-184cm
+P00712,Sam Hoilett,28,Canadian,Canada,10,Defender,189,76,Right,Guadalajara,4761638,0,1,338,0,5.6,26-29,4.76,185-189cm
+P00727,Alistair Eustaquio,26,Canadian,Canada,25,Forward,184,80,Right,Atlanta United,14302217,5,3,400,0,5.6,26-29,14.3,180-184cm
+P00714,Richie Bomba,22,Canadian,Canada,12,Defender,172,72,Right,Forge FC,40676480,0,0,383,0,6.4,22-25,40.68,170-179cm
+P00720,Tajon Zator,26,Canadian,Canada,18,Midfielder,176,72,Right,Vancouver Whitecaps,8214515,1,1,457,0,0.0,26-29,8.21,170-179cm
+P00708,Cyle Borjan,28,Canadian,Canada,6,Defender,180,76,Right,Vancouver Whitecaps,13105101,0,0,230,0,0.0,26-29,13.11,180-184cm
+P00718,Stephen Kennedy,28,Canadian,Canada,16,Midfielder,182,70,Right,Alajuelense,27335926,0,1,252,0,0.0,26-29,27.34,180-184cm
+P00717,Cyle Waterman,21,Canadian,Canada,15,Midfielder,180,75,Right,Guadalajara,19575051,0,1,173,0,0.0,Under 21,19.58,180-184cm
+P00709,Stephen Miller,24,Canadian,Canada,7,Defender,181,73,Left,Inter Miami,29312349,0,0,328,0,0.0,22-25,29.31,180-184cm
+P00725,Cyle James,28,Canadian,Canada,23,Forward,174,71,Right,Vancouver Whitecaps,4326762,0,1,170,0,0.0,26-29,4.33,170-179cm
+P00706,Alphonso Johnston,24,Canadian,Canada,4,Defender,184,75,Right,Cruz Azul,13417261,0,0,73,0,0.0,22-25,13.42,180-184cm
+P00719,Alistair Piette,29,Canadian,Canada,17,Midfielder,183,76,Right,Guadalajara,5770936,0,0,25,0,0.0,26-29,5.77,180-184cm
+P00703,Alphonso David,28,Canadian,Canada,1,Goalkeeper,183,74,Right,Inter Miami,18887406,0,0,205,0,0.0,26-29,18.89,180-184cm
+P00704,Jonathan Eustaquio,24,Canadian,Canada,2,Goalkeeper,189,77,Left,Inter Miami,11722842,0,0,215,0,0.0,22-25,11.72,185-189cm
+P01199,Trezeguet Trezeguet,29,Egyptian,Egypt,3,Goalkeeper,190,79,Left,Al-Hilal Omdurman,16309244,0,0,161,0,6.0,26-29,16.31,190cm+
+P01221,Mostafa Hegazi,18,Egyptian,Egypt,25,Forward,173,73,Left,ASEC Mimosas,13832244,1,0,247,0,4.9,Under 21,13.83,170-179cm
+P01204,Mostafa Attia,23,Egyptian,Egypt,8,Defender,191,77,Left,Al Ahly,12783256,0,0,304,0,5.2,22-25,12.78,190cm+
+P01213,Mostafa Gomaa,29,Egyptian,Egypt,17,Midfielder,186,79,Right,Orlando Pirates,8417685,1,2,423,0,6.0,26-29,8.42,185-189cm
+P01220,Ahmed Marmoush,23,Egyptian,Egypt,24,Forward,178,71,Right,Raja Casablanca,10120177,1,1,521,0,5.7,22-25,10.12,170-179cm
+P01200,Mohamed Elneny,28,Egyptian,Egypt,4,Defender,187,82,Right,Mamelodi Sundowns,36791444,0,0,346,0,5.5,26-29,36.79,185-189cm
+P01207,Amr Afsha,25,Egyptian,Egypt,11,Defender,179,72,Right,Kaizer Chiefs,15790032,0,0,355,0,5.1,22-25,15.79,170-179cm
+P01211,Trezeguet Said,33,Egyptian,Egypt,15,Midfielder,181,77,Right,Club Africain,52206337,0,0,93,0,7.1,30-33,52.21,180-184cm
+P01218,Omar Wahbi,28,Egyptian,Egypt,22,Forward,173,69,Right,Orlando Pirates,4127019,0,0,236,0,5.5,26-29,4.13,170-179cm
+P01214,Mohamed Wahbi,22,Egyptian,Egypt,18,Midfielder,186,75,Right,Club Africain,1098385,0,1,188,0,5.3,22-25,1.1,185-189cm
+P01219,Trezeguet Ibrahim,25,Egyptian,Egypt,23,Forward,177,67,Right,JS Kabylie,3926086,7,2,467,0,5.8,22-25,3.93,170-179cm
+P01201,Omar Elsaid,26,Egyptian,Egypt,5,Defender,186,73,Right,Orlando Pirates,11328687,0,1,196,0,5.7,26-29,11.33,185-189cm
+P01215,Mahmoud Ibrahim,24,Egyptian,Egypt,19,Midfielder,176,74,Right,Kaizer Chiefs,29741923,1,1,119,0,5.9,22-25,29.74,170-179cm
+P01210,Omar Koka,28,Egyptian,Egypt,14,Midfielder,181,76,Right,ASEC Mimosas,4516690,0,0,130,0,6.4,26-29,4.52,180-184cm
+P01222,Mohamed Trezeguet,31,Egyptian,Egypt,26,Forward,172,76,Left,Al-Masry,5832544,0,0,238,0,5.2,30-33,5.83,170-179cm
+P01203,Ahmed Abdallah,26,Egyptian,Egypt,7,Defender,191,79,Right,Orlando Pirates,48024333,0,0,184,0,8.6,26-29,48.02,190cm+
+P01208,Abdallah El-Shenawy,28,Egyptian,Egypt,12,Defender,193,82,Right,ASEC Mimosas,16272464,0,1,163,0,0.0,26-29,16.27,190cm+
+P01209,Mohamed Hamdi,24,Egyptian,Egypt,13,Midfielder,182,71,Right,Raja Casablanca,2159322,0,1,274,0,0.0,22-25,2.16,180-184cm
+P01216,Amr Marmoush,24,Egyptian,Egypt,20,Midfielder,180,73,Right,JS Kabylie,4857169,0,2,243,0,0.0,22-25,4.86,180-184cm
+P01205,Mohamed Hassan,21,Egyptian,Egypt,9,Defender,180,75,Left,Al-Masry,10039095,0,0,272,0,0.0,Under 21,10.04,180-184cm
+P01212,Ahmed El-Sayed,23,Egyptian,Egypt,16,Midfielder,181,75,Right,Al-Hilal Omdurman,4560327,4,0,364,0,0.0,22-25,4.56,180-184cm
+P01202,Trezeguet Ashour,25,Egyptian,Egypt,6,Defender,181,79,Right,Orlando Pirates,2974201,0,0,217,0,0.0,22-25,2.97,180-184cm
+P01217,Mohamed Gomaa,28,Egyptian,Egypt,21,Forward,171,74,Right,Orlando Pirates,139805010,2,1,168,0,0.0,26-29,139.81,170-179cm
+P01206,Mahmoud Soliman,24,Egyptian,Egypt,10,Defender,178,76,Left,ASEC Mimosas,48073116,1,0,368,0,0.0,22-25,48.07,170-179cm
+P01198,Omar Hegazi,26,Egyptian,Egypt,2,Goalkeeper,188,75,Right,MC Alger,5721048,0,0,179,0,0.0,26-29,5.72,185-189cm
+P01197,Mohamed Marmoush,27,Egyptian,Egypt,1,Goalkeeper,195,78,Left,Al-Masry,7683864,0,0,86,0,0.0,26-29,7.68,190cm+
+P00833,Son Hwang,30,South Korean,South Korea,1,Goalkeeper,189,78,Right,Persepolis,7601057,0,0,188,0,5.4,30-33,7.6,185-189cm
+P00848,Jae-sung Yang,25,South Korean,South Korea,16,Midfielder,183,78,Right,Al-Nassr,5192616,0,3,355,1,6.4,22-25,5.19,180-184cm
+P00839,Jae-sung Park,30,South Korean,South Korea,7,Defender,188,78,Left,Yokohama F. Marinos,2156079,1,1,282,0,6.3,30-33,2.16,185-189cm
+P00854,Hee-chan Choi,29,South Korean,South Korea,22,Forward,178,72,Left,Urawa Red Diamonds,2752104,2,2,265,0,6.2,26-29,2.75,170-179cm
+P00841,Hwang Oh,27,South Korean,South Korea,9,Defender,186,78,Left,Al-Hilal,1404350,0,1,370,0,5.7,26-29,1.4,185-189cm
+P00858,Hwang Son,30,South Korean,South Korea,26,Forward,175,69,Right,Al-Duhail,8617782,4,1,478,0,6.3,30-33,8.62,170-179cm
+P00837,Hee-chan Hwang,28,South Korean,South Korea,5,Defender,182,77,Right,Pohang Steelers,4928691,0,0,272,0,5.5,26-29,4.93,180-184cm
+P00843,Young-woo Jeong,28,South Korean,South Korea,11,Defender,175,74,Right,Al-Nassr,19338949,0,0,270,0,6.8,26-29,19.34,170-179cm
+P00842,Woo-young Na,22,South Korean,South Korea,10,Defender,184,71,Right,Erbil SC,2855220,0,1,511,0,4.9,22-25,2.86,180-184cm
+P00840,In-beom Jung,26,South Korean,South Korea,8,Defender,182,78,Right,Western Sydney Wanderers,3530364,1,1,396,1,6.0,26-29,3.53,180-184cm
+P00855,Min-jae Ji,25,South Korean,South Korea,23,Forward,184,76,Right,Al-Nassr,25300729,2,2,100,0,6.9,22-25,25.3,180-184cm
+P00849,In-beom Seol,26,South Korean,South Korea,17,Midfielder,173,72,Left,Bunyodkor,48839443,0,1,87,0,7.1,26-29,48.84,170-179cm
+P00844,Seung-gyu Lee,25,South Korean,South Korea,12,Defender,179,76,Right,Pohang Steelers,9845449,0,0,232,0,5.3,22-25,9.85,170-179cm
+P00846,Hee-chan Kwon,27,South Korean,South Korea,14,Midfielder,175,71,Right,Bunyodkor,1465140,0,0,84,0,6.1,26-29,1.47,170-179cm
+P00838,Min-jae Kim,25,South Korean,South Korea,6,Defender,181,77,Right,Bunyodkor,2197320,0,1,289,0,6.0,22-25,2.2,180-184cm
+P00845,Son Hong,26,South Korean,South Korea,13,Midfielder,176,73,Right,Al-Ittihad,96137728,1,0,109,0,6.8,26-29,96.14,170-179cm
+P00850,Hwang Choi,27,South Korean,South Korea,18,Midfielder,189,82,Right,Kawasaki Frontale,95444127,1,1,225,0,0.0,26-29,95.44,185-189cm
+P00856,Jae-sung Hwang,19,South Korean,South Korea,24,Forward,175,71,Right,Al-Nassr,14730715,0,0,216,0,0.0,Under 21,14.73,170-179cm
+P00851,Woo-young Ji,25,South Korean,South Korea,19,Midfielder,174,81,Left,Al-Ahli,2923477,2,2,282,0,0.0,22-25,2.92,170-179cm
+P00857,In-beom Hwang,24,South Korean,South Korea,25,Forward,186,76,Right,Esteghlal,29418358,1,3,287,0,0.0,22-25,29.42,185-189cm
+P00853,Son Seol,34,South Korean,South Korea,21,Forward,173,70,Right,Al-Sadd,3296454,0,0,201,0,0.0,34+,3.3,170-179cm
+P00836,Son Lee,25,South Korean,South Korea,4,Defender,183,77,Left,Urawa Red Diamonds,31503888,0,0,178,0,0.0,22-25,31.5,180-184cm
+P00847,Min-jae Song,18,South Korean,South Korea,15,Midfielder,176,77,Right,Al-Duhail,4224877,0,0,205,0,0.0,Under 21,4.22,170-179cm
+P00852,Young-woo Hwang,25,South Korean,South Korea,20,Midfielder,176,72,Left,Al-Hilal,33531434,0,0,84,0,0.0,22-25,33.53,170-179cm
+P00834,Hee-chan Hwang,31,South Korean,South Korea,2,Goalkeeper,196,80,Right,Al-Ahli,4367709,0,0,239,0,0.0,30-33,4.37,190cm+
+P00835,Min-jae Son,28,South Korean,South Korea,3,Goalkeeper,193,81,Left,Pohang Steelers,5585570,0,0,446,0,0.0,26-29,5.59,190cm+
+P00157,Kevin Lukaku,24,Belgian,Belgium,1,Goalkeeper,200,80,Right,Dinamo Zagreb,3240526,0,0,342,0,4.8,22-25,3.24,190cm+
+P00161,Romelu Witsel,25,Belgian,Belgium,5,Defender,174,71,Right,Young Boys,1190477,0,0,164,0,6.1,22-25,1.19,170-179cm
+P00173,Youri Saelemaekers,19,Belgian,Belgium,17,Midfielder,176,76,Right,Galatasaray,16406662,0,1,236,0,6.0,Under 21,16.41,170-179cm
+P00179,Eden Lammens,20,Belgian,Belgium,23,Forward,169,66,Right,AIK,10963868,0,0,104,0,5.9,Under 21,10.96,< 170cm
+P00165,Leander Doku,28,Belgian,Belgium,9,Defender,184,82,Right,Legia Warsaw,7987412,0,0,321,0,5.5,26-29,7.99,180-184cm
+P00181,Youri Courtois,25,Belgian,Belgium,25,Forward,172,71,Right,Manchester United,22523673,1,2,236,1,6.8,22-25,22.52,170-179cm
+P00169,Kevin Casteels,21,Belgian,Belgium,13,Midfielder,176,75,Right,AC Milan,8794267,0,2,488,0,4.4,Under 21,8.79,170-179cm
+P00180,Thibaut Lukaku,26,Belgian,Belgium,24,Forward,185,76,Left,Bayer Leverkusen,18402631,1,0,264,0,5.9,26-29,18.4,185-189cm
+P00174,Leander Vanheusden,24,Belgian,Belgium,18,Midfielder,182,75,Right,Lech Poznan,30030290,1,2,387,0,6.1,22-25,30.03,180-184cm
+P00160,Kevin Tielemans,21,Belgian,Belgium,4,Defender,185,79,Right,Barcelona,7295290,0,0,361,0,6.7,Under 21,7.3,185-189cm
+P00168,Jason Theate,29,Belgian,Belgium,12,Defender,191,79,Right,Napoli,35400817,0,0,261,0,6.9,26-29,35.4,190cm+
+P00164,Youri Chadli,26,Belgian,Belgium,8,Defender,180,72,Right,Fenerbahce,10426561,0,0,195,0,6.1,26-29,10.43,180-184cm
+P00162,Eden Castagne,28,Belgian,Belgium,6,Defender,186,76,Right,Fenerbahce,4976124,0,1,444,0,6.0,26-29,4.98,185-189cm
+P00170,Romelu Onana,20,Belgian,Belgium,14,Midfielder,184,75,Right,Brondby,200000000,1,2,117,0,8.0,Under 21,200.0,180-184cm
+P00166,Axel Bakayoko,28,Belgian,Belgium,10,Defender,187,76,Left,Borussia Dortmund,6895019,1,1,406,0,0.0,26-29,6.9,185-189cm
+P00177,Kevin Saelemaekers,32,Belgian,Belgium,21,Forward,188,74,Right,Manchester City,68271723,0,0,90,0,0.0,30-33,68.27,185-189cm
+P00175,Axel Lammens,25,Belgian,Belgium,19,Midfielder,184,78,Right,RB Salzburg,12462735,0,0,105,0,0.0,22-25,12.46,180-184cm
+P00182,Leander Dendoncker,24,Belgian,Belgium,26,Forward,164,65,Right,Feyenoord,7717372,1,0,154,0,0.0,22-25,7.72,< 170cm
+P00176,Thomas Lukaku,21,Belgian,Belgium,20,Midfielder,180,76,Right,Red Star Belgrade,14362602,0,0,146,0,0.0,Under 21,14.36,180-184cm
+P00171,Eden De Ketelaere,20,Belgian,Belgium,15,Midfielder,177,73,Left,Club Brugge,17884377,0,1,178,0,0.0,Under 21,17.88,170-179cm
+P00172,Thibaut Faes,21,Belgian,Belgium,16,Midfielder,171,72,Right,Copenhagen,25320120,0,2,251,0,0.0,Under 21,25.32,170-179cm
+P00178,Romelu Vanheusden,26,Belgian,Belgium,22,Forward,171,74,Right,Roma,39061788,1,0,165,0,0.0,26-29,39.06,170-179cm
+P00163,Thibaut Vertonghen,36,Belgian,Belgium,7,Defender,183,78,Right,Grasshoppers,73113273,0,0,127,0,0.0,34+,73.11,180-184cm
+P00167,Thomas Openda,35,Belgian,Belgium,11,Defender,189,79,Right,Lech Poznan,8461925,0,0,428,0,0.0,34+,8.46,185-189cm
+P00158,Romelu Courtois,31,Belgian,Belgium,2,Goalkeeper,191,82,Right,Club Brugge,5831000,0,0,165,0,0.0,30-33,5.83,190cm+
+P00159,Eden Dendoncker,33,Belgian,Belgium,3,Goalkeeper,191,77,Right,AIK,1950847,0,0,273,0,0.0,30-33,1.95,190cm+
+P00235,Granit Shaqiri,31,Swiss,Switzerland,1,Goalkeeper,194,79,Left,Ajax,3058450,0,0,437,0,6.2,30-33,3.06,190cm+
+P00257,Manuel Pfannenstiel,24,Swiss,Switzerland,23,Forward,179,74,Left,Anderlecht,3640434,3,1,346,1,5.1,22-25,3.64,170-179cm
+P00243,Stefan Okafor,28,Swiss,Switzerland,9,Defender,188,77,Right,Juventus,5080142,0,0,172,0,5.7,26-29,5.08,185-189cm
+P00239,Xherdan Fernandes,28,Swiss,Switzerland,5,Defender,185,80,Right,RB Leipzig,7989146,0,0,213,0,6.1,26-29,7.99,185-189cm
+P00258,Yann Shaqiri,22,Swiss,Switzerland,24,Forward,173,73,Right,Juventus,6267349,4,1,411,0,6.2,22-25,6.27,170-179cm
+P00250,Yann Blerim,32,Swiss,Switzerland,16,Midfielder,189,85,Right,AC Milan,73190275,0,1,375,0,6.8,30-33,73.19,185-189cm
+P00248,Xherdan Aebischer,30,Swiss,Switzerland,14,Midfielder,182,75,Right,Rapid Vienna,12543362,1,2,307,0,5.8,30-33,12.54,180-184cm
+P00238,Granit Rodriguez,28,Swiss,Switzerland,4,Defender,183,76,Right,Ajax,83320085,0,0,137,0,6.0,26-29,83.32,180-184cm
+P00255,Granit Kobal,23,Swiss,Switzerland,21,Forward,183,71,Left,Lech Poznan,97999154,0,1,420,0,8.1,22-25,98.0,180-184cm
+P00245,Remo Jashari,33,Swiss,Switzerland,11,Defender,185,74,Right,Chelsea,14987372,0,0,283,0,6.3,30-33,14.99,185-189cm
+P00252,Stefan Mvogo,18,Swiss,Switzerland,18,Midfielder,180,76,Right,Sporting CP,3743038,1,1,386,0,5.8,Under 21,3.74,180-184cm
+P00253,Fabian Pfannenstiel,21,Swiss,Switzerland,19,Midfielder,188,82,Right,Bayern Munich,6689149,0,2,86,0,5.7,Under 21,6.69,185-189cm
+P00247,Granit Zakaria,30,Swiss,Switzerland,13,Midfielder,182,76,Right,Paris Saint-Germain,9211350,1,0,195,0,6.8,30-33,9.21,180-184cm
+P00259,Ricardo Sommer,30,Swiss,Switzerland,25,Forward,177,72,Left,Malmo FF,14128461,0,0,56,0,6.5,30-33,14.13,170-179cm
+P00240,Manuel Seferovic,21,Swiss,Switzerland,6,Defender,185,77,Left,Anderlecht,3333626,0,0,230,0,5.4,Under 21,3.33,185-189cm
+P00254,Remo Shaqiri,29,Swiss,Switzerland,20,Midfielder,183,77,Right,Malmo FF,5123179,1,2,241,0,0.0,26-29,5.12,180-184cm
+P00246,Haris Steiner,31,Swiss,Switzerland,12,Defender,184,78,Right,Copenhagen,14077436,0,0,386,0,0.0,30-33,14.08,180-184cm
+P00249,Manuel Rieder,24,Swiss,Switzerland,15,Midfielder,173,75,Right,Atletico Madrid,35196222,1,0,239,0,0.0,22-25,35.2,170-179cm
+P00251,Ricardo Kobal,22,Swiss,Switzerland,17,Midfielder,180,78,Left,FC Basel,7641566,0,0,231,0,0.0,22-25,7.64,180-184cm
+P00256,Xherdan Mvogo,23,Swiss,Switzerland,22,Forward,171,67,Right,Marseille,1720821,1,0,113,0,0.0,22-25,1.72,170-179cm
+P00260,Stefan Zuber,17,Swiss,Switzerland,26,Forward,184,79,Right,Liverpool,43439068,0,0,158,0,0.0,Under 21,43.44,180-184cm
+P00242,Ricardo Mbabu,32,Swiss,Switzerland,8,Defender,181,78,Right,Feyenoord,24594680,0,0,272,0,0.0,30-33,24.59,180-184cm
+P00241,Yann Elvedi,28,Swiss,Switzerland,7,Defender,180,74,Right,Club Brugge,4022060,0,0,46,0,0.0,26-29,4.02,180-184cm
+P00244,Fabian Ndoye,29,Swiss,Switzerland,10,Defender,185,75,Left,Copenhagen,2199411,0,0,377,0,0.0,26-29,2.2,185-189cm
+P00236,Xherdan Sommer,24,Swiss,Switzerland,2,Goalkeeper,189,81,Right,Young Boys,24656498,0,0,233,0,0.0,22-25,24.66,185-189cm
+P00237,Manuel Zuber,27,Swiss,Switzerland,3,Goalkeeper,186,74,Right,Anderlecht,1122360,0,0,328,0,0.0,26-29,1.12,185-189cm
+P00859,Mehdi Azmoun,30,Iranian,Iran,1,Goalkeeper,192,80,Right,Pohang Steelers,8287931,0,0,323,0,4.3,30-33,8.29,190cm+
+P00862,Mehdi Hajsafi,25,Iranian,Iran,4,Defender,176,75,Right,Western Sydney Wanderers,14912558,0,0,297,0,7.1,22-25,14.91,170-179cm
+P00874,Saman Abdollahzadeh,18,Iranian,Iran,16,Midfielder,177,74,Right,Sydney FC,15880643,0,1,235,0,6.9,Under 21,15.88,170-179cm
+P00863,Sardar Ansarifard,30,Iranian,Iran,5,Defender,179,76,Right,Western Sydney Wanderers,4549793,2,0,388,0,7.0,30-33,4.55,170-179cm
+P00872,Sardar Heydari,32,Iranian,Iran,14,Midfielder,168,65,Right,Yokohama F. Marinos,56074683,1,1,193,0,6.6,30-33,56.07,< 170cm
+P00879,Mehdi Hazbavi,24,Iranian,Iran,21,Forward,185,79,Right,Western Sydney Wanderers,45509303,0,0,317,0,5.5,22-25,45.51,185-189cm
+P00873,Alireza Shojaei,26,Iranian,Iran,15,Midfielder,184,72,Right,Bunyodkor,3137889,1,0,286,0,6.6,26-29,3.14,180-184cm
+P00868,Karim Dejagah,20,Iranian,Iran,10,Defender,180,70,Right,Esteghlal,5231940,1,0,412,0,5.7,Under 21,5.23,180-184cm
+P00870,Ramin Moharrami,28,Iranian,Iran,12,Defender,182,74,Left,Al-Duhail,3390937,0,0,255,0,5.3,26-29,3.39,180-184cm
+P00877,Karim Nourollahi,26,Iranian,Iran,19,Midfielder,185,77,Left,Al-Ittihad,3577794,0,2,211,0,4.6,26-29,3.58,185-189cm
+P00881,Alireza Nourollahi,26,Iranian,Iran,23,Forward,179,70,Left,Pohang Steelers,74708985,1,0,242,0,7.8,26-29,74.71,170-179cm
+P00875,Hidajat Hazbavi,33,Iranian,Iran,17,Midfielder,184,79,Left,Sydney FC,13405470,0,1,201,1,8.4,30-33,13.41,180-184cm
+P00864,Alireza Rezaeian,26,Iranian,Iran,6,Defender,175,76,Left,Ulsan HD,4465296,0,0,136,0,6.9,26-29,4.47,170-179cm
+P00867,Ehsan Gholizadeh,29,Iranian,Iran,9,Defender,187,81,Right,Urawa Red Diamonds,36355311,0,0,221,0,5.8,26-29,36.36,185-189cm
+P00871,Mehdi Arefi,19,Iranian,Iran,13,Midfielder,176,72,Left,Urawa Red Diamonds,92416847,2,0,304,0,0.0,Under 21,92.42,170-179cm
+P00878,Morteza Azmoun,36,Iranian,Iran,20,Midfielder,167,71,Right,Urawa Red Diamonds,3784344,3,1,419,0,0.0,34+,3.78,< 170cm
+P00880,Sardar Moradi,21,Iranian,Iran,22,Forward,181,74,Right,Jeonbuk Hyundai,9398526,0,0,279,0,0.0,Under 21,9.4,180-184cm
+P00876,Ehsan Moradi,18,Iranian,Iran,18,Midfielder,174,76,Right,Sydney FC,3491803,0,2,174,0,0.0,Under 21,3.49,170-179cm
+P00865,Saman Torabi,32,Iranian,Iran,7,Defender,185,77,Left,Al-Sadd,50515650,0,2,204,0,0.0,30-33,50.52,185-189cm
+P00884,Ehsan Hosseini,25,Iranian,Iran,26,Forward,170,74,Right,Pakhtakor,19080234,0,0,60,0,0.0,22-25,19.08,170-179cm
+P00883,Hidajat Ghoddos,24,Iranian,Iran,25,Forward,169,68,Right,Yokohama F. Marinos,92396750,4,0,436,0,0.0,22-25,92.4,< 170cm
+P00869,Morteza Karimi,28,Iranian,Iran,11,Defender,189,77,Right,Al-Nassr,9355138,1,2,349,0,0.0,26-29,9.36,185-189cm
+P00882,Saman Azmoun,26,Iranian,Iran,24,Forward,174,70,Right,Al-Duhail,22761395,1,0,433,0,0.0,26-29,22.76,170-179cm
+P00866,Hidajat Noorollahi,23,Iranian,Iran,8,Defender,181,77,Right,Al-Nassr,12572175,0,1,224,0,0.0,22-25,12.57,180-184cm
+P00861,Alireza Hosseini,35,Iranian,Iran,3,Goalkeeper,191,76,Left,Al-Nassr,3954425,0,0,203,0,0.0,34+,3.95,190cm+
+P00860,Sardar Ghoddos,24,Iranian,Iran,2,Goalkeeper,192,82,Right,Urawa Red Diamonds,13254154,0,0,259,0,0.0,22-25,13.25,190cm+
+P00807,Daichi Kubo,24,Japanese,Japan,1,Goalkeeper,194,85,Right,Persepolis,16748378,0,0,147,0,5.8,22-25,16.75,190cm+
+P00832,Junya Kamada,21,Japanese,Japan,26,Forward,179,71,Right,Melbourne City,7289620,2,0,369,0,5.4,Under 21,7.29,170-179cm
+P00811,Takefusa Tanaka,18,Japanese,Japan,5,Defender,187,78,Right,Sydney FC,15931408,0,0,273,0,6.4,Under 21,15.93,185-189cm
+P00816,Ao Mori,25,Japanese,Japan,10,Defender,184,72,Right,Melbourne City,2700538,0,1,490,0,6.4,22-25,2.7,180-184cm
+P00829,Kaoru Shiotani,29,Japanese,Japan,23,Forward,169,70,Right,Al-Ittihad,13869063,0,2,400,0,7.1,26-29,13.87,< 170cm
+P00828,Takefusa Nakano,29,Japanese,Japan,22,Forward,171,70,Left,Kawasaki Frontale,5063245,1,0,248,0,6.3,26-29,5.06,170-179cm
+P00830,Wataru Kubo,28,Japanese,Japan,24,Forward,181,75,Right,Bunyodkor,25035151,2,4,340,0,5.7,26-29,25.04,180-184cm
+P00824,Junya Nakano,28,Japanese,Japan,18,Midfielder,177,76,Left,Jeonbuk Hyundai,61618971,0,1,303,0,7.1,26-29,61.62,170-179cm
+P00821,Kaoru Machida,29,Japanese,Japan,15,Midfielder,184,71,Right,Urawa Red Diamonds,14835645,0,0,368,0,6.5,26-29,14.84,180-184cm
+P00827,Daichi Hashioka,32,Japanese,Japan,21,Forward,185,79,Left,Pakhtakor,46910153,0,1,112,0,7.6,30-33,46.91,185-189cm
+P00826,Ayase Kubo,25,Japanese,Japan,20,Midfielder,186,79,Right,Esteghlal,10169896,0,1,236,0,7.0,22-25,10.17,185-189cm
+P00817,Ayase Suzuki,22,Japanese,Japan,11,Defender,181,79,Right,Yokohama F. Marinos,4029123,0,1,373,0,4.9,22-25,4.03,180-184cm
+P00814,Ritsu Ito,24,Japanese,Japan,8,Defender,183,81,Right,Esteghlal,4329214,0,1,185,0,7.2,22-25,4.33,180-184cm
+P00822,Wataru Ueda,31,Japanese,Japan,16,Midfielder,180,77,Right,Kawasaki Frontale,15705102,0,1,349,0,5.8,30-33,15.71,180-184cm
+P00823,Ritsu Hashioka,28,Japanese,Japan,17,Midfielder,179,74,Left,Sydney FC,12135137,1,0,108,0,6.1,26-29,12.14,170-179cm
+P00818,Hiroki Ogawa,33,Japanese,Japan,12,Defender,188,84,Right,Ulsan HD,33369089,0,0,277,0,8.1,30-33,33.37,185-189cm
+P00815,Junya Furuhashi,28,Japanese,Japan,9,Defender,181,70,Left,Al-Nassr,22487898,0,0,243,0,0.0,26-29,22.49,180-184cm
+P00831,Ritsu Endo,28,Japanese,Japan,25,Forward,186,79,Left,Al-Sadd,30599047,1,1,354,0,0.0,26-29,30.6,185-189cm
+P00813,Wataru Itakura,28,Japanese,Japan,7,Defender,185,75,Right,Jeonbuk Hyundai,13971867,0,1,212,0,0.0,26-29,13.97,185-189cm
+P00812,Kaoru Yoshida,28,Japanese,Japan,6,Defender,192,75,Right,Kawasaki Frontale,61680994,0,1,235,0,0.0,26-29,61.68,190cm+
+P00825,Ao Shiotani,23,Japanese,Japan,19,Midfielder,178,73,Right,Melbourne City,2217869,0,0,284,0,0.0,22-25,2.22,170-179cm
+P00819,Daichi Asano,26,Japanese,Japan,13,Midfielder,183,75,Right,Pohang Steelers,5075227,1,1,278,0,0.0,26-29,5.08,180-184cm
+P00810,Daichi Doan,28,Japanese,Japan,4,Defender,177,72,Right,Western Sydney Wanderers,10590476,0,0,81,0,0.0,26-29,10.59,170-179cm
+P00820,Takefusa Hatate,27,Japanese,Japan,14,Midfielder,179,77,Right,Kawasaki Frontale,3853327,0,0,188,0,0.0,26-29,3.85,170-179cm
+P00808,Takefusa Endo,29,Japanese,Japan,2,Goalkeeper,189,80,Right,Kawasaki Frontale,1641172,0,0,293,0,0.0,26-29,1.64,185-189cm
+P00809,Kaoru Kamada,33,Japanese,Japan,3,Goalkeeper,191,80,Right,Yokohama F. Marinos,16497986,0,0,306,0,0.0,30-33,16.5,190cm+
+P00027,Joshua Musiala,27,German,Germany,1,Goalkeeper,185,80,Right,Arsenal,16147932,0,0,192,0,6.5,26-29,16.15,185-189cm
+P00047,Joshua Fulle,29,German,Germany,21,Forward,176,72,Right,Galatasaray,41857821,2,0,467,0,6.7,26-29,41.86,170-179cm
+P00034,Antonio Gnabry,21,German,Germany,8,Defender,179,76,Left,Chelsea,5171626,0,0,236,0,5.8,Under 21,5.17,170-179cm
+P00042,Kai Can,24,German,Germany,16,Midfielder,174,75,Right,Osijek,53991561,0,1,340,0,6.8,22-25,53.99,170-179cm
+P00039,Joshua Tah,23,German,Germany,13,Midfielder,176,73,Right,Real Madrid,3362502,1,4,497,0,7.0,22-25,3.36,170-179cm
+P00044,Nico Volland,25,German,Germany,18,Midfielder,179,77,Right,Brondby,42603093,0,2,498,0,5.8,22-25,42.6,170-179cm
+P00036,Leon Sule,25,German,Germany,10,Defender,186,72,Left,AIK,37122019,0,0,392,0,6.4,22-25,37.12,185-189cm
+P00037,Florian Brandt,31,German,Germany,11,Defender,183,75,Right,Rapid Vienna,1573030,0,0,223,0,5.8,30-33,1.57,180-184cm
+P00043,Antonio Fulle,24,German,Germany,17,Midfielder,181,85,Right,Juventus,5214898,0,1,235,0,6.4,22-25,5.21,180-184cm
+P00038,Timo Henrichs,27,German,Germany,12,Defender,186,81,Right,Sporting CP,2921243,0,0,305,0,5.5,26-29,2.92,185-189cm
+P00045,Leon Gotze,34,German,Germany,19,Midfielder,169,70,Left,Manchester City,6709983,1,4,443,1,5.3,34+,6.71,< 170cm
+P00046,Florian Musiala,22,German,Germany,20,Midfielder,175,72,Right,Feyenoord,14187209,1,1,219,0,6.3,22-25,14.19,170-179cm
+P00048,Jamal Volland,25,German,Germany,22,Forward,175,73,Right,Club Brugge,8963942,2,0,151,0,6.2,22-25,8.96,170-179cm
+P00050,Kai Musiala,32,German,Germany,24,Forward,176,72,Left,Roma,7978270,4,1,176,0,7.1,30-33,7.98,170-179cm
+P00031,Jamal Goretzka,28,German,Germany,5,Defender,183,74,Left,Atletico Madrid,1406618,0,0,226,0,0.0,26-29,1.41,180-184cm
+P00049,Leroy Gotze,25,German,Germany,23,Forward,179,79,Right,Young Boys,5207627,3,1,228,0,0.0,22-25,5.21,170-179cm
+P00030,Joshua Rudiger,26,German,Germany,4,Defender,184,79,Right,Red Star Belgrade,3359673,0,0,150,0,0.0,26-29,3.36,180-184cm
+P00041,Leroy Klostermann,27,German,Germany,15,Midfielder,187,74,Right,Juventus,12569783,0,1,127,0,0.0,26-29,12.57,185-189cm
+P00040,Jamal Koch,24,German,Germany,14,Midfielder,175,78,Right,Real Madrid,48977955,0,1,163,0,0.0,22-25,48.98,170-179cm
+P00035,Nico Ginter,24,German,Germany,9,Defender,183,72,Right,Anderlecht,81562649,0,0,256,0,0.0,22-25,81.56,180-184cm
+P00051,Antonio Havertz,28,German,Germany,25,Forward,177,75,Left,Napoli,6559003,2,0,166,0,0.0,26-29,6.56,170-179cm
+P00052,Nico Schlotterbeck,30,German,Germany,26,Forward,191,79,Left,RB Salzburg,20389682,0,0,52,0,0.0,30-33,20.39,190cm+
+P00033,Kai Neuer,21,German,Germany,7,Defender,180,72,Left,Bayer Leverkusen,2213941,0,0,76,0,0.0,Under 21,2.21,180-184cm
+P00032,Leroy Werner,29,German,Germany,6,Defender,184,79,Right,Young Boys,72433298,0,0,170,0,0.0,26-29,72.43,180-184cm
+P00029,Leroy Schlotterbeck,29,German,Germany,3,Goalkeeper,195,81,Right,Napoli,11689568,0,0,349,0,0.0,26-29,11.69,190cm+
+P00028,Jamal Havertz,23,German,Germany,2,Goalkeeper,192,81,Right,RB Leipzig,10300842,0,0,137,0,0.0,22-25,10.3,190cm+
+P00495,Lionel Alvarez,32,Argentine,Argentina,1,Goalkeeper,185,73,Left,Universidad de Chile,17252546,0,0,148,0,6.7,30-33,17.25,185-189cm
+P00505,Nahuel Correa,25,Argentine,Argentina,11,Defender,179,72,Left,Independiente,35733366,0,0,374,0,5.8,22-25,35.73,170-179cm
+P00514,Nahuel Alvarez,33,Argentine,Argentina,20,Midfielder,178,70,Right,Gremio,5725654,0,0,208,0,5.5,30-33,5.73,170-179cm
+P00500,Emiliano Mac Allister,34,Argentine,Argentina,6,Defender,184,77,Right,Sao Paulo,16966961,1,0,158,0,6.9,34+,16.97,180-184cm
+P00506,Alexis Almada,32,Argentine,Argentina,12,Defender,189,80,Right,Penarol,2248717,0,0,352,0,6.8,30-33,2.25,185-189cm
+P00513,Leandro Balerdi,18,Argentine,Argentina,19,Midfielder,175,75,Right,Gremio,3393700,0,1,289,0,5.3,Under 21,3.39,170-179cm
+P00518,Rodrigo Alvarez,26,Argentine,Argentina,24,Forward,172,73,Right,Santos,16986081,2,3,389,0,7.4,26-29,16.99,170-179cm
+P00509,Emiliano Acuna,22,Argentine,Argentina,15,Midfielder,174,72,Left,Nacional,14807585,0,0,333,0,7.2,22-25,14.81,170-179cm
+P00520,Angel Di Maria,34,Argentine,Argentina,26,Forward,173,72,Right,Boca Juniors,51533790,2,0,216,0,6.3,34+,51.53,170-179cm
+P00503,Angel Gonzalez,19,Argentine,Argentina,9,Defender,184,71,Right,Sao Paulo,17544891,0,1,257,1,6.6,Under 21,17.54,180-184cm
+P00512,Angel Garay,25,Argentine,Argentina,18,Midfielder,174,71,Right,Santos,30125913,0,2,214,0,6.8,22-25,30.13,170-179cm
+P00519,Lautaro De Paul,29,Argentine,Argentina,25,Forward,189,78,Right,Palmeiras,25701075,0,1,133,0,6.1,26-29,25.7,185-189cm
+P00515,Lionel Sosa,25,Argentine,Argentina,21,Forward,177,71,Right,Nacional,3061692,0,2,213,0,5.0,22-25,3.06,170-179cm
+P00502,Lautaro Tagliafico,25,Argentine,Argentina,8,Defender,182,76,Right,Penarol,8808226,1,1,314,0,5.3,22-25,8.81,180-184cm
+P00511,Lautaro Sosa,26,Argentine,Argentina,17,Midfielder,175,78,Right,Universidad de Chile,98252427,1,0,218,0,7.3,26-29,98.25,170-179cm
+P00499,Julian Paredes,25,Argentine,Argentina,5,Defender,184,77,Right,Sao Paulo,5619560,0,1,279,0,0.0,22-25,5.62,180-184cm
+P00501,Rodrigo Lo Celso,26,Argentine,Argentina,7,Defender,183,75,Right,Colo-Colo,58895256,0,0,154,0,0.0,26-29,58.9,180-184cm
+P00504,Leandro Pezzella,31,Argentine,Argentina,10,Defender,189,76,Right,River Plate,2073221,0,1,188,0,0.0,30-33,2.07,185-189cm
+P00507,Lionel Montiel,26,Argentine,Argentina,13,Midfielder,173,76,Right,Universidad de Chile,13104580,0,2,381,0,0.0,26-29,13.1,170-179cm
+P00498,Lionel Martinez,22,Argentine,Argentina,4,Defender,175,76,Right,Penarol,57082413,0,0,256,0,0.0,22-25,57.08,170-179cm
+P00517,Emiliano Balerdi,24,Argentine,Argentina,23,Forward,182,75,Right,Penarol,3427516,0,0,220,0,0.0,22-25,3.43,180-184cm
+P00516,Julian Garay,27,Argentine,Argentina,22,Forward,186,81,Right,Santos,37433741,0,0,57,0,0.0,26-29,37.43,185-189cm
+P00510,Rodrigo Fernandez,23,Argentine,Argentina,16,Midfielder,184,77,Right,Boca Juniors,62184343,2,3,279,0,0.0,22-25,62.18,180-184cm
+P00508,Julian Dybala,30,Argentine,Argentina,14,Midfielder,187,77,Right,Colo-Colo,11044877,3,2,298,0,0.0,30-33,11.04,185-189cm
+P00497,Emiliano Di Maria,31,Argentine,Argentina,3,Goalkeeper,185,75,Left,Emelec,1185011,0,0,236,0,0.0,30-33,1.19,185-189cm
+P00496,Julian De Paul,25,Argentine,Argentina,2,Goalkeeper,189,81,Right,LDU Quito,27041218,0,0,145,0,0.0,22-25,27.04,185-189cm
+P00392,Cengiz Soyuncu,24,Turkish,Turkey,2,Goalkeeper,183,74,Right,Juventus,7179235,0,0,231,0,7.8,22-25,7.18,180-184cm
+P00404,Cengiz Muldur,24,Turkish,Turkey,14,Midfielder,185,78,Left,Rapid Vienna,7819509,0,3,384,0,4.9,22-25,7.82,185-189cm
+P00415,Burak Soyuncu,20,Turkish,Turkey,25,Forward,175,76,Right,Grasshoppers,142059273,2,2,367,0,7.0,Under 21,142.06,170-179cm
+P00397,Caglar Guler,27,Turkish,Turkey,7,Defender,181,77,Right,Napoli,11061458,0,0,179,0,5.6,26-29,11.06,180-184cm
+P00399,Enes Celik,23,Turkish,Turkey,9,Defender,189,80,Left,Bayer Leverkusen,13927073,0,0,393,0,6.6,22-25,13.93,185-189cm
+P00411,Hakan Cengiz,26,Turkish,Turkey,21,Forward,179,74,Right,Dinamo Zagreb,13292658,3,2,304,0,6.7,26-29,13.29,170-179cm
+P00402,Orkun Bayindir,28,Turkish,Turkey,12,Defender,186,73,Right,Real Madrid,3326762,0,0,282,0,5.2,26-29,3.33,185-189cm
+P00396,Merih Kokcu,29,Turkish,Turkey,6,Defender,176,73,Right,Copenhagen,13781172,0,0,161,0,5.8,26-29,13.78,170-179cm
+P00413,Merih Unal,31,Turkish,Turkey,23,Forward,179,76,Right,Malmo FF,2791716,4,2,229,0,6.1,30-33,2.79,170-179cm
+P00414,Caglar Under,30,Turkish,Turkey,24,Forward,190,79,Right,RB Salzburg,5068248,0,1,143,0,7.2,30-33,5.07,190cm+
+P00409,Yusuf Unal,24,Turkish,Turkey,19,Midfielder,181,77,Right,Lech Poznan,6771021,0,0,449,0,5.0,22-25,6.77,180-184cm
+P00412,Cengiz Gonul,32,Turkish,Turkey,22,Forward,175,72,Right,Rapid Vienna,5395874,0,0,108,0,6.6,30-33,5.4,170-179cm
+P00407,Burak Cengiz,26,Turkish,Turkey,17,Midfielder,173,75,Left,Napoli,8071447,0,0,211,0,6.1,26-29,8.07,170-179cm
+P00410,Irfan Under,23,Turkish,Turkey,20,Midfielder,173,71,Right,Marseille,25143752,0,4,358,0,5.2,22-25,25.14,170-179cm
+P00406,Caglar Abdul,22,Turkish,Turkey,16,Midfielder,166,72,Right,Real Madrid,3022793,0,1,164,0,6.0,22-25,3.02,< 170cm
+P00416,Enes Turan,30,Turkish,Turkey,26,Forward,185,77,Right,Real Madrid,9410136,1,0,254,0,5.6,30-33,9.41,185-189cm
+P00400,Yusuf Kilicsoy,34,Turkish,Turkey,10,Defender,186,75,Right,Feyenoord,16608048,0,0,432,0,0.0,34+,16.61,185-189cm
+P00395,Cengiz Kahveci,23,Turkish,Turkey,5,Defender,191,75,Right,Bayern Munich,11641472,0,0,130,0,0.0,22-25,11.64,190cm+
+P00401,Irfan Enes,23,Turkish,Turkey,11,Defender,174,74,Right,Osijek,15278138,0,0,108,0,0.0,22-25,15.28,170-179cm
+P00405,Merih Yildiz,28,Turkish,Turkey,15,Midfielder,179,73,Right,Paris Saint-Germain,6179874,0,1,171,0,0.0,26-29,6.18,170-179cm
+P00408,Enes Gonul,21,Turkish,Turkey,18,Midfielder,173,72,Right,Ajax,17444103,0,0,52,0,0.0,Under 21,17.44,170-179cm
+P00403,Hakan Ucar,24,Turkish,Turkey,13,Midfielder,186,79,Right,Sporting CP,11191363,0,3,220,0,0.0,22-25,11.19,185-189cm
+P00394,Hakan Yilmaz,24,Turkish,Turkey,4,Defender,182,81,Right,Osijek,5864063,0,0,130,0,0.0,22-25,5.86,180-184cm
+P00398,Burak Tufan,31,Turkish,Turkey,8,Defender,182,78,Left,Inter Milan,1801789,0,0,106,0,0.0,30-33,1.8,180-184cm
+P00393,Merih Turan,36,Turkish,Turkey,3,Goalkeeper,191,81,Right,Besiktas,1759890,0,0,316,0,0.0,34+,1.76,190cm+
+P00391,Hakan Under,29,Turkish,Turkey,1,Goalkeeper,186,78,Right,Roma,2416886,0,0,87,0,0.0,26-29,2.42,185-189cm
+P00937,Akram Ali,31,Qatari,Qatar,1,Goalkeeper,188,77,Left,Melbourne City,15320409,0,0,239,0,7.0,30-33,15.32,185-189cm
+P00946,Ahmed Al-Dosari,18,Qatari,Qatar,10,Defender,187,76,Right,Kawasaki Frontale,32762108,0,0,384,0,6.7,Under 21,32.76,185-189cm
+P00957,Akram Al-Ahmad,23,Qatari,Qatar,21,Forward,173,65,Left,Pakhtakor,15104348,0,0,295,0,6.2,22-25,15.1,170-179cm
+P00941,Almoez Muntari,22,Qatari,Qatar,5,Defender,180,76,Left,Al-Ahli,34261332,1,0,196,0,6.0,22-25,34.26,180-184cm
+P00945,Abdelaziz Ismaeel,28,Qatari,Qatar,9,Defender,187,76,Right,Sydney FC,34162856,0,0,344,0,8.7,26-29,34.16,185-189cm
+P00951,Hassan Al-Nobi,29,Qatari,Qatar,15,Midfielder,181,73,Right,Kawasaki Frontale,11060197,0,0,246,0,7.2,26-29,11.06,180-184cm
+P00949,Akram Mesa,29,Qatari,Qatar,13,Midfielder,171,71,Right,Persepolis,22108266,0,1,141,0,5.9,26-29,22.11,170-179cm
+P00944,Karim Barsham,22,Qatari,Qatar,8,Defender,181,73,Left,Persepolis,5076077,0,2,230,0,6.0,22-25,5.08,180-184cm
+P00958,Almoez Al-Mohannadi,30,Qatari,Qatar,22,Forward,180,76,Right,Al-Hilal,8299366,1,3,262,0,7.0,30-33,8.3,180-184cm
+P00956,Ali Ali,25,Qatari,Qatar,20,Midfielder,183,76,Right,Al-Ittihad,110809025,1,1,177,1,7.0,22-25,110.81,180-184cm
+P00955,Ahmed Mahmoud,31,Qatari,Qatar,19,Midfielder,174,68,Right,Persepolis,6048600,1,3,503,0,5.9,30-33,6.05,170-179cm
+P00943,Boualem Hasan,23,Qatari,Qatar,7,Defender,186,81,Right,Al-Hilal,6726357,0,1,271,0,5.9,22-25,6.73,185-189cm
+P00959,Hassan Mahmoud,17,Qatari,Qatar,23,Forward,180,81,Right,Bunyodkor,6877224,3,3,397,2,6.2,Under 21,6.88,180-184cm
+P00954,Abdelaziz Al-Mohannadi,30,Qatari,Qatar,18,Midfielder,179,75,Right,Melbourne City,5416795,2,1,408,0,5.8,30-33,5.42,170-179cm
+P00950,Almoez Al-Attiyah,27,Qatari,Qatar,14,Midfielder,173,68,Right,Al-Shorta,5186589,2,1,483,0,5.9,26-29,5.19,170-179cm
+P00947,Ali Abdelaziz,28,Qatari,Qatar,11,Defender,189,74,Left,Persepolis,5984115,0,0,350,0,6.4,26-29,5.98,185-189cm
+P00953,Karim Al-Ahmad,30,Qatari,Qatar,17,Midfielder,185,76,Right,Esteghlal,6117109,0,2,93,0,0.0,30-33,6.12,185-189cm
+P00960,Boualem Ali,22,Qatari,Qatar,24,Forward,176,73,Right,Al-Hilal,4223291,4,1,300,0,0.0,22-25,4.22,170-179cm
+P00961,Karim Boudiaf,27,Qatari,Qatar,25,Forward,183,75,Right,Al-Shorta,4758016,2,1,113,0,0.0,26-29,4.76,180-184cm
+P00962,Abdelaziz Abdulla,24,Qatari,Qatar,26,Forward,181,77,Left,Al-Hilal,135296723,1,0,117,0,0.0,22-25,135.3,180-184cm
+P00952,Boualem Moez,28,Qatari,Qatar,16,Midfielder,173,73,Right,Esteghlal,8425949,1,0,204,0,0.0,26-29,8.43,170-179cm
+P00948,Mohammed Al-Hammadi,34,Qatari,Qatar,12,Defender,179,69,Right,Western Sydney Wanderers,13879460,0,0,451,0,0.0,34+,13.88,170-179cm
+P00940,Akram Hatem,25,Qatari,Qatar,4,Defender,182,80,Right,Al-Ittihad,11539569,0,1,305,0,0.0,22-25,11.54,180-184cm
+P00942,Hassan Pedro,23,Qatari,Qatar,6,Defender,174,77,Left,Ulsan HD,5050754,0,0,24,0,0.0,22-25,5.05,170-179cm
+P00939,Hassan Abdulla,22,Qatari,Qatar,3,Goalkeeper,200,82,Right,Urawa Red Diamonds,10960614,0,0,139,0,0.0,22-25,10.96,190cm+
+P00938,Almoez Boudiaf,35,Qatari,Qatar,2,Goalkeeper,188,76,Right,Yokohama F. Marinos,28513657,0,0,321,0,0.0,34+,28.51,185-189cm
+P00729,Keylor Campbell,28,Costa Rican,Costa Rica,1,Goalkeeper,191,82,Right,Atlanta United,11420312,0,0,109,0,5.9,26-29,11.42,190cm+
+P00746,Randal Salas,32,Costa Rican,Costa Rica,18,Midfielder,171,68,Right,Tigres UANL,12494006,0,0,278,0,5.4,30-33,12.49,170-179cm
+P00739,Oscar Chacon,29,Costa Rican,Costa Rica,11,Defender,177,79,Right,Vancouver Whitecaps,1342676,1,2,362,0,5.5,26-29,1.34,170-179cm
+P00750,Joel Salas,21,Costa Rican,Costa Rica,22,Forward,176,71,Right,Forge FC,2600472,4,1,488,0,5.6,Under 21,2.6,170-179cm
+P00740,Ronald Haxiel,26,Costa Rican,Costa Rica,12,Defender,180,72,Right,Inter Miami,5836484,0,0,384,0,6.4,26-29,5.84,180-184cm
+P00736,Francisco Wallace,27,Costa Rican,Costa Rica,8,Defender,180,75,Left,New York Red Bulls,7606996,0,0,325,0,7.5,26-29,7.61,180-184cm
+P00751,Bryan Vargas,28,Costa Rican,Costa Rica,23,Forward,176,72,Right,Tauro FC,47679136,4,0,428,0,7.9,26-29,47.68,170-179cm
+P00749,Keylor Aguilar,25,Costa Rican,Costa Rica,21,Forward,178,73,Right,Alajuelense,42669527,0,1,153,0,5.5,22-25,42.67,170-179cm
+P00753,Francisco Borges,25,Costa Rican,Costa Rica,25,Forward,187,80,Right,Cruz Azul,15706272,1,1,317,0,6.7,22-25,15.71,185-189cm
+P00732,Keylor Calvo,27,Costa Rican,Costa Rica,4,Defender,190,79,Right,Cavalry FC,3545812,0,0,308,0,6.0,26-29,3.55,190cm+
+P00752,Celso Campbell,27,Costa Rican,Costa Rica,24,Forward,182,67,Right,Inter Miami,60055692,1,1,124,0,6.9,26-29,60.06,180-184cm
+P00733,Joel Oviedo,34,Costa Rican,Costa Rica,5,Defender,186,81,Right,Forge FC,8329722,0,0,152,0,7.5,34+,8.33,185-189cm
+P00748,Oscar Campbell,29,Costa Rican,Costa Rica,20,Midfielder,185,78,Right,Plaza Amador,5363327,3,1,441,0,5.7,26-29,5.36,185-189cm
+P00747,Patrick Vargas,20,Costa Rican,Costa Rica,19,Midfielder,183,70,Right,Tigres UANL,57646980,1,0,174,0,6.3,Under 21,57.65,180-184cm
+P00744,Celso Zuniga,33,Costa Rican,Costa Rica,16,Midfielder,176,71,Right,New York Red Bulls,6573781,0,0,275,0,0.0,30-33,6.57,170-179cm
+P00734,Bryan Matarrita,31,Costa Rican,Costa Rica,6,Defender,185,80,Left,LAFC,5466016,0,0,18,0,0.0,30-33,5.47,185-189cm
+P00754,Randal Duarte,23,Costa Rican,Costa Rica,26,Forward,174,72,Right,CF Montreal,94057245,2,0,241,0,0.0,22-25,94.06,170-179cm
+P00735,Celso Tejeda,23,Costa Rican,Costa Rica,7,Defender,180,76,Right,Guadalajara,14084725,0,0,179,0,0.0,22-25,14.08,180-184cm
+P00745,Francisco Aguilar,26,Costa Rican,Costa Rica,17,Midfielder,173,75,Right,Forge FC,17981105,1,0,203,0,0.0,26-29,17.98,170-179cm
+P00742,Joel Soto,26,Costa Rican,Costa Rica,14,Midfielder,179,71,Left,Monterrey,12920911,0,1,324,0,0.0,26-29,12.92,170-179cm
+P00743,Bryan Leiton,27,Costa Rican,Costa Rica,15,Midfielder,174,75,Right,Vancouver Whitecaps,113249866,1,0,126,0,0.0,26-29,113.25,170-179cm
+P00738,Patrick Alvarado,30,Costa Rican,Costa Rica,10,Defender,179,74,Right,Forge FC,3442029,0,0,32,0,0.0,30-33,3.44,170-179cm
+P00741,Keylor Watson,23,Costa Rican,Costa Rica,13,Midfielder,177,76,Right,Monterrey,3732992,1,1,343,0,0.0,22-25,3.73,170-179cm
+P00737,Randal Brenes,23,Costa Rican,Costa Rica,9,Defender,188,78,Left,Tauro FC,2663776,0,0,235,0,0.0,22-25,2.66,185-189cm
+P00730,Joel Borges,25,Costa Rican,Costa Rica,2,Goalkeeper,192,72,Right,Atlanta United,24626941,0,0,234,0,0.0,22-25,24.63,190cm+
+P00731,Bryan Duarte,28,Costa Rican,Costa Rica,3,Goalkeeper,186,76,Right,Toronto FC,29692746,0,0,253,0,0.0,26-29,29.69,185-189cm
+P00185,Bernardo Felix,27,Portuguese,Portugal,3,Goalkeeper,190,80,Right,Napoli,2503679,0,0,385,0,5.8,26-29,2.5,190cm+
+P00202,Ruben Fernandes,35,Portuguese,Portugal,20,Midfielder,169,69,Right,Borussia Dortmund,3128482,0,0,94,0,7.2,34+,3.13,< 170cm
+P00191,Joao Neves,28,Portuguese,Portugal,9,Defender,178,74,Right,RB Leipzig,8993563,0,0,505,0,4.9,26-29,8.99,170-179cm
+P00190,Diogo Semedo,23,Portuguese,Portugal,8,Defender,173,70,Right,Benfica,2064213,1,0,471,0,5.9,22-25,2.06,170-179cm
+P00200,Joao Taremi,21,Portuguese,Portugal,18,Midfielder,175,71,Left,RB Salzburg,7821685,1,2,320,0,5.5,Under 21,7.82,170-179cm
+P00203,Cristiano Eustaquio,23,Portuguese,Portugal,21,Forward,170,71,Left,Brondby,65380655,7,1,482,1,6.5,22-25,65.38,170-179cm
+P00189,Rafael Guedes,30,Portuguese,Portugal,7,Defender,177,77,Right,Tottenham,5777023,0,0,264,0,7.1,30-33,5.78,170-179cm
+P00201,Pedro Pepe,26,Portuguese,Portugal,19,Midfielder,175,80,Right,Brondby,2692654,0,1,175,0,6.5,26-29,2.69,170-179cm
+P00187,Bruno Cancelo,25,Portuguese,Portugal,5,Defender,185,75,Right,Partizan,10191506,0,0,279,0,6.7,22-25,10.19,185-189cm
+P00197,Bernardo Conceicao,21,Portuguese,Portugal,15,Midfielder,179,76,Right,Lech Poznan,6091234,1,3,492,0,6.0,Under 21,6.09,170-179cm
+P00196,Bruno Vitinha,18,Portuguese,Portugal,14,Midfielder,180,80,Right,Paris Saint-Germain,7359408,0,1,232,0,6.2,Under 21,7.36,180-184cm
+P00194,Pepe Carvalho,30,Portuguese,Portugal,12,Defender,185,78,Right,Ajax,58151286,0,0,270,0,7.4,30-33,58.15,185-189cm
+P00193,Ruben Inacio,18,Portuguese,Portugal,11,Defender,181,80,Right,Malmo FF,14118323,0,0,217,0,5.3,Under 21,14.12,180-184cm
+P00205,Bernardo Pepe,27,Portuguese,Portugal,23,Forward,175,68,Right,Rapid Vienna,66267245,3,0,162,0,6.6,26-29,66.27,170-179cm
+P00208,Joao Felix,25,Portuguese,Portugal,26,Forward,175,67,Right,Midtjylland,36508991,5,2,390,0,0.0,22-25,36.51,170-179cm
+P00204,Bruno Taremi,23,Portuguese,Portugal,22,Forward,190,84,Right,Club Brugge,4881717,2,0,322,0,0.0,22-25,4.88,190cm+
+P00192,Pedro Neto,25,Portuguese,Portugal,10,Defender,183,73,Right,Red Star Belgrade,5576206,0,0,100,0,0.0,22-25,5.58,180-184cm
+P00188,Bernardo Santos,31,Portuguese,Portugal,6,Defender,186,80,Right,Liverpool,16487542,0,1,90,0,0.0,30-33,16.49,185-189cm
+P00198,Rafael Antonio,25,Portuguese,Portugal,16,Midfielder,182,77,Right,Chelsea,12812523,4,0,391,0,0.0,22-25,12.81,180-184cm
+P00195,Cristiano Palhinha,24,Portuguese,Portugal,13,Midfielder,176,75,Right,Dinamo Zagreb,48500492,0,0,224,0,0.0,22-25,48.5,170-179cm
+P00206,Rafael Fernandes,19,Portuguese,Portugal,24,Forward,188,74,Right,Chelsea,3256459,0,1,203,0,0.0,Under 21,3.26,185-189cm
+P00186,Cristiano Jota,29,Portuguese,Portugal,4,Defender,188,73,Right,Bayern Munich,4808302,0,0,320,0,0.0,26-29,4.81,185-189cm
+P00199,Diogo Eustaquio,26,Portuguese,Portugal,17,Midfielder,179,73,Right,Lech Poznan,3589408,2,0,379,0,0.0,26-29,3.59,170-179cm
+P00207,Diogo Leao,26,Portuguese,Portugal,25,Forward,169,71,Right,Atletico Madrid,27306813,3,2,182,0,0.0,26-29,27.31,< 170cm
+P00184,Bruno Leao,27,Portuguese,Portugal,2,Goalkeeper,187,78,Right,Benfica,2960076,0,0,272,0,0.0,26-29,2.96,185-189cm
+P00183,Cristiano Fernandes,33,Portuguese,Portugal,1,Goalkeeper,185,79,Left,Real Madrid,1771637,0,0,226,0,0.0,30-33,1.77,185-189cm
+P00575,Federico Bentancur,21,Uruguayan,Uruguay,3,Goalkeeper,187,75,Right,Independiente,33206789,0,0,335,0,7.1,Under 21,33.21,185-189cm
+P00595,Federico Trezeguet,30,Uruguayan,Uruguay,23,Forward,184,73,Left,Colo-Colo,75346848,1,1,91,0,6.6,30-33,75.35,180-184cm
+P00587,Federico Caceres,25,Uruguayan,Uruguay,15,Midfielder,181,80,Right,Sao Paulo,22501778,2,0,170,0,6.1,22-25,22.5,180-184cm
+P00578,Federico Coates,30,Uruguayan,Uruguay,6,Defender,184,81,Right,Nacional,3648979,0,1,372,0,6.4,30-33,3.65,180-184cm
+P00589,Ronald Varela,27,Uruguayan,Uruguay,17,Midfielder,181,74,Left,Universidad de Chile,8457298,1,2,369,0,5.7,26-29,8.46,180-184cm
+P00594,Edinson Torres,26,Uruguayan,Uruguay,22,Forward,175,72,Left,Boca Juniors,25442767,2,2,391,0,6.2,26-29,25.44,170-179cm
+P00585,Luis Pellistri,34,Uruguayan,Uruguay,13,Midfielder,179,77,Left,Palmeiras,10100657,1,1,258,0,6.3,34+,10.1,170-179cm
+P00598,Sebastian Bentancur,28,Uruguayan,Uruguay,26,Forward,184,80,Right,LDU Quito,11876887,1,1,282,0,7.0,26-29,11.88,180-184cm
+P00576,Luis Araujo,30,Uruguayan,Uruguay,4,Defender,179,75,Left,Sao Paulo,10022711,0,0,92,0,5.3,30-33,10.02,170-179cm
+P00590,Sebastian Torres,25,Uruguayan,Uruguay,18,Midfielder,181,74,Right,Racing Club,36510320,1,1,519,0,7.1,22-25,36.51,180-184cm
+P00579,Jose Torreira,23,Uruguayan,Uruguay,7,Defender,178,73,Left,Emelec,9808239,0,0,359,0,5.7,22-25,9.81,170-179cm
+P00593,Luis Varela,22,Uruguayan,Uruguay,21,Forward,174,71,Right,Universidad de Chile,5498972,4,0,325,0,5.2,22-25,5.5,170-179cm
+P00592,Diego Cavani,23,Uruguayan,Uruguay,20,Midfielder,181,77,Right,LDU Quito,5367277,1,1,210,0,6.7,22-25,5.37,180-184cm
+P00584,Nahitan Canobbio,28,Uruguayan,Uruguay,12,Defender,179,74,Right,Millonarios,11081077,0,0,446,0,5.5,26-29,11.08,170-179cm
+P00591,Rodrigo Trezeguet,26,Uruguayan,Uruguay,19,Midfielder,175,82,Left,Boca Juniors,3167699,0,0,290,0,5.3,26-29,3.17,170-179cm
+P00596,Jose Cavani,25,Uruguayan,Uruguay,24,Forward,189,78,Right,Millonarios,84522695,2,1,261,0,6.7,22-25,84.52,185-189cm
+P00577,Edinson Nandez,23,Uruguayan,Uruguay,5,Defender,182,78,Right,LDU Quito,15651016,0,0,215,0,0.0,22-25,15.65,180-184cm
+P00583,Diego Vina,34,Uruguayan,Uruguay,11,Defender,187,79,Left,Atletico Nacional,13255088,0,0,174,0,0.0,34+,13.26,185-189cm
+P00582,Rodrigo Olivera,25,Uruguayan,Uruguay,10,Defender,187,75,Right,Gremio,7619101,0,0,472,0,0.0,22-25,7.62,185-189cm
+P00586,Edinson Ugarte,26,Uruguayan,Uruguay,14,Midfielder,182,71,Left,Emelec,2490643,0,1,220,0,0.0,26-29,2.49,180-184cm
+P00581,Sebastian Nunez,29,Uruguayan,Uruguay,9,Defender,188,78,Right,Penarol,4083598,0,0,194,0,0.0,26-29,4.08,185-189cm
+P00588,Jose Rodriguez,31,Uruguayan,Uruguay,16,Midfielder,182,74,Right,Penarol,7381820,0,0,142,0,0.0,30-33,7.38,180-184cm
+P00580,Ronald De Arrascaeta,35,Uruguayan,Uruguay,8,Defender,190,85,Right,Boca Juniors,6510779,0,0,186,0,0.0,34+,6.51,190cm+
+P00597,Ronald Gimenez,21,Uruguayan,Uruguay,25,Forward,189,74,Right,Nacional,8534035,1,1,265,0,0.0,Under 21,8.53,185-189cm
+P00573,Luis Cavani,26,Uruguayan,Uruguay,1,Goalkeeper,185,76,Right,Nacional,4291634,0,0,438,0,0.0,26-29,4.29,185-189cm
+P00574,Edinson Gimenez,32,Uruguayan,Uruguay,2,Goalkeeper,185,81,Right,Nacional,3508464,0,0,284,0,0.0,30-33,3.51,185-189cm
+P00677,Santiago Lozano,33,Mexican,Mexico,1,Goalkeeper,188,78,Right,Guadalajara,22568726,0,0,151,0,7.1,30-33,22.57,185-189cm
+P00697,Santiago Reyes,29,Mexican,Mexico,21,Forward,174,69,Left,LAFC,6087411,2,0,321,0,6.8,26-29,6.09,170-179cm
+P00681,Hirving Ochoa,26,Mexican,Mexico,5,Defender,191,83,Right,Tauro FC,3182100,1,0,405,0,6.5,26-29,3.18,190cm+
+P00687,Jorge Cordova,32,Mexican,Mexico,11,Defender,183,71,Left,LA Galaxy,6248417,0,1,384,0,7.3,30-33,6.25,180-184cm
+P00685,Diego Vega,28,Mexican,Mexico,9,Defender,182,76,Right,New York Red Bulls,3715579,0,0,219,0,5.6,26-29,3.72,180-184cm
+P00684,Jesus Gutierrez,30,Mexican,Mexico,8,Defender,184,76,Right,Atlanta United,12149504,0,0,277,0,6.1,30-33,12.15,180-184cm
+P00690,Hirving Pineda,22,Mexican,Mexico,14,Midfielder,186,77,Right,Monterrey,3207696,0,1,360,0,4.7,22-25,3.21,185-189cm
+P00686,Guillermo Almada,32,Mexican,Mexico,10,Defender,180,74,Right,Monterrey,6817252,0,0,381,0,5.7,30-33,6.82,180-184cm
+P00701,Jesus Alvarez,26,Mexican,Mexico,25,Forward,173,65,Right,Cavalry FC,17213940,0,2,288,0,5.7,26-29,17.21,170-179cm
+P00695,Guillermo Torres,32,Mexican,Mexico,19,Midfielder,174,72,Right,LAFC,28271942,0,0,310,0,5.4,30-33,28.27,170-179cm
+P00693,Jesus Reyes,26,Mexican,Mexico,17,Midfielder,186,78,Right,Forge FC,170783688,0,0,235,0,6.5,26-29,170.78,185-189cm
+P00699,Raul Torres,21,Mexican,Mexico,23,Forward,181,77,Left,Vancouver Whitecaps,47575310,1,1,428,0,6.6,Under 21,47.58,180-184cm
+P00700,Edson Lozano,30,Mexican,Mexico,24,Forward,172,69,Left,LAFC,30220581,2,4,361,0,5.3,30-33,30.22,170-179cm
+P00691,Raul Antuna,22,Mexican,Mexico,15,Midfielder,172,66,Right,Cavalry FC,11132195,0,2,221,0,7.4,22-25,11.13,170-179cm
+P00696,Jorge Lozano,23,Mexican,Mexico,20,Midfielder,173,75,Right,Guadalajara,119311209,0,1,244,0,0.0,22-25,119.31,170-179cm
+P00698,Hirving Romo,21,Mexican,Mexico,22,Forward,173,77,Left,Saprissa,7115418,0,0,60,0,0.0,Under 21,7.12,170-179cm
+P00683,Edson Layun,23,Mexican,Mexico,7,Defender,178,73,Left,Club America,9169500,0,0,131,0,0.0,22-25,9.17,170-179cm
+P00689,Santiago Araujo,26,Mexican,Mexico,13,Midfielder,176,76,Right,Tigres UANL,5971308,1,2,431,0,0.0,26-29,5.97,170-179cm
+P00694,Diego Romo,30,Mexican,Mexico,18,Midfielder,183,74,Right,Club America,16604407,3,2,221,0,0.0,30-33,16.6,180-184cm
+P00702,Diego Lainez,33,Mexican,Mexico,26,Forward,179,75,Right,LAFC,3164074,0,0,210,0,0.0,30-33,3.16,170-179cm
+P00680,Santiago Corona,26,Mexican,Mexico,4,Defender,188,73,Right,Club America,14956437,0,0,70,0,0.0,26-29,14.96,185-189cm
+P00688,Hector Vasquez,23,Mexican,Mexico,12,Defender,187,77,Right,Tauro FC,25352417,0,0,192,0,0.0,22-25,25.35,185-189cm
+P00682,Raul Herrera,29,Mexican,Mexico,6,Defender,192,79,Right,Vancouver Whitecaps,21706061,0,0,192,0,0.0,26-29,21.71,190cm+
+P00692,Edson Martinez,19,Mexican,Mexico,16,Midfielder,172,71,Right,Tauro FC,1844804,1,0,275,0,0.0,Under 21,1.84,170-179cm
+P00679,Raul Lainez,27,Mexican,Mexico,3,Goalkeeper,191,87,Right,Plaza Amador,34952894,0,0,358,0,0.0,26-29,34.95,190cm+
+P00678,Hirving Alvarez,36,Mexican,Mexico,2,Goalkeeper,188,79,Right,Forge FC,1550442,0,0,208,0,0.0,34+,1.55,185-189cm
+P00288,Aleksandar Savic,32,Serbian,Serbia,2,Goalkeeper,187,84,Right,Red Star Belgrade,15367273,0,0,282,0,6.3,30-33,15.37,185-189cm
+P00296,Lazar Ilic,26,Serbian,Serbia,10,Defender,187,79,Right,RB Salzburg,8239354,0,0,107,0,6.1,26-29,8.24,185-189cm
+P00308,Aleksandar Terzic,23,Serbian,Serbia,22,Forward,177,69,Right,Marseille,4010133,3,1,379,0,5.8,22-25,4.01,170-179cm
+P00309,Filip Grujic,27,Serbian,Serbia,23,Forward,185,74,Right,Marseille,19323119,1,1,365,0,6.0,26-29,19.32,185-189cm
+P00301,Filip Maksimovic,21,Serbian,Serbia,15,Midfielder,179,76,Right,Dinamo Zagreb,2921182,0,0,307,0,6.7,Under 21,2.92,170-179cm
+P00290,Dusan Gudelj,22,Serbian,Serbia,4,Defender,183,73,Right,Ajax,2373393,0,0,355,0,4.6,22-25,2.37,180-184cm
+P00310,Sergej Mitrovic,26,Serbian,Serbia,24,Forward,181,70,Right,Tottenham,8713600,0,0,166,0,6.4,26-29,8.71,180-184cm
+P00311,Nemanja Savic,26,Serbian,Serbia,25,Forward,178,70,Right,Bayern Munich,8704056,2,1,463,0,7.6,26-29,8.7,170-179cm
+P00295,Dusan Zivkovic,28,Serbian,Serbia,9,Defender,185,76,Right,Lech Poznan,24464325,0,0,162,0,6.7,26-29,24.46,185-189cm
+P00304,Dusan Terzic,27,Serbian,Serbia,18,Midfielder,183,82,Right,Partizan,3444232,1,2,230,1,7.2,26-29,3.44,180-184cm
+P00294,Nemanja Lazovic,20,Serbian,Serbia,8,Defender,187,78,Right,Fenerbahce,14474979,0,0,347,0,7.0,Under 21,14.47,185-189cm
+P00300,Aleksandar Lukic,30,Serbian,Serbia,14,Midfielder,174,78,Right,Liverpool,8806216,1,0,328,0,6.9,30-33,8.81,170-179cm
+P00293,Sergej Milenkovic,26,Serbian,Serbia,7,Defender,185,70,Right,Brondby,1858290,0,1,198,0,5.4,26-29,1.86,185-189cm
+P00307,Dusan Jevtovic,27,Serbian,Serbia,21,Forward,172,71,Right,AC Milan,22323905,2,2,394,0,5.7,26-29,22.32,170-179cm
+P00297,Strahinja Ristic,26,Serbian,Serbia,11,Defender,181,80,Left,Galatasaray,2805605,0,1,231,0,6.8,26-29,2.81,180-184cm
+P00312,Dusan Milinkovic-Savic,19,Serbian,Serbia,26,Forward,170,72,Right,Chelsea,2164693,1,0,368,0,5.7,Under 21,2.16,170-179cm
+P00305,Lazar Grujic,31,Serbian,Serbia,19,Midfielder,177,75,Left,Feyenoord,5695058,1,0,269,0,0.0,30-33,5.7,170-179cm
+P00291,Aleksandar Kostic,33,Serbian,Serbia,5,Defender,187,78,Right,PSV Eindhoven,1795550,0,0,194,0,0.0,30-33,1.8,185-189cm
+P00298,Andrija Gudelj,30,Serbian,Serbia,12,Defender,181,76,Right,Barcelona,2941465,0,0,227,0,0.0,30-33,2.94,180-184cm
+P00292,Filip Pavlovic,26,Serbian,Serbia,6,Defender,175,76,Right,Arsenal,3591411,0,0,137,0,0.0,26-29,3.59,170-179cm
+P00306,Strahinja Mitrovic,18,Serbian,Serbia,20,Midfielder,184,82,Right,RB Salzburg,22149912,0,1,256,0,0.0,Under 21,22.15,180-184cm
+P00302,Sergej Jovic,21,Serbian,Serbia,16,Midfielder,179,75,Right,Real Madrid,36046905,0,1,246,0,0.0,Under 21,36.05,170-179cm
+P00299,Dusan Radonjic,28,Serbian,Serbia,13,Midfielder,184,77,Right,Grasshoppers,3320547,1,1,305,0,0.0,26-29,3.32,180-184cm
+P00303,Nemanja Jevtovic,29,Serbian,Serbia,17,Midfielder,178,73,Right,Club Brugge,54495695,1,2,287,0,0.0,26-29,54.5,170-179cm
+P00287,Dusan Mitrovic,27,Serbian,Serbia,1,Goalkeeper,193,82,Left,Osijek,6169332,0,0,369,0,0.0,26-29,6.17,190cm+
+P00289,Filip Milinkovic-Savic,30,Serbian,Serbia,3,Goalkeeper,192,82,Right,Arsenal,11500373,0,0,312,0,0.0,30-33,11.5,190cm+
+P00651,Christian McKennie,28,American,United States,1,Goalkeeper,183,74,Right,CF Montreal,2815793,0,0,524,0,5.2,26-29,2.82,180-184cm
+P00656,Giovanni Musah,33,American,United States,6,Defender,183,73,Left,Tigres UANL,6736049,0,0,266,0,6.5,30-33,6.74,180-184cm
+P00654,Christian Robinson,32,American,United States,4,Defender,177,77,Left,Cruz Azul,1383177,0,0,410,0,6.8,30-33,1.38,170-179cm
+P00662,Yunus Robinson,26,American,United States,12,Defender,182,72,Left,Tigres UANL,3795812,0,0,195,0,6.5,26-29,3.8,180-184cm
+P00658,Antonee Carter-Vickers,23,American,United States,8,Defender,184,81,Right,New York Red Bulls,1768011,0,0,250,0,6.1,22-25,1.77,180-184cm
+P00668,Timothy Yedlin,23,American,United States,18,Midfielder,173,70,Right,Vancouver Whitecaps,10161004,2,0,413,0,5.8,22-25,10.16,170-179cm
+P00657,Tyler Balogan,22,American,United States,7,Defender,184,76,Right,Tigres UANL,24120847,0,0,164,0,7.8,22-25,24.12,180-184cm
+P00664,Weston Acosta,26,American,United States,14,Midfielder,176,79,Right,LAFC,8116418,0,1,242,0,5.7,26-29,8.12,170-179cm
+P00663,Christian Sargent,25,American,United States,13,Midfielder,180,73,Right,New York Red Bulls,24660881,1,0,298,0,6.7,22-25,24.66,180-184cm
+P00671,Christian Horvath,19,American,United States,21,Forward,182,76,Left,Cavalry FC,36990617,3,3,512,2,6.3,Under 21,36.99,180-184cm
+P00667,Antonee Horvath,25,American,United States,17,Midfielder,177,70,Right,Monterrey,11543243,0,0,249,0,6.3,22-25,11.54,170-179cm
+P00660,Sergino Busio,23,American,United States,10,Defender,185,74,Left,Tigres UANL,2186215,1,0,283,0,7.0,22-25,2.19,185-189cm
+P00665,Giovanni Tillman,26,American,United States,15,Midfielder,181,77,Right,LA Galaxy,36664322,0,1,191,0,6.6,26-29,36.66,180-184cm
+P00659,Timothy Zimmerman,25,American,United States,9,Defender,188,77,Right,Toronto FC,14740971,0,0,210,0,6.4,22-25,14.74,185-189cm
+P00673,Giovanni Hoppe,25,American,United States,23,Forward,180,80,Right,Tauro FC,16660900,1,1,259,0,6.1,22-25,16.66,180-184cm
+P00674,Tyler McKennie,22,American,United States,24,Forward,178,68,Left,Alajuelense,13541079,1,1,204,0,5.9,22-25,13.54,170-179cm
+P00661,Brenden Pepi,30,American,United States,11,Defender,176,72,Right,CF Montreal,7133353,0,0,120,0,0.0,30-33,7.13,170-179cm
+P00666,Tyler Morris,28,American,United States,16,Midfielder,180,73,Right,Plaza Amador,8807034,1,0,196,0,0.0,26-29,8.81,180-184cm
+P00655,Weston Dest,29,American,United States,5,Defender,197,83,Left,Tauro FC,4815712,0,0,335,0,0.0,26-29,4.82,190cm+
+P00669,Sergino Hoppe,27,American,United States,19,Midfielder,177,72,Right,Forge FC,9234179,0,0,67,0,0.0,26-29,9.23,170-179cm
+P00676,Timothy Weah,24,American,United States,26,Forward,174,72,Right,CF Montreal,106287395,0,1,240,0,0.0,22-25,106.29,170-179cm
+P00675,Antonee Adams,22,American,United States,25,Forward,169,74,Right,Vancouver Whitecaps,7035379,1,0,331,0,0.0,22-25,7.04,< 170cm
+P00670,Brenden McKennie,26,American,United States,20,Midfielder,175,78,Right,Forge FC,24731087,0,0,169,0,0.0,26-29,24.73,170-179cm
+P00672,Weston Yedlin,29,American,United States,22,Forward,179,77,Left,Alajuelense,40835492,2,1,143,0,0.0,26-29,40.84,170-179cm
+P00652,Weston Adams,29,American,United States,2,Goalkeeper,184,74,Right,Tigres UANL,11044417,0,0,166,0,0.0,26-29,11.04,180-184cm
+P00653,Giovanni Weah,33,American,United States,3,Goalkeeper,189,77,Right,LAFC,907348,0,0,366,0,0.0,30-33,0.91,185-189cm
+P01147,Ali Talbi,27,Tunisian,Tunisia,3,Goalkeeper,185,78,Right,Mamelodi Sundowns,8623499,0,0,434,0,5.9,26-29,8.62,185-189cm
+P01167,Ali Dhaou,18,Tunisian,Tunisia,23,Forward,168,75,Right,Orlando Pirates,31811790,0,1,365,0,6.1,Under 21,31.81,< 170cm
+P01162,Hannibal Krid,33,Tunisian,Tunisia,18,Midfielder,179,81,Right,Al Ahly,3059652,1,2,512,0,5.3,30-33,3.06,170-179cm
+P01163,Aissa Dhaou,34,Tunisian,Tunisia,19,Midfielder,176,75,Right,Al-Masry,29244553,0,1,276,0,5.9,34+,29.24,170-179cm
+P01164,Dylan Msakni,28,Tunisian,Tunisia,20,Midfielder,177,68,Right,ES Tunis,4640198,2,3,459,0,5.6,26-29,4.64,170-179cm
+P01166,Youssef Krid,23,Tunisian,Tunisia,22,Forward,180,77,Right,JS Kabylie,25493014,1,0,262,0,6.9,22-25,25.49,180-184cm
+P01169,Nader Skhiri,22,Tunisian,Tunisia,25,Forward,170,71,Right,Al-Masry,7982980,2,0,366,0,6.4,22-25,7.98,170-179cm
+P01155,Dylan Hamdi,24,Tunisian,Tunisia,11,Defender,176,75,Left,Gor Mahia,2891939,0,0,457,0,6.3,22-25,2.89,170-179cm
+P01157,Wahbi Dragger,27,Tunisian,Tunisia,13,Midfielder,179,77,Right,JS Kabylie,6746412,0,0,289,0,5.3,26-29,6.75,170-179cm
+P01170,Hannibal Talbi,27,Tunisian,Tunisia,26,Forward,182,76,Right,Zamalek,2027069,0,0,176,0,4.6,26-29,2.03,180-184cm
+P01161,Nader Chalali,34,Tunisian,Tunisia,17,Midfielder,183,75,Right,JS Kabylie,9290045,1,1,220,0,7.3,34+,9.29,180-184cm
+P01168,Ellyes Msakni,26,Tunisian,Tunisia,24,Forward,182,77,Right,Al-Hilal Omdurman,11550076,0,1,178,0,5.9,26-29,11.55,180-184cm
+P01151,Ellyes Sliti,28,Tunisian,Tunisia,7,Defender,188,84,Right,Al-Hilal Omdurman,4037240,0,0,441,0,6.4,26-29,4.04,185-189cm
+P01159,Ali Melki,21,Tunisian,Tunisia,15,Midfielder,186,80,Left,Club Africain,3352021,1,0,352,0,5.7,Under 21,3.35,185-189cm
+P01165,Wahbi Chalali,24,Tunisian,Tunisia,21,Forward,185,74,Right,Gor Mahia,11958617,1,1,155,0,5.8,22-25,11.96,185-189cm
+P01149,Youssef Laidouni,31,Tunisian,Tunisia,5,Defender,184,75,Right,Zamalek,14182544,0,0,276,0,0.0,30-33,14.18,180-184cm
+P01148,Wahbi Bronn,30,Tunisian,Tunisia,4,Defender,175,75,Left,Mamelodi Sundowns,26691238,0,1,417,0,0.0,30-33,26.69,170-179cm
+P01160,Ellyes Msaad,28,Tunisian,Tunisia,16,Midfielder,178,75,Right,Al-Masry,9310776,2,2,203,0,0.0,26-29,9.31,170-179cm
+P01153,Hannibal Mathlouthi,27,Tunisian,Tunisia,9,Defender,181,79,Left,ES Tunis,2838158,0,0,81,0,0.0,26-29,2.84,180-184cm
+P01152,Nader Haddadi,21,Tunisian,Tunisia,8,Defender,181,77,Right,Al-Hilal Omdurman,18357445,1,0,22,0,0.0,Under 21,18.36,180-184cm
+P01150,Ali Dhaouadi,28,Tunisian,Tunisia,6,Defender,185,84,Left,Al Ahly,1023583,0,0,323,0,0.0,26-29,1.02,185-189cm
+P01158,Youssef Dahmen,19,Tunisian,Tunisia,14,Midfielder,182,76,Right,Mamelodi Sundowns,3371400,1,2,339,0,0.0,Under 21,3.37,180-184cm
+P01154,Aissa Bennacer,26,Tunisian,Tunisia,10,Defender,186,79,Left,TP Mazembe,3768485,1,0,327,0,0.0,26-29,3.77,185-189cm
+P01156,Montassar Sassi,30,Tunisian,Tunisia,12,Defender,185,80,Right,MC Alger,14114967,0,1,416,0,0.0,30-33,14.11,185-189cm
+P01146,Youssef Skhiri,32,Tunisian,Tunisia,2,Goalkeeper,187,81,Right,MC Alger,79966073,0,0,384,0,0.0,30-33,79.97,185-189cm
+P01145,Wahbi Msakni,24,Tunisian,Tunisia,1,Goalkeeper,190,81,Left,ES Tunis,8080673,0,0,129,0,0.0,22-25,8.08,190cm+
+P00315,Marko Baumgartlinger,31,Austrian,Austria,3,Goalkeeper,187,75,Right,Club Brugge,3398957,0,0,252,0,6.6,30-33,3.4,185-189cm
+P00316,David Laimer,25,Austrian,Austria,4,Defender,177,74,Right,Napoli,3011509,0,0,375,0,6.1,22-25,3.01,170-179cm
+P00321,Maximilian Seiwald,35,Austrian,Austria,9,Defender,178,78,Right,Bayer Leverkusen,14524344,0,0,184,0,6.4,34+,14.52,170-179cm
+P00331,Florian Kick,33,Austrian,Austria,19,Midfielder,185,78,Right,Sporting CP,11730967,0,0,236,0,4.8,30-33,11.73,185-189cm
+P00333,David Muhl,18,Austrian,Austria,21,Forward,178,75,Right,Arsenal,11207976,5,1,330,0,5.9,Under 21,11.21,170-179cm
+P00327,Marko Borrmann,18,Austrian,Austria,15,Midfielder,180,75,Left,Juventus,3323085,0,0,188,0,6.3,Under 21,3.32,180-184cm
+P00318,Marko Gregoritsch,27,Austrian,Austria,6,Defender,182,74,Left,Napoli,11777939,0,0,359,0,6.3,26-29,11.78,180-184cm
+P00337,Stefan Lainer,26,Austrian,Austria,25,Forward,175,70,Right,Malmo FF,61390857,1,0,224,0,6.3,26-29,61.39,170-179cm
+P00329,Stefan Muhl,25,Austrian,Austria,17,Midfielder,182,75,Right,Real Madrid,6862820,0,3,497,0,6.5,22-25,6.86,180-184cm
+P00334,Marcel Bavoli,28,Austrian,Austria,22,Forward,184,79,Right,RB Leipzig,19983488,3,1,327,0,5.8,26-29,19.98,180-184cm
+P00332,Xaver Sabitzer,21,Austrian,Austria,20,Midfielder,173,69,Left,RB Leipzig,16312197,2,1,235,0,5.3,Under 21,16.31,170-179cm
+P00336,Konrad Sabitzer,26,Austrian,Austria,24,Forward,185,72,Left,Red Star Belgrade,3310909,0,1,286,0,6.1,26-29,3.31,185-189cm
+P00330,Maximilian Bavoli,24,Austrian,Austria,18,Midfielder,172,70,Right,Young Boys,20082412,1,1,317,0,7.1,22-25,20.08,170-179cm
+P00322,Florian Waldschmidt,22,Austrian,Austria,10,Defender,180,72,Right,Besiktas,19613882,0,0,103,0,7.1,22-25,19.61,180-184cm
+P00317,Marcel Kalajdzic,33,Austrian,Austria,5,Defender,191,78,Right,Liverpool,10509185,0,0,294,0,7.1,30-33,10.51,190cm+
+P00325,David Ulmer,30,Austrian,Austria,13,Midfielder,171,72,Right,Rapid Vienna,86025691,0,6,454,0,0.0,30-33,86.03,170-179cm
+P00338,Maximilian Baumgartlinger,26,Austrian,Austria,26,Forward,180,73,Left,Arsenal,5122912,1,0,162,0,0.0,26-29,5.12,180-184cm
+P00319,Konrad Posch,27,Austrian,Austria,7,Defender,182,70,Right,Liverpool,11537444,1,0,315,0,0.0,26-29,11.54,180-184cm
+P00328,Konrad Bardi,27,Austrian,Austria,16,Midfielder,175,70,Left,Atletico Madrid,20618666,0,0,396,0,0.0,26-29,20.62,170-179cm
+P00335,Marko Kick,29,Austrian,Austria,23,Forward,173,70,Right,Napoli,77319536,1,0,441,0,0.0,26-29,77.32,170-179cm
+P00323,Xaver Kofler,34,Austrian,Austria,11,Defender,182,79,Right,Ajax,6937019,0,0,101,0,0.0,34+,6.94,180-184cm
+P00324,Philipp Friedl,24,Austrian,Austria,12,Defender,188,81,Right,Borussia Dortmund,15509447,0,1,302,0,0.0,22-25,15.51,185-189cm
+P00320,Stefan Hinteregger,24,Austrian,Austria,8,Defender,190,73,Right,Manchester United,57614882,0,0,264,0,0.0,22-25,57.61,190cm+
+P00326,Marcel Dembir,22,Austrian,Austria,14,Midfielder,183,78,Right,Chelsea,5930635,0,2,222,0,0.0,22-25,5.93,180-184cm
+P00313,David Sabitzer,31,Austrian,Austria,1,Goalkeeper,192,75,Right,Ajax,7623596,0,0,287,0,0.0,30-33,7.62,190cm+
+P00314,Marcel Lainer,21,Austrian,Austria,2,Goalkeeper,192,77,Right,Besiktas,11270723,0,0,345,0,0.0,Under 21,11.27,190cm+
